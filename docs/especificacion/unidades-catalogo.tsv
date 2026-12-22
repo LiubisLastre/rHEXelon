@@ -1,0 +1,171 @@
+clave_lng	etiqueta_inglesa	categoria_probable	base_de_asignacion
+65	standard atmosphere [atm]	pressure	bloque contiguo; confirmar agrupación en UI con oráculo
+66	technical atmosphere [at]	pressure	bloque contiguo; confirmar agrupación en UI con oráculo
+67	bar [bar]	pressure	bloque contiguo; confirmar agrupación en UI con oráculo
+68	inch of mercury [inHg]	pressure	bloque contiguo; confirmar agrupación en UI con oráculo
+69	inch water	pressure	bloque contiguo; confirmar agrupación en UI con oráculo
+70	centimeter of mercury [cmHg]	pressure	bloque contiguo; confirmar agrupación en UI con oráculo
+71	dyne per centimetre^2	pressure	bloque contiguo; confirmar agrupación en UI con oráculo
+72	pound per inch^2 [PSI]	pressure	bloque contiguo; confirmar agrupación en UI con oráculo
+73	pound per foot^2	pressure	bloque contiguo; confirmar agrupación en UI con oráculo
+74	gram per centimetre^2 [g/cm^2]	pressure	bloque contiguo; confirmar agrupación en UI con oráculo
+75	hectopascal [hPa]	pressure	bloque contiguo; confirmar agrupación en UI con oráculo
+76	kilopascal [kPa]	pressure	bloque contiguo; confirmar agrupación en UI con oráculo
+77	kilogram per centimetre^2	pressure	bloque contiguo; confirmar agrupación en UI con oráculo
+78	kilogram per metre^2	pressure	bloque contiguo; confirmar agrupación en UI con oráculo
+79	millimetre of mercury [mmHg]	pressure	bloque contiguo; confirmar agrupación en UI con oráculo
+80	pascal [Pa]	pressure	bloque contiguo; confirmar agrupación en UI con oráculo
+81	foot of water	pressure	bloque contiguo; confirmar agrupación en UI con oráculo
+82	ton per inch^2	pressure	bloque contiguo; confirmar agrupación en UI con oráculo
+83	ton per foot^2	pressure	bloque contiguo; confirmar agrupación en UI con oráculo
+84	day	time	bloque contiguo; confirmar agrupación en UI con oráculo
+85	hour [h]	time	bloque contiguo; confirmar agrupación en UI con oráculo
+86	minute [min]	time	bloque contiguo; confirmar agrupación en UI con oráculo
+87	second [s]	time	bloque contiguo; confirmar agrupación en UI con oráculo
+88	inch [in.]	length	bloque contiguo; confirmar agrupación en UI con oráculo
+89	centimetre [cm]	length	bloque contiguo; confirmar agrupación en UI con oráculo
+90	pica	length	bloque contiguo; confirmar agrupación en UI con oráculo
+91	decimetre [dm]	length	bloque contiguo; confirmar agrupación en UI con oráculo
+92	english yard	length	bloque contiguo; confirmar agrupación en UI con oráculo
+93	astronomical unit [AU]	length	bloque contiguo; confirmar agrupación en UI con oráculo
+94	cable-length	length	bloque contiguo; confirmar agrupación en UI con oráculo
+95	kilometre [km]	length	bloque contiguo; confirmar agrupación en UI con oráculo
+96	metre [m]	length	bloque contiguo; confirmar agrupación en UI con oráculo
+97	micrometer	length	bloque contiguo; confirmar agrupación en UI con oráculo
+98	millimetre [mm]	length	bloque contiguo; confirmar agrupación en UI con oráculo
+99	geographical mile	length	bloque contiguo; confirmar agrupación en UI con oráculo
+100	land mile	length	bloque contiguo; confirmar agrupación en UI con oráculo
+101	nautical mile [NM]	length	bloque contiguo; confirmar agrupación en UI con oráculo
+102	parsec [pc]	length	bloque contiguo; confirmar agrupación en UI con oráculo
+103	light year [ly]	length	bloque contiguo; confirmar agrupación en UI con oráculo
+104	fathom [fm]	length	bloque contiguo; confirmar agrupación en UI con oráculo
+105	english foot [ft]	length	bloque contiguo; confirmar agrupación en UI con oráculo
+106	verst	length	bloque contiguo; confirmar agrupación en UI con oráculo
+107	joule [J]	energy	bloque contiguo; confirmar agrupación en UI con oráculo
+108	erg [erg]	energy	bloque contiguo; confirmar agrupación en UI con oráculo
+109	calorie [cal]	energy	bloque contiguo; confirmar agrupación en UI con oráculo
+110	kilocalorie [kcal]	energy	bloque contiguo; confirmar agrupación en UI con oráculo
+111	kilowatt-hour [kWh]	energy	bloque contiguo; confirmar agrupación en UI con oráculo
+112	metre-kilogram [kGm]	energy	bloque contiguo; confirmar agrupación en UI con oráculo
+113	mega electron volt [MeV]	energy	bloque contiguo; confirmar agrupación en UI con oráculo
+114	gross	quantity	bloque contiguo; confirmar agrupación en UI con oráculo
+115	kopa	quantity	bloque contiguo; confirmar agrupación en UI con oráculo
+116	mendel	quantity	bloque contiguo; confirmar agrupación en UI con oráculo
+117	ream	quantity	bloque contiguo; confirmar agrupación en UI con oráculo
+118	unit	quantity	bloque contiguo; confirmar agrupación en UI con oráculo
+119	tuzin	quantity	bloque contiguo; confirmar agrupación en UI con oráculo
+120	bit [b]	information	bloque contiguo; confirmar agrupación en UI con oráculo
+121	byte [B]	information	bloque contiguo; confirmar agrupación en UI con oráculo
+122	kilobyte [kB]	information	bloque contiguo; confirmar agrupación en UI con oráculo
+123	megabyte [MB]	information	bloque contiguo; confirmar agrupación en UI con oráculo
+124	gigabyte [GB]	information	bloque contiguo; confirmar agrupación en UI con oráculo
+125	terabyte [TB]	information	bloque contiguo; confirmar agrupación en UI con oráculo
+126	petabyte [PB]	information	bloque contiguo; confirmar agrupación en UI con oráculo
+127	exabyte [EB]	information	bloque contiguo; confirmar agrupación en UI con oráculo
+128	grad	angle	bloque contiguo; confirmar agrupación en UI con oráculo
+129	minute	angle	bloque contiguo; confirmar agrupación en UI con oráculo
+130	radian	angle	bloque contiguo; confirmar agrupación en UI con oráculo
+131	point	angle	bloque contiguo; confirmar agrupación en UI con oráculo
+132	second	angle	bloque contiguo; confirmar agrupación en UI con oráculo
+133	degree	angle	bloque contiguo; confirmar agrupación en UI con oráculo
+134	cental [cwt]	mass	bloque contiguo; confirmar agrupación en UI con oráculo
+135	drachm	mass	bloque contiguo; confirmar agrupación en UI con oráculo
+136	pound mass [Lb]	mass	bloque contiguo; confirmar agrupación en UI con oráculo
+137	pharmacist pound [lb]	mass	bloque contiguo; confirmar agrupación en UI con oráculo
+138	gram [g]	mass	bloque contiguo; confirmar agrupación en UI con oráculo
+139	grain	mass	bloque contiguo; confirmar agrupación en UI con oráculo
+140	carat	mass	bloque contiguo; confirmar agrupación en UI con oráculo
+141	kilogram [kg]	mass	bloque contiguo; confirmar agrupación en UI con oráculo
+142	quintal	mass	bloque contiguo; confirmar agrupación en UI con oráculo
+143	microgram [micro g]	mass	bloque contiguo; confirmar agrupación en UI con oráculo
+144	miligram [mg]	mass	bloque contiguo; confirmar agrupación en UI con oráculo
+145	nanogram [ng]	mass	bloque contiguo; confirmar agrupación en UI con oráculo
+146	pikogram [pg]	mass	bloque contiguo; confirmar agrupación en UI con oráculo
+147	skrupel	mass	bloque contiguo; confirmar agrupación en UI con oráculo
+148	ton [t]	mass	bloque contiguo; confirmar agrupación en UI con oráculo
+149	ounce [oz]	mass	bloque contiguo; confirmar agrupación en UI con oráculo
+150	ounce apothecary [oz ap]	mass	bloque contiguo; confirmar agrupación en UI con oráculo
+151	kilocalorie per second [kcal/s]	power	bloque contiguo; confirmar agrupación en UI con oráculo
+152	kilowatt [kW]	power	bloque contiguo; confirmar agrupación en UI con oráculo
+153	horsepower [KM]	power	bloque contiguo; confirmar agrupación en UI con oráculo
+154	watt [W]	power	bloque contiguo; confirmar agrupación en UI con oráculo
+155	barrel	volume	bloque contiguo; confirmar agrupación en UI con oráculo
+156	bushel (english)	volume	bloque contiguo; confirmar agrupación en UI con oráculo
+157	bushel (US)	volume	bloque contiguo; confirmar agrupación en UI con oráculo
+158	butla	volume	bloque contiguo; confirmar agrupación en UI con oráculo
+159	cubic inch [in^3]	volume	bloque contiguo; confirmar agrupación en UI con oráculo
+160	cubic centymetre [ccm]	volume	bloque contiguo; confirmar agrupación en UI con oráculo
+161	cubic decymetre [dm^3]	volume	bloque contiguo; confirmar agrupación en UI con oráculo
+162	imperial gallon	volume	bloque contiguo; confirmar agrupación en UI con oráculo
+163	US gallon	volume	bloque contiguo; confirmar agrupación en UI con oráculo
+164	cubic yard [yard^3]	volume	bloque contiguo; confirmar agrupación en UI con oráculo
+165	kubik	volume	bloque contiguo; confirmar agrupación en UI con oráculo
+166	quart (english)	volume	bloque contiguo; confirmar agrupación en UI con oráculo
+167	quart (US)	volume	bloque contiguo; confirmar agrupación en UI con oráculo
+168	litre [l]	volume	bloque contiguo; confirmar agrupación en UI con oráculo
+169	cubic metre [m^3]	volume	bloque contiguo; confirmar agrupación en UI con oráculo
+170	mililitre [ml]	volume	bloque contiguo; confirmar agrupación en UI con oráculo
+171	milimetre [mm^3]	volume	bloque contiguo; confirmar agrupación en UI con oráculo
+172	cubic foot [ft^3]	volume	bloque contiguo; confirmar agrupación en UI con oráculo
+173	register ton [RT]	volume	bloque contiguo; confirmar agrupación en UI con oráculo
+174	ounce (US)	volume	bloque contiguo; confirmar agrupación en UI con oráculo
+175	acre [ac]	area	bloque contiguo; confirmar agrupación en UI con oráculo
+176	are [a]	area	bloque contiguo; confirmar agrupación en UI con oráculo
+177	square inch [in^2]	area	bloque contiguo; confirmar agrupación en UI con oráculo
+178	square centimetre [cm^2]	area	bloque contiguo; confirmar agrupación en UI con oráculo
+179	square decimetre [dm^2]	area	bloque contiguo; confirmar agrupación en UI con oráculo
+180	hectare [ha]	area	bloque contiguo; confirmar agrupación en UI con oráculo
+181	square yard [yard^2]	area	bloque contiguo; confirmar agrupación en UI con oráculo
+182	square kilometre [km^2]	area	bloque contiguo; confirmar agrupación en UI con oráculo
+183	square metre [m^2]	area	bloque contiguo; confirmar agrupación en UI con oráculo
+184	square millimetre [mm^2]	area	bloque contiguo; confirmar agrupación en UI con oráculo
+185	morga	area	bloque contiguo; confirmar agrupación en UI con oráculo
+186	square foot [ft^2]	area	bloque contiguo; confirmar agrupación en UI con oráculo
+187	tera (1E+12) [T]	prefix	bloque contiguo; confirmar agrupación en UI con oráculo
+188	giga (1E+09) [G]	prefix	bloque contiguo; confirmar agrupación en UI con oráculo
+189	mega (1E+06) [M]	prefix	bloque contiguo; confirmar agrupación en UI con oráculo
+190	kilo (1E+03) [k]	prefix	bloque contiguo; confirmar agrupación en UI con oráculo
+191	hecto (1E+02) [h]	prefix	bloque contiguo; confirmar agrupación en UI con oráculo
+192	deca (1E+01) [da]	prefix	bloque contiguo; confirmar agrupación en UI con oráculo
+193	one	prefix	bloque contiguo; confirmar agrupación en UI con oráculo
+194	decy (1E-01) [d]	prefix	bloque contiguo; confirmar agrupación en UI con oráculo
+195	centi (1E-02) [c]	prefix	bloque contiguo; confirmar agrupación en UI con oráculo
+196	milli (1E-03) [m]	prefix	bloque contiguo; confirmar agrupación en UI con oráculo
+197	micro (1E-06)	prefix	bloque contiguo; confirmar agrupación en UI con oráculo
+198	nano (1E-09) [n]	prefix	bloque contiguo; confirmar agrupación en UI con oráculo
+199	pico (1E-12) [p]	prefix	bloque contiguo; confirmar agrupación en UI con oráculo
+200	femto (1E-15) [f]	prefix	bloque contiguo; confirmar agrupación en UI con oráculo
+201	atto (1E-18) [a]	prefix	bloque contiguo; confirmar agrupación en UI con oráculo
+202	1st cosmic speed	speed	bloque contiguo; confirmar agrupación en UI con oráculo
+203	2nd cosmic speed	speed	bloque contiguo; confirmar agrupación en UI con oráculo
+204	3rd cosmic speed	speed	bloque contiguo; confirmar agrupación en UI con oráculo
+205	4th cosmic speed	speed	bloque contiguo; confirmar agrupación en UI con oráculo
+206	kilometre per hour [km/h]	speed	bloque contiguo; confirmar agrupación en UI con oráculo
+207	kilometre per second [km/s]	speed	bloque contiguo; confirmar agrupación en UI con oráculo
+208	metre per second [m/s]	speed	bloque contiguo; confirmar agrupación en UI con oráculo
+209	mile per hour [mph]	speed	bloque contiguo; confirmar agrupación en UI con oráculo
+210	light speed [c]	speed	bloque contiguo; confirmar agrupación en UI con oráculo
+211	knot [kn]	speed	bloque contiguo; confirmar agrupación en UI con oráculo
+212	Kelvin [K]	temperature	bloque contiguo; confirmar agrupación en UI con oráculo
+213	Celsjusz [C]	temperature	bloque contiguo; confirmar agrupación en UI con oráculo
+214	Fahrenheit [F]	temperature	bloque contiguo; confirmar agrupación en UI con oráculo
+215	Reaumur [R]	temperature	bloque contiguo; confirmar agrupación en UI con oráculo
+216	Rankin [Rank]	temperature	bloque contiguo; confirmar agrupación en UI con oráculo
+217	megapascal [MPa]	pressure	inferida por nombre; confirmar con oráculo
+218	kilobit [kb]	information	inferida por nombre; confirmar con oráculo
+219	megabit [Mb]	information	inferida por nombre; confirmar con oráculo
+220	gigabit [Gb]	information	inferida por nombre; confirmar con oráculo
+221	terabit [Tb]	information	inferida por nombre; confirmar con oráculo
+222	petabit [Pb]	information	inferida por nombre; confirmar con oráculo
+223	exabit [Eb]	information	inferida por nombre; confirmar con oráculo
+224	zettabit [Zb]	information	inferida por nombre; confirmar con oráculo
+225	yottabit [Yb]	information	inferida por nombre; confirmar con oráculo
+226	zettabajt [ZB]	information	inferida por nombre; confirmar con oráculo
+227	yottabajt [JB]	information	inferida por nombre; confirmar con oráculo
+228	brontobajt [BB]	information	inferida por nombre; confirmar con oráculo
+229	millimeter water [mm H2O]	pressure	inferida por nombre; confirmar con oráculo
+230	meter water [m H2O]	pressure	inferida por nombre; confirmar con oráculo
+231	decagram [dag]	mass	inferida por nombre; confirmar con oráculo
+232	hectogram [hg]	mass	inferida por nombre; confirmar con oráculo
+233	milibar [mBar]	pressure	inferida por nombre; confirmar con oráculo
+234	mil (thou)	length	inferida por nombre; confirmar con oráculo

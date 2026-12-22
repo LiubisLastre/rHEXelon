@@ -1,0 +1,6112 @@
+{
+  "meta": {
+    "executable": "hexelon.exe",
+    "versionReportedByWindow": "HEXelon MAX 6.07",
+    "sha256": "78F15B6C38A76DCCD19F9E15B7CED319857DB619577DADE5E35778689C4ED3F3",
+    "isolatedCopy": "C:\\Users\\rhex_oracle\\oracle-app\\hexelon.exe",
+    "account": "rhex_oracle",
+    "window": "455x425",
+    "initialMode": "deg",
+    "initialBase": "dec",
+    "initialDigitCount": -1,
+    "initialDigitGroup": 1,
+    "observedAt": "2026-12-18",
+    "method": "background window-directed typeText/pressKey + accessibility tree; screenshots only for errors/appearance"
+  },
+  "observations": [
+    {
+      "input": "1+2",
+      "result": "3",
+      "expression": "1+2",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default deg dec"
+    },
+    {
+      "input": "2+3*4",
+      "result": "14",
+      "expression": "2+3*4",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default deg dec"
+    },
+    {
+      "input": "(2+3)*4",
+      "result": "20",
+      "expression": "(2+3)*4",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default deg dec"
+    },
+    {
+      "input": "2^3^2",
+      "result": "64",
+      "expression": "2^3^2",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default deg dec"
+    },
+    {
+      "input": "-2^2",
+      "result": "4",
+      "expression": "-2^2",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default deg dec"
+    },
+    {
+      "input": "1.5+1",
+      "result": "2.5",
+      "expression": "1.5+1",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default deg dec"
+    },
+    {
+      "input": "1,5+1",
+      "result": "2.5",
+      "expression": "1.5+1",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default deg dec"
+    },
+    {
+      "input": "0.1+0.2",
+      "result": "0.3",
+      "expression": "0.1+0.2",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default deg dec"
+    },
+    {
+      "input": "1/3",
+      "result": "0.333333333333333",
+      "expression": "1/3",
+      "memory": "0",
+      "editCount": 2,
+      "note": "numeric precision/format defaults"
+    },
+    {
+      "input": "2/3",
+      "result": "0.666666666666667",
+      "expression": "2/3",
+      "memory": "0",
+      "editCount": 2,
+      "note": "numeric precision/format defaults"
+    },
+    {
+      "input": "1/7",
+      "result": "0.142857142857143",
+      "expression": "1/7",
+      "memory": "0",
+      "editCount": 2,
+      "note": "numeric precision/format defaults"
+    },
+    {
+      "input": "10/7",
+      "result": "1.42857142857143",
+      "expression": "10/7",
+      "memory": "0",
+      "editCount": 2,
+      "note": "numeric precision/format defaults"
+    },
+    {
+      "input": "1/9",
+      "result": "0.111111111111111",
+      "expression": "1/9",
+      "memory": "0",
+      "editCount": 2,
+      "note": "numeric precision/format defaults"
+    },
+    {
+      "input": "2/9",
+      "result": "0.222222222222222",
+      "expression": "2/9",
+      "memory": "0",
+      "editCount": 2,
+      "note": "numeric precision/format defaults"
+    },
+    {
+      "input": "Root(2)",
+      "result": "1.4142135623731",
+      "expression": "Root(2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "numeric precision/format defaults"
+    },
+    {
+      "input": "Pi",
+      "result": "3.14159265358979",
+      "expression": "Pi",
+      "memory": "0",
+      "editCount": 2,
+      "note": "numeric precision/format defaults"
+    },
+    {
+      "input": "Euler",
+      "result": "2.71828182845905",
+      "expression": "Euler",
+      "memory": "0",
+      "editCount": 2,
+      "note": "numeric precision/format defaults"
+    },
+    {
+      "input": "Ln(2)",
+      "result": "0.693147180559945",
+      "expression": "Ln(2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "numeric precision/format defaults"
+    },
+    {
+      "input": "Exp(1)",
+      "result": "2.71828182845905",
+      "expression": "Exp(1)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "numeric precision/format defaults"
+    },
+    {
+      "input": "0.1+0.2",
+      "result": "0.3",
+      "expression": "0.1+0.2",
+      "memory": "0",
+      "editCount": 2,
+      "note": "numeric precision/format defaults"
+    },
+    {
+      "input": "1.2345678901234567890",
+      "result": "1.23456789012346",
+      "expression": "1.2345678901234567890",
+      "memory": "0",
+      "editCount": 2,
+      "note": "numeric precision/format defaults"
+    },
+    {
+      "input": "123456789",
+      "result": "123`456`789",
+      "expression": "123456789",
+      "memory": "0",
+      "editCount": 2,
+      "note": "numeric precision/format defaults"
+    },
+    {
+      "input": "1234567890123456789",
+      "result": "1.23456789012346E18",
+      "expression": "1234567890123456789",
+      "memory": "0",
+      "editCount": 2,
+      "note": "numeric precision/format defaults"
+    },
+    {
+      "input": "9999999999999999999",
+      "result": "1E19",
+      "expression": "9999999999999999999",
+      "memory": "0",
+      "editCount": 2,
+      "note": "numeric precision/format defaults"
+    },
+    {
+      "input": "1/1000000",
+      "result": "1E-6",
+      "expression": "1/1000000",
+      "memory": "0",
+      "editCount": 2,
+      "note": "numeric precision/format defaults"
+    },
+    {
+      "input": "1/1000000000000",
+      "result": "1E-12",
+      "expression": "1/1000000000000",
+      "memory": "0",
+      "editCount": 2,
+      "note": "numeric precision/format defaults"
+    },
+    {
+      "input": "10^20",
+      "result": "1E20",
+      "expression": "10^20",
+      "memory": "0",
+      "editCount": 2,
+      "note": "numeric precision/format defaults"
+    },
+    {
+      "input": "10^30",
+      "result": "1E30",
+      "expression": "10^30",
+      "memory": "0",
+      "editCount": 2,
+      "note": "numeric precision/format defaults"
+    },
+    {
+      "input": "10^-1",
+      "result": "0.1",
+      "expression": "10^-1",
+      "memory": "0",
+      "editCount": 2,
+      "note": "numeric precision/format defaults"
+    },
+    {
+      "input": "10^-10",
+      "result": "1E-10",
+      "expression": "10^-10",
+      "memory": "0",
+      "editCount": 2,
+      "note": "numeric precision/format defaults"
+    },
+    {
+      "input": "10^-20",
+      "result": "1E-20",
+      "expression": "10^-20",
+      "memory": "0",
+      "editCount": 2,
+      "note": "numeric precision/format defaults"
+    },
+    {
+      "input": "1/3",
+      "result": "0.333333333333333",
+      "expression": "1/3",
+      "memory": "0",
+      "editCount": 2,
+      "note": "after F9 attempts"
+    },
+    {
+      "input": "1/3",
+      "result": "0.333333333333333",
+      "expression": "1/3",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile; DigitCount1=20"
+    },
+    {
+      "input": "2/3",
+      "result": "0.666666666666667",
+      "expression": "2/3",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile; DigitCount1=20"
+    },
+    {
+      "input": "Root(2)",
+      "result": "1.4142135623731",
+      "expression": "Root(2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile; DigitCount1=20"
+    },
+    {
+      "input": "Pi",
+      "result": "3.14159265358979",
+      "expression": "Pi",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile; DigitCount1=20"
+    },
+    {
+      "input": "Euler",
+      "result": "2.71828182845905",
+      "expression": "Euler",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile; DigitCount1=20"
+    },
+    {
+      "input": "Ln(2)",
+      "result": "0.693147180559945",
+      "expression": "Ln(2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile; DigitCount1=20"
+    },
+    {
+      "input": "Exp(1)",
+      "result": "2.71828182845905",
+      "expression": "Exp(1)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile; DigitCount1=20"
+    },
+    {
+      "input": "1/7",
+      "result": "0.142857142857143",
+      "expression": "1/7",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile; DigitCount1=20"
+    },
+    {
+      "input": "1.2345678901234567890",
+      "result": "1.23456789012346",
+      "expression": "1.2345678901234567890",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile; DigitCount1=20"
+    },
+    {
+      "input": "0.1+0.2",
+      "result": "0.3",
+      "expression": "0.1+0.2",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile; DigitCount1=20"
+    },
+    {
+      "input": "1/3",
+      "result": "0.333333333333333",
+      "expression": "1/3",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile attempt; DigitCount1=18"
+    },
+    {
+      "input": "Pi",
+      "result": "3.14159265358979",
+      "expression": "Pi",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile attempt; DigitCount1=18"
+    },
+    {
+      "input": "Root(2)",
+      "result": "1.4142135623731",
+      "expression": "Root(2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile attempt; DigitCount1=18"
+    },
+    {
+      "input": "0.1+0.2",
+      "result": "0.3",
+      "expression": "0.1+0.2",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile attempt; DigitCount1=18"
+    },
+    {
+      "input": "1/3",
+      "result": "0.333333333333333",
+      "expression": "1/3",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile attempt; DigitCount1=15"
+    },
+    {
+      "input": "Pi",
+      "result": "3.14159265358979",
+      "expression": "Pi",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile attempt; DigitCount1=15"
+    },
+    {
+      "input": "Root(2)",
+      "result": "1.4142135623731",
+      "expression": "Root(2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile attempt; DigitCount1=15"
+    },
+    {
+      "input": "0.1+0.2",
+      "result": "0.3",
+      "expression": "0.1+0.2",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile attempt; DigitCount1=15"
+    },
+    {
+      "input": "1/1000000",
+      "result": "1E-6",
+      "expression": "1/1000000",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile attempt; DigitCount1=15"
+    },
+    {
+      "input": "1/3",
+      "result": "0.333333333333333",
+      "expression": "1/3",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile attempt; DigitCount1=14"
+    },
+    {
+      "input": "Pi",
+      "result": "3.14159265358979",
+      "expression": "Pi",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile attempt; DigitCount1=14"
+    },
+    {
+      "input": "Root(2)",
+      "result": "1.4142135623731",
+      "expression": "Root(2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile attempt; DigitCount1=14"
+    },
+    {
+      "input": "0.1+0.2",
+      "result": "0.3",
+      "expression": "0.1+0.2",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile attempt; DigitCount1=14"
+    },
+    {
+      "input": "1/1000000",
+      "result": "1E-6",
+      "expression": "1/1000000",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile attempt; DigitCount1=14"
+    },
+    {
+      "input": "1/3",
+      "result": "0.333333333333333",
+      "expression": "1/3",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile attempt; DigitCount1=10"
+    },
+    {
+      "input": "Pi",
+      "result": "3.14159265358979",
+      "expression": "Pi",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile attempt; DigitCount1=10"
+    },
+    {
+      "input": "Root(2)",
+      "result": "1.4142135623731",
+      "expression": "Root(2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile attempt; DigitCount1=10"
+    },
+    {
+      "input": "0.1+0.2",
+      "result": "0.3",
+      "expression": "0.1+0.2",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile attempt; DigitCount1=10"
+    },
+    {
+      "input": "1/1000000",
+      "result": "1E-6",
+      "expression": "1/1000000",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile attempt; DigitCount1=10"
+    },
+    {
+      "input": "1/3",
+      "result": "0.333333333333333",
+      "expression": "1/3",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile attempt; DigitCount1=8"
+    },
+    {
+      "input": "Pi",
+      "result": "3.14159265358979",
+      "expression": "Pi",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile attempt; DigitCount1=8"
+    },
+    {
+      "input": "Root(2)",
+      "result": "1.4142135623731",
+      "expression": "Root(2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile attempt; DigitCount1=8"
+    },
+    {
+      "input": "0.1+0.2",
+      "result": "0.3",
+      "expression": "0.1+0.2",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile attempt; DigitCount1=8"
+    },
+    {
+      "input": "1/1000000",
+      "result": "1E-6",
+      "expression": "1/1000000",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile attempt; DigitCount1=8"
+    },
+    {
+      "input": "1/3",
+      "result": "0.33333",
+      "expression": "1/3",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile; DigitCount1=5 accepted?"
+    },
+    {
+      "input": "Pi",
+      "result": "3.14159",
+      "expression": "Pi",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile; DigitCount1=5 accepted?"
+    },
+    {
+      "input": "Root(2)",
+      "result": "1.41421",
+      "expression": "Root(2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile; DigitCount1=5 accepted?"
+    },
+    {
+      "input": "0.1+0.2",
+      "result": "0.30000",
+      "expression": "0.1+0.2",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile; DigitCount1=5 accepted?"
+    },
+    {
+      "input": "1/1000000",
+      "result": "1.00000E-6",
+      "expression": "1/1000000",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile; DigitCount1=5 accepted?"
+    },
+    {
+      "input": "123456789",
+      "result": "123`456`789.00000",
+      "expression": "123456789",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile; DigitCount1=5 accepted?"
+    },
+    {
+      "input": "1/3",
+      "result": "0.333333",
+      "expression": "1/3",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile; DigitCount1=6 accepted"
+    },
+    {
+      "input": "2/3",
+      "result": "0.666667",
+      "expression": "2/3",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile; DigitCount1=6 accepted"
+    },
+    {
+      "input": "Pi",
+      "result": "3.141593",
+      "expression": "Pi",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile; DigitCount1=6 accepted"
+    },
+    {
+      "input": "Euler",
+      "result": "2.718282",
+      "expression": "Euler",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile; DigitCount1=6 accepted"
+    },
+    {
+      "input": "Root(2)",
+      "result": "1.414214",
+      "expression": "Root(2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile; DigitCount1=6 accepted"
+    },
+    {
+      "input": "Ln(2)",
+      "result": "0.693147",
+      "expression": "Ln(2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile; DigitCount1=6 accepted"
+    },
+    {
+      "input": "Exp(1)",
+      "result": "2.718282",
+      "expression": "Exp(1)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile; DigitCount1=6 accepted"
+    },
+    {
+      "input": "0.1+0.2",
+      "result": "0.300000",
+      "expression": "0.1+0.2",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile; DigitCount1=6 accepted"
+    },
+    {
+      "input": "1/1000000",
+      "result": "1.000000E-6",
+      "expression": "1/1000000",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile; DigitCount1=6 accepted"
+    },
+    {
+      "input": "123456789",
+      "result": "123`456`789.000000",
+      "expression": "123456789",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile; DigitCount1=6 accepted"
+    },
+    {
+      "input": "1.2345678901234567890",
+      "result": "1.234568",
+      "expression": "1.2345678901234567890",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile; DigitCount1=6 accepted"
+    },
+    {
+      "input": "10^100",
+      "result": "1.000000E100",
+      "expression": "10^100",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile; DigitCount1=6 accepted"
+    },
+    {
+      "input": "10^-100",
+      "result": "1.000000E-100",
+      "expression": "10^-100",
+      "memory": "0",
+      "editCount": 2,
+      "note": "default profile; DigitCount1=6 accepted"
+    },
+    {
+      "input": "10^308",
+      "result": "1E308",
+      "expression": "10^308",
+      "memory": "0",
+      "editCount": 2,
+      "note": "range/precision default deg dec DigitCount -1"
+    },
+    {
+      "input": "10^309",
+      "result": "1E309",
+      "expression": "10^309",
+      "memory": "0",
+      "editCount": 2,
+      "note": "range/precision default deg dec DigitCount -1"
+    },
+    {
+      "input": "10^400",
+      "result": "1E400",
+      "expression": "10^400",
+      "memory": "0",
+      "editCount": 2,
+      "note": "range/precision default deg dec DigitCount -1"
+    },
+    {
+      "input": "10^1000",
+      "result": "1E1000",
+      "expression": "10^1000",
+      "memory": "0",
+      "editCount": 2,
+      "note": "range/precision default deg dec DigitCount -1"
+    },
+    {
+      "input": "10^4932",
+      "result": "1E4932",
+      "expression": "10^4932",
+      "memory": "0",
+      "editCount": 2,
+      "note": "range/precision default deg dec DigitCount -1"
+    },
+    {
+      "input": "10^4933",
+      "result": null,
+      "expression": "10^4933",
+      "memory": "0",
+      "editCount": 1,
+      "note": "range/precision default deg dec DigitCount -1"
+    },
+    {
+      "input": "2^1023",
+      "result": "8.98846567431158E307",
+      "expression": "2^1023",
+      "memory": "0",
+      "editCount": 2,
+      "note": "range/precision default deg dec DigitCount -1"
+    },
+    {
+      "input": "2^1024",
+      "result": "1.79769313486232E308",
+      "expression": "2^1024",
+      "memory": "0",
+      "editCount": 2,
+      "note": "range/precision default deg dec DigitCount -1"
+    },
+    {
+      "input": "2^16383",
+      "result": "5.94865747678616E4931",
+      "expression": "2^16383",
+      "memory": "0",
+      "editCount": 2,
+      "note": "range/precision default deg dec DigitCount -1"
+    },
+    {
+      "input": "2^16384",
+      "result": null,
+      "expression": "2^16384",
+      "memory": "0",
+      "editCount": 1,
+      "note": "range/precision default deg dec DigitCount -1"
+    },
+    {
+      "input": "1e308",
+      "result": "1E308",
+      "expression": "1e308",
+      "memory": "0",
+      "editCount": 2,
+      "note": "range/precision default deg dec DigitCount -1"
+    },
+    {
+      "input": "1e309",
+      "result": "1E309",
+      "expression": "1e309",
+      "memory": "0",
+      "editCount": 2,
+      "note": "range/precision default deg dec DigitCount -1"
+    },
+    {
+      "input": "1e400",
+      "result": "1E400",
+      "expression": "1e400",
+      "memory": "0",
+      "editCount": 2,
+      "note": "range/precision default deg dec DigitCount -1"
+    },
+    {
+      "input": "1e4932",
+      "result": "1E4932",
+      "expression": "1e4932",
+      "memory": "0",
+      "editCount": 2,
+      "note": "range/precision default deg dec DigitCount -1"
+    },
+    {
+      "input": "Root(2)^2-2",
+      "result": "-1.0842021724855E-19",
+      "expression": "Root(2)^2-2",
+      "memory": "0",
+      "editCount": 2,
+      "note": "range/precision default deg dec DigitCount -1"
+    },
+    {
+      "input": "(1/7)*7-1",
+      "result": "0",
+      "expression": "(1/7)*7-1",
+      "memory": "0",
+      "editCount": 2,
+      "note": "range/precision default deg dec DigitCount -1"
+    },
+    {
+      "input": "(1/3)*3-1",
+      "result": "0",
+      "expression": "(1/3)*3-1",
+      "memory": "0",
+      "editCount": 2,
+      "note": "range/precision default deg dec DigitCount -1"
+    },
+    {
+      "input": "Exp(Ln(2))-2",
+      "result": "0",
+      "expression": "Exp(Ln(2))-2",
+      "memory": "0",
+      "editCount": 2,
+      "note": "range/precision default deg dec DigitCount -1"
+    },
+    {
+      "input": "Sin(Pi)",
+      "result": "0.05480367",
+      "expression": "Sin(Pi)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "range/precision default deg dec DigitCount -1"
+    },
+    {
+      "input": "Cos(Pi/2)",
+      "result": "0.99962422",
+      "expression": "Cos(Pi/2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "range/precision default deg dec DigitCount -1"
+    },
+    {
+      "input": "Sin(180)",
+      "result": "0",
+      "expression": "Sin(180)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "range/precision default deg dec DigitCount -1"
+    },
+    {
+      "input": "Pi*1E18-3141592653589793238",
+      "result": "0.5",
+      "expression": "Pi*1E18-3141592653589793238",
+      "memory": "0",
+      "editCount": 2,
+      "note": "range/precision default deg dec DigitCount -1"
+    },
+    {
+      "input": "1/3*3",
+      "result": "1",
+      "expression": "1/3*3",
+      "memory": "0",
+      "editCount": 2,
+      "note": "range/precision default deg dec DigitCount -1"
+    },
+    {
+      "input": "0.1+0.2-0.3",
+      "result": "0",
+      "expression": "0.1+0.2-0.3",
+      "memory": "0",
+      "editCount": 2,
+      "note": "range/precision default deg dec DigitCount -1"
+    },
+    {
+      "input": "1000000000000000+1",
+      "result": "1E15",
+      "expression": "1000000000000000+1",
+      "memory": "0",
+      "editCount": 2,
+      "note": "range/precision default deg dec DigitCount -1"
+    },
+    {
+      "input": "-2^2",
+      "result": "4",
+      "expression": "-2^2",
+      "memory": "0",
+      "editCount": 2,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "0-2^2",
+      "result": "-4",
+      "expression": "0-2^2",
+      "memory": "0",
+      "editCount": 2,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "(-2)^2",
+      "result": "4",
+      "expression": "(-2)^2",
+      "memory": "0",
+      "editCount": 2,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "-(2^2)",
+      "result": "-4",
+      "expression": "-(2^2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "2^3^2",
+      "result": "64",
+      "expression": "2^3^2",
+      "memory": "0",
+      "editCount": 2,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "2^2^3",
+      "result": "64",
+      "expression": "2^2^3",
+      "memory": "0",
+      "editCount": 2,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "2^3!",
+      "result": "64",
+      "expression": "2^3!",
+      "memory": "0",
+      "editCount": 2,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "3!^2",
+      "result": "36",
+      "expression": "3!^2",
+      "memory": "0",
+      "editCount": 2,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "(2^3)!",
+      "result": "40`320",
+      "expression": "(2^3)!",
+      "memory": "0",
+      "editCount": 2,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "-3!",
+      "result": null,
+      "expression": "-3!",
+      "memory": "0",
+      "editCount": 1,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "(-3)!",
+      "result": null,
+      "expression": "(-3)!",
+      "memory": "0",
+      "editCount": 1,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "-0!",
+      "result": "1",
+      "expression": "-0!",
+      "memory": "0",
+      "editCount": 2,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "2*-3!",
+      "result": null,
+      "expression": "2*-3!",
+      "memory": "0",
+      "editCount": 1,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "2*3!",
+      "result": "12",
+      "expression": "2*3!",
+      "memory": "0",
+      "editCount": 2,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "(2*3)!",
+      "result": "720",
+      "expression": "(2*3)!",
+      "memory": "0",
+      "editCount": 2,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "50%+2",
+      "result": "2.5",
+      "expression": "50%+2",
+      "memory": "0",
+      "editCount": 2,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "1+50%",
+      "result": "1.5",
+      "expression": "1+50%",
+      "memory": "0",
+      "editCount": 2,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "2*50%",
+      "result": "1",
+      "expression": "2*50%",
+      "memory": "0",
+      "editCount": 2,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "2^50%",
+      "result": "1.4142135623731",
+      "expression": "2^50%",
+      "memory": "0",
+      "editCount": 2,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "50%^2",
+      "result": "0.25",
+      "expression": "50%^2",
+      "memory": "0",
+      "editCount": 2,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "-50%",
+      "result": "-0.5",
+      "expression": "-50%",
+      "memory": "0",
+      "editCount": 2,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "50%!",
+      "result": null,
+      "expression": "50%!",
+      "memory": "0",
+      "editCount": 1,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "(50%)!",
+      "result": "1",
+      "expression": "(50%)!",
+      "memory": "0",
+      "editCount": 2,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "50!%",
+      "result": null,
+      "expression": "50!%",
+      "memory": "0",
+      "editCount": 1,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "2^3%",
+      "result": "1.02101212570719",
+      "expression": "2^3%",
+      "memory": "0",
+      "editCount": 2,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "2%^3",
+      "result": "8E-6",
+      "expression": "2%^3",
+      "memory": "0",
+      "editCount": 2,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "8/4/2",
+      "result": "1",
+      "expression": "8/4/2",
+      "memory": "0",
+      "editCount": 2,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "8/4*2",
+      "result": "4",
+      "expression": "8/4*2",
+      "memory": "0",
+      "editCount": 2,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "8-4-2",
+      "result": "2",
+      "expression": "8-4-2",
+      "memory": "0",
+      "editCount": 2,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "8-4+2",
+      "result": "6",
+      "expression": "8-4+2",
+      "memory": "0",
+      "editCount": 2,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "8+4-2",
+      "result": "10",
+      "expression": "8+4-2",
+      "memory": "0",
+      "editCount": 2,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "1+2==3",
+      "result": "1",
+      "expression": "1+2==3",
+      "memory": "0",
+      "editCount": 2,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "1==1+2",
+      "result": "0",
+      "expression": "1==1+2",
+      "memory": "0",
+      "editCount": 2,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "2==2<3",
+      "result": "1",
+      "expression": "2==2<3",
+      "memory": "0",
+      "editCount": 2,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "1<2<3",
+      "result": "1",
+      "expression": "1<2<3",
+      "memory": "0",
+      "editCount": 2,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "3>2>1",
+      "result": "0",
+      "expression": "3>2>1",
+      "memory": "0",
+      "editCount": 2,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "1<2==1",
+      "result": "1",
+      "expression": "1<2==1",
+      "memory": "0",
+      "editCount": 2,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "2<3==1",
+      "result": "1",
+      "expression": "2<3==1",
+      "memory": "0",
+      "editCount": 2,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "1==2==3",
+      "result": "0",
+      "expression": "1==2==3",
+      "memory": "0",
+      "editCount": 2,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "2<>3==1",
+      "result": "1",
+      "expression": "2<>3==1",
+      "memory": "0",
+      "editCount": 2,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "+2",
+      "result": null,
+      "expression": "+2",
+      "memory": "0",
+      "editCount": 1,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "++2",
+      "result": null,
+      "expression": "++2",
+      "memory": "0",
+      "editCount": 1,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "2++3",
+      "result": null,
+      "expression": "2++3",
+      "memory": "0",
+      "editCount": 1,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "2-+3",
+      "result": null,
+      "expression": "2-+3",
+      "memory": "0",
+      "editCount": 1,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "2(3)",
+      "result": null,
+      "expression": "2(3)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "2Pi",
+      "result": null,
+      "expression": "2Pi",
+      "memory": "0",
+      "editCount": 1,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "(2)(3)",
+      "result": null,
+      "expression": "(2)(3)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "2--3",
+      "result": "5",
+      "expression": "2--3",
+      "memory": "0",
+      "editCount": 2,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": "2---3",
+      "result": null,
+      "expression": "2---3",
+      "memory": "0",
+      "editCount": 1,
+      "note": "precedence/associativity/lexical; default deg dec"
+    },
+    {
+      "input": ",5",
+      "result": "0.5",
+      "expression": ".5",
+      "memory": "0",
+      "editCount": 2,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": ".5",
+      "result": "0.5",
+      "expression": ".5",
+      "memory": "0",
+      "editCount": 2,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": "1.",
+      "result": null,
+      "expression": "1.",
+      "memory": "0",
+      "editCount": 1,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": "1,",
+      "result": null,
+      "expression": "1.",
+      "memory": "0",
+      "editCount": 1,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": "1,234",
+      "result": "1.234",
+      "expression": "1.234",
+      "memory": "0",
+      "editCount": 2,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": "1.234",
+      "result": "1.234",
+      "expression": "1.234",
+      "memory": "0",
+      "editCount": 2,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": "1.234,56",
+      "result": null,
+      "expression": "1.234.56",
+      "memory": "0",
+      "editCount": 1,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": "1,234.56",
+      "result": null,
+      "expression": "1.234.56",
+      "memory": "0",
+      "editCount": 1,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": "1`234",
+      "result": "1`234",
+      "expression": "1234",
+      "memory": "0",
+      "editCount": 2,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": "12`345.67",
+      "result": "12`345.67",
+      "expression": "12345.67",
+      "memory": "0",
+      "editCount": 2,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": "1 2",
+      "result": "12",
+      "expression": "12",
+      "memory": "0",
+      "editCount": 2,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": " 1 + 2 ",
+      "result": "3",
+      "expression": "1+2",
+      "memory": "0",
+      "editCount": 2,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": "1e3",
+      "result": "1`000",
+      "expression": "1e3",
+      "memory": "0",
+      "editCount": 2,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": "1E3",
+      "result": "1`000",
+      "expression": "1E3",
+      "memory": "0",
+      "editCount": 2,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": "1e+3",
+      "result": "1`000",
+      "expression": "1e+3",
+      "memory": "0",
+      "editCount": 2,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": "1E+3",
+      "result": "1`000",
+      "expression": "1E+3",
+      "memory": "0",
+      "editCount": 2,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": "1e-3",
+      "result": "0.001",
+      "expression": "1e-3",
+      "memory": "0",
+      "editCount": 2,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": "1e",
+      "result": null,
+      "expression": "1e",
+      "memory": "0",
+      "editCount": 1,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": "e3",
+      "result": null,
+      "expression": "e3",
+      "memory": "0",
+      "editCount": 1,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": ".5e2",
+      "result": "50",
+      "expression": ".5e2",
+      "memory": "0",
+      "editCount": 2,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": ",5e2",
+      "result": "50",
+      "expression": ".5e2",
+      "memory": "0",
+      "editCount": 2,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": "1e3.5",
+      "result": null,
+      "expression": "1e3.5",
+      "memory": "0",
+      "editCount": 1,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": "1e4932",
+      "result": "1E4932",
+      "expression": "1e4932",
+      "memory": "0",
+      "editCount": 2,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": "1.1897314953572317e4932",
+      "result": "1.18973149535723E4932",
+      "expression": "1.1897314953572317e4932",
+      "memory": "0",
+      "editCount": 2,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": "1.1897314953572318e4932",
+      "result": null,
+      "expression": "1.1897314953572318e4932",
+      "memory": "0",
+      "editCount": 1,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": "1.2e4932",
+      "result": null,
+      "expression": "1.2e4932",
+      "memory": "0",
+      "editCount": 1,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": "1e-4932",
+      "result": "0",
+      "expression": "1e-4932",
+      "memory": "0",
+      "editCount": 2,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": "1e-4933",
+      "result": "0",
+      "expression": "1e-4933",
+      "memory": "0",
+      "editCount": 2,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": "1e-4951",
+      "result": "0",
+      "expression": "1e-4951",
+      "memory": "0",
+      "editCount": 2,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": "1e-4952",
+      "result": "0",
+      "expression": "1e-4952",
+      "memory": "0",
+      "editCount": 2,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": "10^14",
+      "result": "100`000`000`000`000",
+      "expression": "10^14",
+      "memory": "0",
+      "editCount": 2,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": "10^15",
+      "result": "1E15",
+      "expression": "10^15",
+      "memory": "0",
+      "editCount": 2,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": "10^16",
+      "result": "1E16",
+      "expression": "10^16",
+      "memory": "0",
+      "editCount": 2,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": "999999999999999",
+      "result": "999`999`999`999`999",
+      "expression": "999999999999999",
+      "memory": "0",
+      "editCount": 2,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": "0.0001",
+      "result": "0.0001",
+      "expression": "0.0001",
+      "memory": "0",
+      "editCount": 2,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": "0.00001",
+      "result": "1E-5",
+      "expression": "0.00001",
+      "memory": "0",
+      "editCount": 2,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": "0.000001",
+      "result": "1E-6",
+      "expression": "0.000001",
+      "memory": "0",
+      "editCount": 2,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": "0.000123456789",
+      "result": "0.000123456789",
+      "expression": "0.000123456789",
+      "memory": "0",
+      "editCount": 2,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": "123456.7890123456",
+      "result": "123`456.789012346",
+      "expression": "123456.7890123456",
+      "memory": "0",
+      "editCount": 2,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": "-0",
+      "result": "0",
+      "expression": "-0",
+      "memory": "0",
+      "editCount": 2,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": "0*-1",
+      "result": "0",
+      "expression": "0*-1",
+      "memory": "0",
+      "editCount": 2,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": "-0.0",
+      "result": "0",
+      "expression": "-0.0",
+      "memory": "0",
+      "editCount": 2,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": "sin(30)",
+      "result": "0.5",
+      "expression": "sin(30)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": "Sin (30)",
+      "result": "0.5",
+      "expression": "Sin(30)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": "PI",
+      "result": "3.14159265358979",
+      "expression": "PI",
+      "memory": "0",
+      "editCount": 2,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": "pi",
+      "result": "3.14159265358979",
+      "expression": "pi",
+      "memory": "0",
+      "editCount": 2,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": "EULER",
+      "result": "2.71828182845905",
+      "expression": "EULER",
+      "memory": "0",
+      "editCount": 2,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": "euler",
+      "result": "2.71828182845905",
+      "expression": "euler",
+      "memory": "0",
+      "editCount": 2,
+      "note": "literals/format/case sensitivity; default deg dec -1"
+    },
+    {
+      "input": "2+1",
+      "result": "3",
+      "expression": "2+1",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-001 (deg, dec, default digits)",
+      "docId": "DOC-001",
+      "docExpected": "3",
+      "docMode": "(default)"
+    },
+    {
+      "input": "2.6+1.4",
+      "result": "4",
+      "expression": "2.6+1.4",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-002 (deg, dec, default digits)",
+      "docId": "DOC-002",
+      "docExpected": "4",
+      "docMode": "(default)"
+    },
+    {
+      "input": "3+-1",
+      "result": "2",
+      "expression": "3+-1",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-003 (deg, dec, default digits)",
+      "docId": "DOC-003",
+      "docExpected": "2",
+      "docMode": "(default)"
+    },
+    {
+      "input": "5-3",
+      "result": "2",
+      "expression": "5-3",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-004 (deg, dec, default digits)",
+      "docId": "DOC-004",
+      "docExpected": "2",
+      "docMode": "(default)"
+    },
+    {
+      "input": "5--3",
+      "result": "8",
+      "expression": "5--3",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-005 (deg, dec, default digits)",
+      "docId": "DOC-005",
+      "docExpected": "8",
+      "docMode": "(default)"
+    },
+    {
+      "input": "-5--3",
+      "result": "-2",
+      "expression": "-5--3",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-006 (deg, dec, default digits)",
+      "docId": "DOC-006",
+      "docExpected": "-2",
+      "docMode": "(default)"
+    },
+    {
+      "input": "3*5",
+      "result": "15",
+      "expression": "3*5",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-007 (deg, dec, default digits)",
+      "docId": "DOC-007",
+      "docExpected": "15",
+      "docMode": "(default)"
+    },
+    {
+      "input": "3*0",
+      "result": "0",
+      "expression": "3*0",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-008 (deg, dec, default digits)",
+      "docId": "DOC-008",
+      "docExpected": "0",
+      "docMode": "(default)"
+    },
+    {
+      "input": "8/2",
+      "result": "4",
+      "expression": "8/2",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-009 (deg, dec, default digits)",
+      "docId": "DOC-009",
+      "docExpected": "4",
+      "docMode": "(default)"
+    },
+    {
+      "input": "8/-2",
+      "result": "-4",
+      "expression": "8/-2",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-010 (deg, dec, default digits)",
+      "docId": "DOC-010",
+      "docExpected": "-4",
+      "docMode": "(default)"
+    },
+    {
+      "input": "2/0",
+      "result": null,
+      "expression": "2/0",
+      "memory": "0",
+      "editCount": 1,
+      "note": "doc-audit DOC-011 (deg, dec, default digits)",
+      "docId": "DOC-011",
+      "docExpected": "error",
+      "docMode": "(default)"
+    },
+    {
+      "input": "2^3",
+      "result": "8",
+      "expression": "2^3",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-012 (deg, dec, default digits)",
+      "docId": "DOC-012",
+      "docExpected": "8",
+      "docMode": "(default)"
+    },
+    {
+      "input": "2^-3",
+      "result": "0.125",
+      "expression": "2^-3",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-013 (deg, dec, default digits)",
+      "docId": "DOC-013",
+      "docExpected": "0,125",
+      "docMode": "(default)"
+    },
+    {
+      "input": "5%",
+      "result": "0.05",
+      "expression": "5%",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-014 (deg, dec, default digits)",
+      "docId": "DOC-014",
+      "docExpected": "0,05",
+      "docMode": "(default)"
+    },
+    {
+      "input": "100%",
+      "result": "1",
+      "expression": "100%",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-015 (deg, dec, default digits)",
+      "docId": "DOC-015",
+      "docExpected": "1",
+      "docMode": "(default)"
+    },
+    {
+      "input": "150%",
+      "result": "1.5",
+      "expression": "150%",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-016 (deg, dec, default digits)",
+      "docId": "DOC-016",
+      "docExpected": "1,5",
+      "docMode": "(default)"
+    },
+    {
+      "input": "4!",
+      "result": "24",
+      "expression": "4!",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-017 (deg, dec, default digits)",
+      "docId": "DOC-017",
+      "docExpected": "24",
+      "docMode": "(default)"
+    },
+    {
+      "input": "4.5!",
+      "result": "24",
+      "expression": "4.5!",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-018 (deg, dec, default digits)",
+      "docId": "DOC-018",
+      "docExpected": "24",
+      "docMode": "(default)"
+    },
+    {
+      "input": "1!",
+      "result": "1",
+      "expression": "1!",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-019 (deg, dec, default digits)",
+      "docId": "DOC-019",
+      "docExpected": "1",
+      "docMode": "(default)"
+    },
+    {
+      "input": "0!",
+      "result": "1",
+      "expression": "0!",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-020 (deg, dec, default digits)",
+      "docId": "DOC-020",
+      "docExpected": "1",
+      "docMode": "(default)"
+    },
+    {
+      "input": "-2!",
+      "result": null,
+      "expression": "-2!",
+      "memory": "0",
+      "editCount": 1,
+      "note": "doc-audit DOC-021 (deg, dec, default digits)",
+      "docId": "DOC-021",
+      "docExpected": "error",
+      "docMode": "(default)"
+    },
+    {
+      "input": "2<3",
+      "result": "1",
+      "expression": "2<3",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-022 (deg, dec, default digits)",
+      "docId": "DOC-022",
+      "docExpected": "1",
+      "docMode": "(default)"
+    },
+    {
+      "input": "2<2",
+      "result": "0",
+      "expression": "2<2",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-023 (deg, dec, default digits)",
+      "docId": "DOC-023",
+      "docExpected": "0",
+      "docMode": "(default)"
+    },
+    {
+      "input": "2<1",
+      "result": "0",
+      "expression": "2<1",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-024 (deg, dec, default digits)",
+      "docId": "DOC-024",
+      "docExpected": "0",
+      "docMode": "(default)"
+    },
+    {
+      "input": "4>3",
+      "result": "1",
+      "expression": "4>3",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-025 (deg, dec, default digits)",
+      "docId": "DOC-025",
+      "docExpected": "1",
+      "docMode": "(default)"
+    },
+    {
+      "input": "4>4",
+      "result": "0",
+      "expression": "4>4",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-026 (deg, dec, default digits)",
+      "docId": "DOC-026",
+      "docExpected": "0",
+      "docMode": "(default)"
+    },
+    {
+      "input": "4==4",
+      "result": "1",
+      "expression": "4==4",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-027 (deg, dec, default digits)",
+      "docId": "DOC-027",
+      "docExpected": "1",
+      "docMode": "(default)"
+    },
+    {
+      "input": "4==3",
+      "result": "0",
+      "expression": "4==3",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-028 (deg, dec, default digits)",
+      "docId": "DOC-028",
+      "docExpected": "0",
+      "docMode": "(default)"
+    },
+    {
+      "input": "4<>3",
+      "result": "1",
+      "expression": "4<>3",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-029 (deg, dec, default digits)",
+      "docId": "DOC-029",
+      "docExpected": "1",
+      "docMode": "(default)"
+    },
+    {
+      "input": "4<>4",
+      "result": "0",
+      "expression": "4<>4",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-030 (deg, dec, default digits)",
+      "docId": "DOC-030",
+      "docExpected": "0",
+      "docMode": "(default)"
+    },
+    {
+      "input": "3<=4",
+      "result": "1",
+      "expression": "3<=4",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-031 (deg, dec, default digits)",
+      "docId": "DOC-031",
+      "docExpected": "1",
+      "docMode": "(default)"
+    },
+    {
+      "input": "3<=3",
+      "result": "1",
+      "expression": "3<=3",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-032 (deg, dec, default digits)",
+      "docId": "DOC-032",
+      "docExpected": "1",
+      "docMode": "(default)"
+    },
+    {
+      "input": "3<=2",
+      "result": "0",
+      "expression": "3<=2",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-033 (deg, dec, default digits)",
+      "docId": "DOC-033",
+      "docExpected": "0",
+      "docMode": "(default)"
+    },
+    {
+      "input": "5>=4",
+      "result": "1",
+      "expression": "5>=4",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-034 (deg, dec, default digits)",
+      "docId": "DOC-034",
+      "docExpected": "1",
+      "docMode": "(default)"
+    },
+    {
+      "input": "5>=5",
+      "result": "1",
+      "expression": "5>=5",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-035 (deg, dec, default digits)",
+      "docId": "DOC-035",
+      "docExpected": "1",
+      "docMode": "(default)"
+    },
+    {
+      "input": "5>=6",
+      "result": "0",
+      "expression": "5>=6",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-036 (deg, dec, default digits)",
+      "docId": "DOC-036",
+      "docExpected": "0",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Exp(1)",
+      "result": "2.71828182845905",
+      "expression": "Exp(1)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-037 (deg, dec, default digits)",
+      "docId": "DOC-037",
+      "docExpected": "2,71828182845904524",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Exp(2)",
+      "result": "7.38905609893065",
+      "expression": "Exp(2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-038 (deg, dec, default digits)",
+      "docId": "DOC-038",
+      "docExpected": "7,38905609893065023",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Combinations(10;3)",
+      "result": "120",
+      "expression": "Combinations(10;3)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-039 (deg, dec, default digits)",
+      "docId": "DOC-039",
+      "docExpected": "120",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Combinations(8;2)",
+      "result": "28",
+      "expression": "Combinations(8;2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-040 (deg, dec, default digits)",
+      "docId": "DOC-040",
+      "docExpected": "28",
+      "docMode": "(default)"
+    },
+    {
+      "input": "CombinationsA(10;3)",
+      "result": "220",
+      "expression": "CombinationsA(10;3)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-041 (deg, dec, default digits)",
+      "docId": "DOC-041",
+      "docExpected": "220",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Abs(-1)",
+      "result": "1",
+      "expression": "Abs(-1)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-042 (deg, dec, default digits)",
+      "docId": "DOC-042",
+      "docExpected": "1",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Abs(1)",
+      "result": "1",
+      "expression": "Abs(1)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-043 (deg, dec, default digits)",
+      "docId": "DOC-043",
+      "docExpected": "1",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Abs(0)",
+      "result": "0",
+      "expression": "Abs(0)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-044 (deg, dec, default digits)",
+      "docId": "DOC-044",
+      "docExpected": "0",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Permutations(5)",
+      "result": "120",
+      "expression": "Permutations(5)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-045 (deg, dec, default digits)",
+      "docId": "DOC-045",
+      "docExpected": "120",
+      "docMode": "(default)"
+    },
+    {
+      "input": "PermutationsA(18;5;3;4)",
+      "result": "370`507`737`600",
+      "expression": "PermutationsA(18;5;3;4)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-046 (deg, dec, default digits)",
+      "docId": "DOC-046",
+      "docExpected": "370507737600",
+      "docMode": "(default)"
+    },
+    {
+      "input": "PermutationsA(11;2;2;2)",
+      "result": "4`989`600",
+      "expression": "PermutationsA(11;2;2;2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-047 (deg, dec, default digits)",
+      "docId": "DOC-047",
+      "docExpected": "4989600",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Root(9;2)",
+      "result": "3",
+      "expression": "Root(9;2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-048 (deg, dec, default digits)",
+      "docId": "DOC-048",
+      "docExpected": "3",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Root(9)",
+      "result": "3",
+      "expression": "Root(9)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-049 (deg, dec, default digits)",
+      "docId": "DOC-049",
+      "docExpected": "3",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Root(-8;3)",
+      "result": "-2",
+      "expression": "Root(-8;3)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-050 (deg, dec, default digits)",
+      "docId": "DOC-050",
+      "docExpected": "-2",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Root(-8;-3)",
+      "result": "-0.5",
+      "expression": "Root(-8;-3)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-051 (deg, dec, default digits)",
+      "docId": "DOC-051",
+      "docExpected": "-0,5",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Root(8;-3)",
+      "result": "0.5",
+      "expression": "Root(8;-3)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-052 (deg, dec, default digits)",
+      "docId": "DOC-052",
+      "docExpected": "0,5",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Mod(11;4)",
+      "result": "3",
+      "expression": "Mod(11;4)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-053 (deg, dec, default digits)",
+      "docId": "DOC-053",
+      "docExpected": "3",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Mod(6;2)",
+      "result": "0",
+      "expression": "Mod(6;2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-054 (deg, dec, default digits)",
+      "docId": "DOC-054",
+      "docExpected": "0",
+      "docMode": "(default)"
+    },
+    {
+      "input": "AverageA(2;2;2)",
+      "result": "2",
+      "expression": "AverageA(2;2;2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-055 (deg, dec, default digits)",
+      "docId": "DOC-055",
+      "docExpected": "2",
+      "docMode": "(default)"
+    },
+    {
+      "input": "AverageA(1;2;3)",
+      "result": "2",
+      "expression": "AverageA(1;2;3)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-056 (deg, dec, default digits)",
+      "docId": "DOC-056",
+      "docExpected": "2",
+      "docMode": "(default)"
+    },
+    {
+      "input": "AverageA(2)",
+      "result": null,
+      "expression": "AverageA(2)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "doc-audit DOC-057 (deg, dec, default digits)",
+      "docId": "DOC-057",
+      "docExpected": "2",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Variations(4;2)",
+      "result": "12",
+      "expression": "Variations(4;2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-058 (deg, dec, default digits)",
+      "docId": "DOC-058",
+      "docExpected": "12",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Variations(9;4)",
+      "result": "3`024",
+      "expression": "Variations(9;4)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-059 (deg, dec, default digits)",
+      "docId": "DOC-059",
+      "docExpected": "3024",
+      "docMode": "(default)"
+    },
+    {
+      "input": "VariationsA(4;2)",
+      "result": "16",
+      "expression": "VariationsA(4;2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-060 (deg, dec, default digits)",
+      "docId": "DOC-060",
+      "docExpected": "16",
+      "docMode": "(default)"
+    },
+    {
+      "input": "VariationsA(6;2)",
+      "result": "36",
+      "expression": "VariationsA(6;2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-061 (deg, dec, default digits)",
+      "docId": "DOC-061",
+      "docExpected": "36",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Ln(1)",
+      "result": "0",
+      "expression": "Ln(1)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-062 (deg, dec, default digits)",
+      "docId": "DOC-062",
+      "docExpected": "0",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Ln(2)",
+      "result": "0.693147180559945",
+      "expression": "Ln(2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-063 (deg, dec, default digits)",
+      "docId": "DOC-063",
+      "docExpected": "0,693147180559945309",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Log10(10)",
+      "result": "1",
+      "expression": "Log10(10)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-064 (deg, dec, default digits)",
+      "docId": "DOC-064",
+      "docExpected": "1",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Log10(1)",
+      "result": "0",
+      "expression": "Log10(1)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-065 (deg, dec, default digits)",
+      "docId": "DOC-065",
+      "docExpected": "0",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Log10(0.5)",
+      "result": "-0.301029995663981",
+      "expression": "Log10(0.5)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-066 (deg, dec, default digits)",
+      "docId": "DOC-066",
+      "docExpected": "-0,301029995663981195",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Log2(1)",
+      "result": "0",
+      "expression": "Log2(1)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-067 (deg, dec, default digits)",
+      "docId": "DOC-067",
+      "docExpected": "0",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Log2(2)",
+      "result": "1",
+      "expression": "Log2(2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-068 (deg, dec, default digits)",
+      "docId": "DOC-068",
+      "docExpected": "1",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Log2(3)",
+      "result": "1.58496250072116",
+      "expression": "Log2(3)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-069 (deg, dec, default digits)",
+      "docId": "DOC-069",
+      "docExpected": "1,58496250072115618",
+      "docMode": "(default)"
+    },
+    {
+      "input": "LogN(2;2)",
+      "result": "1",
+      "expression": "LogN(2;2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-070 (deg, dec, default digits)",
+      "docId": "DOC-070",
+      "docExpected": "1",
+      "docMode": "(default)"
+    },
+    {
+      "input": "LogN(4;3)",
+      "result": "1.26185950714291",
+      "expression": "LogN(4;3)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-071 (deg, dec, default digits)",
+      "docId": "DOC-071",
+      "docExpected": "1,26185950714291487",
+      "docMode": "(default)"
+    },
+    {
+      "input": "CosH(2)",
+      "result": "3.76219569108363",
+      "expression": "CosH(2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-072 (deg, dec, default digits)",
+      "docId": "DOC-072",
+      "docExpected": "3,76219569108363146",
+      "docMode": "(default)"
+    },
+    {
+      "input": "SinH(2)",
+      "result": "3.62686040784702",
+      "expression": "SinH(2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-073 (deg, dec, default digits)",
+      "docId": "DOC-073",
+      "docExpected": "3,62686040784701877",
+      "docMode": "(default)"
+    },
+    {
+      "input": "TanH(2)",
+      "result": "0.964027580075817",
+      "expression": "TanH(2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-074 (deg, dec, default digits)",
+      "docId": "DOC-074",
+      "docExpected": "0,964027580075816884",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Cos(45)",
+      "result": "0.70710678",
+      "expression": "Cos(45)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-075 (deg, dec, default digits)",
+      "docId": "DOC-075",
+      "docExpected": "0,70710678",
+      "docMode": "deg"
+    },
+    {
+      "input": "Cos(270)",
+      "result": "0",
+      "expression": "Cos(270)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-078 (deg, dec, default digits)",
+      "docId": "DOC-078",
+      "docExpected": "0",
+      "docMode": "deg"
+    },
+    {
+      "input": "Sin(45)",
+      "result": "0.70710678",
+      "expression": "Sin(45)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-080 (deg, dec, default digits)",
+      "docId": "DOC-080",
+      "docExpected": "0,70710678",
+      "docMode": "deg"
+    },
+    {
+      "input": "Sin(180)",
+      "result": "0",
+      "expression": "Sin(180)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-084 (deg, dec, default digits)",
+      "docId": "DOC-084",
+      "docExpected": "0",
+      "docMode": "deg"
+    },
+    {
+      "input": "Tan(45)",
+      "result": "1",
+      "expression": "Tan(45)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-085 (deg, dec, default digits)",
+      "docId": "DOC-085",
+      "docExpected": "1",
+      "docMode": "deg"
+    },
+    {
+      "input": "ACos(1)",
+      "result": "0",
+      "expression": "ACos(1)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-087 (deg, dec, default digits)",
+      "docId": "DOC-087",
+      "docExpected": "0",
+      "docMode": "deg"
+    },
+    {
+      "input": "ASin(1)",
+      "result": "90",
+      "expression": "ASin(1)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-088 (deg, dec, default digits)",
+      "docId": "DOC-088",
+      "docExpected": "90",
+      "docMode": "deg"
+    },
+    {
+      "input": "ATan(1)",
+      "result": "45",
+      "expression": "ATan(1)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-089 (deg, dec, default digits)",
+      "docId": "DOC-089",
+      "docExpected": "45",
+      "docMode": "deg"
+    },
+    {
+      "input": "Sign(-5)",
+      "result": "-1",
+      "expression": "Sign(-5)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-090 (deg, dec, default digits)",
+      "docId": "DOC-090",
+      "docExpected": "-1",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Sign(3)",
+      "result": "1",
+      "expression": "Sign(3)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-091 (deg, dec, default digits)",
+      "docId": "DOC-091",
+      "docExpected": "1",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Sign(0)",
+      "result": "0",
+      "expression": "Sign(0)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-092 (deg, dec, default digits)",
+      "docId": "DOC-092",
+      "docExpected": "0",
+      "docMode": "(default)"
+    },
+    {
+      "input": "If(1==1;10;20)",
+      "result": "10",
+      "expression": "If(1==1;10;20)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-093 (deg, dec, default digits)",
+      "docId": "DOC-093",
+      "docExpected": "10",
+      "docMode": "(default)"
+    },
+    {
+      "input": "If(1>2;10;20)",
+      "result": "20",
+      "expression": "If(1>2;10;20)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-094 (deg, dec, default digits)",
+      "docId": "DOC-094",
+      "docExpected": "20",
+      "docMode": "(default)"
+    },
+    {
+      "input": "If(1==2;10;20)",
+      "result": "20",
+      "expression": "If(1==2;10;20)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-095 (deg, dec, default digits)",
+      "docId": "DOC-095",
+      "docExpected": "20",
+      "docMode": "(default)"
+    },
+    {
+      "input": "If(3>2;10;20)",
+      "result": "10",
+      "expression": "If(3>2;10;20)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-096 (deg, dec, default digits)",
+      "docId": "DOC-096",
+      "docExpected": "10",
+      "docMode": "(default)"
+    },
+    {
+      "input": "If(4+2>3;Sin(Pi);Cos(Pi))",
+      "result": "0.05480367",
+      "expression": "If(4+2>3;Sin(Pi);Cos(Pi))",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-097 (deg, dec, default digits)",
+      "docId": "DOC-097",
+      "docExpected": "0,05480367",
+      "docMode": "(default)"
+    },
+    {
+      "input": "And(1;1)",
+      "result": "1",
+      "expression": "And(1;1)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-098 (deg, dec, default digits)",
+      "docId": "DOC-098",
+      "docExpected": "1",
+      "docMode": "(default)"
+    },
+    {
+      "input": "And(1;0)",
+      "result": "0",
+      "expression": "And(1;0)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-099 (deg, dec, default digits)",
+      "docId": "DOC-099",
+      "docExpected": "0",
+      "docMode": "(default)"
+    },
+    {
+      "input": "And(2>1;3>2)",
+      "result": "1",
+      "expression": "And(2>1;3>2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-100 (deg, dec, default digits)",
+      "docId": "DOC-100",
+      "docExpected": "1",
+      "docMode": "(default)"
+    },
+    {
+      "input": "And(2>=1;3<2)",
+      "result": "0",
+      "expression": "And(2>=1;3<2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-101 (deg, dec, default digits)",
+      "docId": "DOC-101",
+      "docExpected": "0",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Or(1;0;0;0;0)",
+      "result": "1",
+      "expression": "Or(1;0;0;0;0)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-102 (deg, dec, default digits)",
+      "docId": "DOC-102",
+      "docExpected": "1",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Or(0;0;0;0;0;0)",
+      "result": "0",
+      "expression": "Or(0;0;0;0;0;0)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-103 (deg, dec, default digits)",
+      "docId": "DOC-103",
+      "docExpected": "0",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Or(2>1;1>2)",
+      "result": "1",
+      "expression": "Or(2>1;1>2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-104 (deg, dec, default digits)",
+      "docId": "DOC-104",
+      "docExpected": "1",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Or(2<=1;3<2)",
+      "result": "0",
+      "expression": "Or(2<=1;3<2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-105 (deg, dec, default digits)",
+      "docId": "DOC-105",
+      "docExpected": "0",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Not(1)",
+      "result": "0",
+      "expression": "Not(1)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-106 (deg, dec, default digits)",
+      "docId": "DOC-106",
+      "docExpected": "0",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Not(0)",
+      "result": "1",
+      "expression": "Not(0)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-107 (deg, dec, default digits)",
+      "docId": "DOC-107",
+      "docExpected": "1",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Not(2>1)",
+      "result": "0",
+      "expression": "Not(2>1)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-108 (deg, dec, default digits)",
+      "docId": "DOC-108",
+      "docExpected": "0",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Not(2<=1)",
+      "result": "1",
+      "expression": "Not(2<=1)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-109 (deg, dec, default digits)",
+      "docId": "DOC-109",
+      "docExpected": "1",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Int(2.7)",
+      "result": "2",
+      "expression": "Int(2.7)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-110 (deg, dec, default digits)",
+      "docId": "DOC-110",
+      "docExpected": "2",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Int(-2.7)",
+      "result": "-2",
+      "expression": "Int(-2.7)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-111 (deg, dec, default digits)",
+      "docId": "DOC-111",
+      "docExpected": "-2",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Int(3.5)",
+      "result": "3",
+      "expression": "Int(3.5)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-112 (deg, dec, default digits)",
+      "docId": "DOC-112",
+      "docExpected": "3",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Int(-3.5)",
+      "result": "-3",
+      "expression": "Int(-3.5)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-113 (deg, dec, default digits)",
+      "docId": "DOC-113",
+      "docExpected": "-3",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Div(8;4)",
+      "result": "2",
+      "expression": "Div(8;4)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-114 (deg, dec, default digits)",
+      "docId": "DOC-114",
+      "docExpected": "2",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Div(5;2.5)",
+      "result": "2",
+      "expression": "Div(5;2.5)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-115 (deg, dec, default digits)",
+      "docId": "DOC-115",
+      "docExpected": "2",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Div(5;2.6)",
+      "result": "1",
+      "expression": "Div(5;2.6)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-116 (deg, dec, default digits)",
+      "docId": "DOC-116",
+      "docExpected": "1",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Div(5;2)",
+      "result": "2",
+      "expression": "Div(5;2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-117 (deg, dec, default digits)",
+      "docId": "DOC-117",
+      "docExpected": "2",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Div(-9;4)",
+      "result": "-2",
+      "expression": "Div(-9;4)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-118 (deg, dec, default digits)",
+      "docId": "DOC-118",
+      "docExpected": "-2",
+      "docMode": "(default)"
+    },
+    {
+      "input": "BitLeft(7;1)",
+      "result": "14",
+      "expression": "BitLeft(7;1)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-119 (deg, dec, default digits)",
+      "docId": "DOC-119",
+      "docExpected": "14",
+      "docMode": "(default)"
+    },
+    {
+      "input": "BitRight(8;1)",
+      "result": "4",
+      "expression": "BitRight(8;1)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-120 (deg, dec, default digits)",
+      "docId": "DOC-120",
+      "docExpected": "4",
+      "docMode": "(default)"
+    },
+    {
+      "input": "BitAnd(234;134)",
+      "result": "130",
+      "expression": "BitAnd(234;134)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-121 (deg, dec, default digits)",
+      "docId": "DOC-121",
+      "docExpected": "130",
+      "docMode": "(default)"
+    },
+    {
+      "input": "BitAnd(21;13)",
+      "result": "5",
+      "expression": "BitAnd(21;13)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-122 (deg, dec, default digits)",
+      "docId": "DOC-122",
+      "docExpected": "5",
+      "docMode": "(default)"
+    },
+    {
+      "input": "BitOr(234;134)",
+      "result": "238",
+      "expression": "BitOr(234;134)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-123 (deg, dec, default digits)",
+      "docId": "DOC-123",
+      "docExpected": "238",
+      "docMode": "(default)"
+    },
+    {
+      "input": "BitXor(234;134)",
+      "result": "108",
+      "expression": "BitXor(234;134)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-124 (deg, dec, default digits)",
+      "docId": "DOC-124",
+      "docExpected": "108",
+      "docMode": "(default)"
+    },
+    {
+      "input": "BitNot(234)",
+      "result": "-235",
+      "expression": "BitNot(234)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-125 (deg, dec, default digits)",
+      "docId": "DOC-125",
+      "docExpected": "-235",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Bin(1)",
+      "result": "1",
+      "expression": "Bin(1)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-126 (deg, dec, default digits)",
+      "docId": "DOC-126",
+      "docExpected": "1",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Bin(01)",
+      "result": "1",
+      "expression": "Bin(01)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-127 (deg, dec, default digits)",
+      "docId": "DOC-127",
+      "docExpected": "2",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Bin(1111)",
+      "result": "15",
+      "expression": "Bin(1111)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-128 (deg, dec, default digits)",
+      "docId": "DOC-128",
+      "docExpected": "15",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Oct(1)",
+      "result": "1",
+      "expression": "Oct(1)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-129 (deg, dec, default digits)",
+      "docId": "DOC-129",
+      "docExpected": "1",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Oct(7)",
+      "result": "7",
+      "expression": "Oct(7)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-130 (deg, dec, default digits)",
+      "docId": "DOC-130",
+      "docExpected": "7",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Oct(10)",
+      "result": "8",
+      "expression": "Oct(10)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-131 (deg, dec, default digits)",
+      "docId": "DOC-131",
+      "docExpected": "8",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Hex(1)",
+      "result": "1",
+      "expression": "Hex(1)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-132 (deg, dec, default digits)",
+      "docId": "DOC-132",
+      "docExpected": "1",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Hex(F)",
+      "result": "15",
+      "expression": "Hex(F)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-133 (deg, dec, default digits)",
+      "docId": "DOC-133",
+      "docExpected": "15",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Hex(10)",
+      "result": "16",
+      "expression": "Hex(10)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-134 (deg, dec, default digits)",
+      "docId": "DOC-134",
+      "docExpected": "16",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Hex(FF)",
+      "result": "255",
+      "expression": "Hex(FF)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-135 (deg, dec, default digits)",
+      "docId": "DOC-135",
+      "docExpected": "255",
+      "docMode": "(default)"
+    },
+    {
+      "input": "LinesAngle(-2;0;2;-2;-2;-1;2;2)",
+      "result": "63.434948822922",
+      "expression": "LinesAngle(-2;0;2;-2;-2;-1;2;2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-136 (deg, dec, default digits)",
+      "docId": "DOC-136",
+      "docExpected": "63,434948822922",
+      "docMode": "deg"
+    },
+    {
+      "input": "LinesAngle(-1;2;4;4;1;4;8;2)",
+      "result": "37.7468053872747",
+      "expression": "LinesAngle(-1;2;4;4;1;4;8;2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-139 (deg, dec, default digits)",
+      "docId": "DOC-139",
+      "docExpected": "37,74",
+      "docMode": "deg"
+    },
+    {
+      "input": "Pi",
+      "result": "3.14159265358979",
+      "expression": "Pi",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-140 (deg, dec, default digits)",
+      "docId": "DOC-140",
+      "docExpected": "3,14159265358979324",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Euler",
+      "result": "2.71828182845905",
+      "expression": "Euler",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-141 (deg, dec, default digits)",
+      "docId": "DOC-141",
+      "docExpected": "2,71828182845904524",
+      "docMode": "(default)"
+    },
+    {
+      "input": "LightSpeed",
+      "result": "299`792`458",
+      "expression": "LightSpeed",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-142 (deg, dec, default digits)",
+      "docId": "DOC-142",
+      "docExpected": "299792458",
+      "docMode": "(default)"
+    },
+    {
+      "input": "gAccel",
+      "result": "9.80665",
+      "expression": "gAccel",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-143 (deg, dec, default digits)",
+      "docId": "DOC-143",
+      "docExpected": "9,80665",
+      "docMode": "(default)"
+    },
+    {
+      "input": "ConstPlanck",
+      "result": "6.626075540404E-34",
+      "expression": "ConstPlanck",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-144 (deg, dec, default digits)",
+      "docId": "DOC-144",
+      "docExpected": "6,626075540404E-33",
+      "docMode": "(default)"
+    },
+    {
+      "input": "ElectronMassKg",
+      "result": "9.10938188727273E-31",
+      "expression": "ElectronMassKg",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-145 (deg, dec, default digits)",
+      "docId": "DOC-145",
+      "docExpected": "9,10938188727273E-31",
+      "docMode": "(default)"
+    },
+    {
+      "input": "NeutronMassKg",
+      "result": "1.67492716131313E-27",
+      "expression": "NeutronMassKg",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-146 (deg, dec, default digits)",
+      "docId": "DOC-146",
+      "docExpected": "1,67492716131313E-27",
+      "docMode": "(default)"
+    },
+    {
+      "input": "ProtonMassKg",
+      "result": "1.67262158131313E-27",
+      "expression": "ProtonMassKg",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-147 (deg, dec, default digits)",
+      "docId": "DOC-147",
+      "docExpected": "1,67262158131313E-27",
+      "docMode": "(default)"
+    },
+    {
+      "input": "Sin(45)",
+      "result": "0.85090352",
+      "expression": "Sin(45)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "mode switch check; rad button clicked at [374,185]"
+    },
+    {
+      "input": "Cos(45)",
+      "result": "0.52532199",
+      "expression": "Cos(45)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-076 (rad, dec, default digits)",
+      "docId": "DOC-076",
+      "docExpected": "0,52532199",
+      "docMode": "rad"
+    },
+    {
+      "input": "Cos(270)",
+      "result": "0.98438195",
+      "expression": "Cos(270)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-079 (rad, dec, default digits)",
+      "docId": "DOC-079",
+      "docExpected": "0,98438195",
+      "docMode": "rad"
+    },
+    {
+      "input": "Sin(45)",
+      "result": "0.85090352",
+      "expression": "Sin(45)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-081 (rad, dec, default digits)",
+      "docId": "DOC-081",
+      "docExpected": "0,85090352",
+      "docMode": "rad"
+    },
+    {
+      "input": "Sin(Pi)",
+      "result": "0",
+      "expression": "Sin(Pi)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-083 (rad, dec, default digits)",
+      "docId": "DOC-083",
+      "docExpected": "0",
+      "docMode": "rad"
+    },
+    {
+      "input": "Tan(Pi/4)",
+      "result": "1",
+      "expression": "Tan(Pi/4)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-086 (rad, dec, default digits)",
+      "docId": "DOC-086",
+      "docExpected": "1",
+      "docMode": "rad"
+    },
+    {
+      "input": "LinesAngle(-2;0;2;-2;-2;-1;2;2)",
+      "result": "1.10714871779409",
+      "expression": "LinesAngle(-2;0;2;-2;-2;-1;2;2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-137 (rad, dec, default digits)",
+      "docId": "DOC-137",
+      "docExpected": "1,10714871779409",
+      "docMode": "rad"
+    },
+    {
+      "input": "Sin(45)",
+      "result": "0.64944805",
+      "expression": "Sin(45)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "mode switch check; expect grad if click worked"
+    },
+    {
+      "input": "Cos(45)",
+      "result": "0.76040597",
+      "expression": "Cos(45)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-077 (grad, dec, default digits)",
+      "docId": "DOC-077",
+      "docExpected": "0,76040597",
+      "docMode": "grad"
+    },
+    {
+      "input": "Sin(45)",
+      "result": "0.64944805",
+      "expression": "Sin(45)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-082 (grad, dec, default digits)",
+      "docId": "DOC-082",
+      "docExpected": "0,64944805",
+      "docMode": "grad"
+    },
+    {
+      "input": "LinesAngle(-2;0;2;-2;-2;-1;2;2)",
+      "result": "70.4832764699133",
+      "expression": "LinesAngle(-2;0;2;-2;-2;-1;2;2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "doc-audit DOC-138 (grad, dec, default digits)",
+      "docId": "DOC-138",
+      "docExpected": "70,4832764699133",
+      "docMode": "grad"
+    },
+    {
+      "input": "AverageA(2)",
+      "result": null,
+      "expression": "AverageA(2)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "error detail: documented single arg"
+    },
+    {
+      "input": "Sin(0)",
+      "result": "0",
+      "expression": "Sin(0)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "trig values, deg mode, default digits"
+    },
+    {
+      "input": "Sin(30)",
+      "result": "0.5",
+      "expression": "Sin(30)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "trig values, deg mode, default digits"
+    },
+    {
+      "input": "Sin(60)",
+      "result": "0.8660254",
+      "expression": "Sin(60)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "trig values, deg mode, default digits"
+    },
+    {
+      "input": "Sin(90)",
+      "result": "1",
+      "expression": "Sin(90)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "trig values, deg mode, default digits"
+    },
+    {
+      "input": "Sin(180)",
+      "result": "0",
+      "expression": "Sin(180)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "trig values, deg mode, default digits"
+    },
+    {
+      "input": "Sin(270)",
+      "result": "-1",
+      "expression": "Sin(270)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "trig values, deg mode, default digits"
+    },
+    {
+      "input": "Sin(360)",
+      "result": "0",
+      "expression": "Sin(360)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "trig values, deg mode, default digits"
+    },
+    {
+      "input": "Sin(450)",
+      "result": "1",
+      "expression": "Sin(450)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "trig values, deg mode, default digits"
+    },
+    {
+      "input": "Sin(-45)",
+      "result": "-0.70710678",
+      "expression": "Sin(-45)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "trig values, deg mode, default digits"
+    },
+    {
+      "input": "Cos(0)",
+      "result": "1",
+      "expression": "Cos(0)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "trig values, deg mode, default digits"
+    },
+    {
+      "input": "Cos(60)",
+      "result": "0.5",
+      "expression": "Cos(60)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "trig values, deg mode, default digits"
+    },
+    {
+      "input": "Cos(90)",
+      "result": "0",
+      "expression": "Cos(90)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "trig values, deg mode, default digits"
+    },
+    {
+      "input": "Cos(180)",
+      "result": "-1",
+      "expression": "Cos(180)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "trig values, deg mode, default digits"
+    },
+    {
+      "input": "Tan(0)",
+      "result": "0",
+      "expression": "Tan(0)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "trig values, deg mode, default digits"
+    },
+    {
+      "input": "Tan(30)",
+      "result": "0.57735027",
+      "expression": "Tan(30)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "trig values, deg mode, default digits"
+    },
+    {
+      "input": "Tan(60)",
+      "result": "1.73205081",
+      "expression": "Tan(60)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "trig values, deg mode, default digits"
+    },
+    {
+      "input": "Tan(90)",
+      "result": null,
+      "expression": "Tan(90)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "trig values, deg mode, default digits"
+    },
+    {
+      "input": "Tan(180)",
+      "result": "0",
+      "expression": "Tan(180)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "trig values, deg mode, default digits"
+    },
+    {
+      "input": "Tan(270)",
+      "result": null,
+      "expression": "Tan(270)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "trig values, deg mode, default digits"
+    },
+    {
+      "input": "Sin(45)*100000000",
+      "result": "70`710`678",
+      "expression": "Sin(45)*100000000",
+      "memory": "0",
+      "editCount": 2,
+      "note": "trig values, deg mode, default digits"
+    },
+    {
+      "input": "Sin(45)*1E8-70710678",
+      "result": "0",
+      "expression": "Sin(45)*1E8-70710678",
+      "memory": "0",
+      "editCount": 2,
+      "note": "trig values, deg mode, default digits"
+    },
+    {
+      "input": "Sin(1e-8)",
+      "result": "0",
+      "expression": "Sin(1e-8)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "trig values, deg mode, default digits"
+    },
+    {
+      "input": "ASin(0.5)",
+      "result": "30",
+      "expression": "ASin(0.5)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "trig values, deg mode, default digits"
+    },
+    {
+      "input": "ASin(0)",
+      "result": "0",
+      "expression": "ASin(0)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "trig values, deg mode, default digits"
+    },
+    {
+      "input": "ASin(-1)",
+      "result": "-90",
+      "expression": "ASin(-1)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "trig values, deg mode, default digits"
+    },
+    {
+      "input": "ACos(0.5)",
+      "result": "60",
+      "expression": "ACos(0.5)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "trig values, deg mode, default digits"
+    },
+    {
+      "input": "ACos(-1)",
+      "result": "180",
+      "expression": "ACos(-1)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "trig values, deg mode, default digits"
+    },
+    {
+      "input": "ATan(0)",
+      "result": "0",
+      "expression": "ATan(0)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "trig values, deg mode, default digits"
+    },
+    {
+      "input": "ATan(-1)",
+      "result": "-45",
+      "expression": "ATan(-1)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "trig values, deg mode, default digits"
+    },
+    {
+      "input": "Tan(Pi/2)",
+      "result": "0.02742244",
+      "expression": "Tan(Pi/2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "trig values, deg mode, default digits"
+    },
+    {
+      "input": "ASin(1.0000001)",
+      "result": null,
+      "expression": "ASin(1.0000001)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "domains: powers, logs, inverse trig; deg default"
+    },
+    {
+      "input": "ASin(-1.0000001)",
+      "result": null,
+      "expression": "ASin(-1.0000001)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "domains: powers, logs, inverse trig; deg default"
+    },
+    {
+      "input": "ACos(1.0000001)",
+      "result": null,
+      "expression": "ACos(1.0000001)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "domains: powers, logs, inverse trig; deg default"
+    },
+    {
+      "input": "ACos(-1.0000001)",
+      "result": null,
+      "expression": "ACos(-1.0000001)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "domains: powers, logs, inverse trig; deg default"
+    },
+    {
+      "input": "Ln(0)",
+      "result": null,
+      "expression": "Ln(0)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "domains: powers, logs, inverse trig; deg default"
+    },
+    {
+      "input": "Ln(-1)",
+      "result": null,
+      "expression": "Ln(-1)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "domains: powers, logs, inverse trig; deg default"
+    },
+    {
+      "input": "Log10(0)",
+      "result": null,
+      "expression": "Log10(0)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "domains: powers, logs, inverse trig; deg default"
+    },
+    {
+      "input": "Log10(-1)",
+      "result": null,
+      "expression": "Log10(-1)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "domains: powers, logs, inverse trig; deg default"
+    },
+    {
+      "input": "Log2(0)",
+      "result": null,
+      "expression": "Log2(0)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "domains: powers, logs, inverse trig; deg default"
+    },
+    {
+      "input": "Log2(-1)",
+      "result": null,
+      "expression": "Log2(-1)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "domains: powers, logs, inverse trig; deg default"
+    },
+    {
+      "input": "LogN(0;2)",
+      "result": null,
+      "expression": "LogN(0;2)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "domains: powers, logs, inverse trig; deg default"
+    },
+    {
+      "input": "LogN(8;1)",
+      "result": null,
+      "expression": "LogN(8;1)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "domains: powers, logs, inverse trig; deg default"
+    },
+    {
+      "input": "LogN(8;0)",
+      "result": null,
+      "expression": "LogN(8;0)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "domains: powers, logs, inverse trig; deg default"
+    },
+    {
+      "input": "LogN(8;0.5)",
+      "result": null,
+      "expression": "LogN(8;0.5)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "domains: powers, logs, inverse trig; deg default"
+    },
+    {
+      "input": "LogN(8;-2)",
+      "result": null,
+      "expression": "LogN(8;-2)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "domains: powers, logs, inverse trig; deg default"
+    },
+    {
+      "input": "LogN(8;10)",
+      "result": "0.903089986991944",
+      "expression": "LogN(8;10)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "domains: powers, logs, inverse trig; deg default"
+    },
+    {
+      "input": "LogN(1;2)",
+      "result": "0",
+      "expression": "LogN(1;2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "domains: powers, logs, inverse trig; deg default"
+    },
+    {
+      "input": "Exp(0)",
+      "result": "1",
+      "expression": "Exp(0)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "domains: powers, logs, inverse trig; deg default"
+    },
+    {
+      "input": "Exp(100)",
+      "result": "2.68811714181614E43",
+      "expression": "Exp(100)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "domains: powers, logs, inverse trig; deg default"
+    },
+    {
+      "input": "Exp(11356)",
+      "result": "7.04914579998567E4931",
+      "expression": "Exp(11356)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "domains: powers, logs, inverse trig; deg default"
+    },
+    {
+      "input": "Exp(11357)",
+      "result": null,
+      "expression": "Exp(11357)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "domains: powers, logs, inverse trig; deg default",
+      "errorDialog": "Floating point overflow."
+    },
+    {
+      "input": "0^0",
+      "result": "1",
+      "expression": "0^0",
+      "memory": "0",
+      "editCount": 2,
+      "note": "domains: powers, logs, inverse trig; deg default"
+    },
+    {
+      "input": "0^1",
+      "result": "0",
+      "expression": "0^1",
+      "memory": "0",
+      "editCount": 2,
+      "note": "domains: powers, logs, inverse trig; deg default"
+    },
+    {
+      "input": "0^-1",
+      "result": null,
+      "expression": "0^-1",
+      "memory": "0",
+      "editCount": 1,
+      "note": "domains: powers, logs, inverse trig; deg default"
+    },
+    {
+      "input": "0^0.5",
+      "result": "0",
+      "expression": "0^0.5",
+      "memory": "0",
+      "editCount": 2,
+      "note": "domains: powers, logs, inverse trig; deg default"
+    },
+    {
+      "input": "(-2)^3",
+      "result": "-8",
+      "expression": "(-2)^3",
+      "memory": "0",
+      "editCount": 2,
+      "note": "domains: powers, logs, inverse trig; deg default"
+    },
+    {
+      "input": "(-2)^2.1",
+      "result": null,
+      "expression": "(-2)^2.1",
+      "memory": "0",
+      "editCount": 1,
+      "note": "domains: powers, logs, inverse trig; deg default"
+    },
+    {
+      "input": "(-2)^2.5",
+      "result": null,
+      "expression": "(-2)^2.5",
+      "memory": "0",
+      "editCount": 1,
+      "note": "domains: powers, logs, inverse trig; deg default"
+    },
+    {
+      "input": "(-8)^(1/3)",
+      "result": null,
+      "expression": "(-8)^(1/3)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "domains: powers, logs, inverse trig; deg default"
+    },
+    {
+      "input": "(-8)^(2/3)",
+      "result": null,
+      "expression": "(-8)^(2/3)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "domains: powers, logs, inverse trig; deg default"
+    },
+    {
+      "input": "(-1)^0.5",
+      "result": null,
+      "expression": "(-1)^0.5",
+      "memory": "0",
+      "editCount": 1,
+      "note": "domains: powers, logs, inverse trig; deg default"
+    },
+    {
+      "input": "(-8)^2",
+      "result": "64",
+      "expression": "(-8)^2",
+      "memory": "0",
+      "editCount": 2,
+      "note": "domains: powers, logs, inverse trig; deg default"
+    },
+    {
+      "input": "(-8)^3",
+      "result": "-512",
+      "expression": "(-8)^3",
+      "memory": "0",
+      "editCount": 2,
+      "note": "domains: powers, logs, inverse trig; deg default"
+    },
+    {
+      "input": "Root(0)",
+      "result": "0",
+      "expression": "Root(0)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "roots, factorial, Int/Mod/Div/Sign/Abs; deg dec"
+    },
+    {
+      "input": "Root(0;2)",
+      "result": "0",
+      "expression": "Root(0;2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "roots, factorial, Int/Mod/Div/Sign/Abs; deg dec"
+    },
+    {
+      "input": "Root(0;3)",
+      "result": "0",
+      "expression": "Root(0;3)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "roots, factorial, Int/Mod/Div/Sign/Abs; deg dec"
+    },
+    {
+      "input": "Root(0;-2)",
+      "result": null,
+      "expression": "Root(0;-2)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "roots, factorial, Int/Mod/Div/Sign/Abs; deg dec"
+    },
+    {
+      "input": "Root(9;0)",
+      "result": "1",
+      "expression": "Root(9;0)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "roots, factorial, Int/Mod/Div/Sign/Abs; deg dec"
+    },
+    {
+      "input": "Root(9;1)",
+      "result": null,
+      "expression": "Root(9;1)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "roots, factorial, Int/Mod/Div/Sign/Abs; deg dec"
+    },
+    {
+      "input": "Root(9;-1)",
+      "result": null,
+      "expression": "Root(9;-1)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "roots, factorial, Int/Mod/Div/Sign/Abs; deg dec"
+    },
+    {
+      "input": "Root(9;-2)",
+      "result": "0.333333333333333",
+      "expression": "Root(9;-2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "roots, factorial, Int/Mod/Div/Sign/Abs; deg dec"
+    },
+    {
+      "input": "Root(9;-3)",
+      "result": "0.480749856769136",
+      "expression": "Root(9;-3)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "roots, factorial, Int/Mod/Div/Sign/Abs; deg dec"
+    },
+    {
+      "input": "Root(-8;2)",
+      "result": null,
+      "expression": "Root(-8;2)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "roots, factorial, Int/Mod/Div/Sign/Abs; deg dec"
+    },
+    {
+      "input": "Root(-8;-2)",
+      "result": null,
+      "expression": "Root(-8;-2)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "roots, factorial, Int/Mod/Div/Sign/Abs; deg dec"
+    },
+    {
+      "input": "Root(-8;4)",
+      "result": null,
+      "expression": "Root(-8;4)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "roots, factorial, Int/Mod/Div/Sign/Abs; deg dec"
+    },
+    {
+      "input": "Root(-8;-3)",
+      "result": "-0.5",
+      "expression": "Root(-8;-3)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "roots, factorial, Int/Mod/Div/Sign/Abs; deg dec"
+    },
+    {
+      "input": "Root(16;0.5)",
+      "result": "256",
+      "expression": "Root(16;0.5)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "roots, factorial, Int/Mod/Div/Sign/Abs; deg dec"
+    },
+    {
+      "input": "Root(-8;3.0001)",
+      "result": null,
+      "expression": "Root(-8;3.0001)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "roots, factorial, Int/Mod/Div/Sign/Abs; deg dec"
+    },
+    {
+      "input": "Root(-8;3.0)",
+      "result": "-2",
+      "expression": "Root(-8;3.0)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "roots, factorial, Int/Mod/Div/Sign/Abs; deg dec"
+    },
+    {
+      "input": "4.9!",
+      "result": "24",
+      "expression": "4.9!",
+      "memory": "0",
+      "editCount": 2,
+      "note": "roots, factorial, Int/Mod/Div/Sign/Abs; deg dec"
+    },
+    {
+      "input": "4.99!",
+      "result": "24",
+      "expression": "4.99!",
+      "memory": "0",
+      "editCount": 2,
+      "note": "roots, factorial, Int/Mod/Div/Sign/Abs; deg dec"
+    },
+    {
+      "input": "0.5!",
+      "result": "1",
+      "expression": "0.5!",
+      "memory": "0",
+      "editCount": 2,
+      "note": "roots, factorial, Int/Mod/Div/Sign/Abs; deg dec"
+    },
+    {
+      "input": "0.999!",
+      "result": "1",
+      "expression": "0.999!",
+      "memory": "0",
+      "editCount": 2,
+      "note": "roots, factorial, Int/Mod/Div/Sign/Abs; deg dec"
+    },
+    {
+      "input": "5.5!",
+      "result": "120",
+      "expression": "5.5!",
+      "memory": "0",
+      "editCount": 2,
+      "note": "roots, factorial, Int/Mod/Div/Sign/Abs; deg dec"
+    },
+    {
+      "input": "170!",
+      "result": "7.257415615308E306",
+      "expression": "170!",
+      "memory": "0",
+      "editCount": 2,
+      "note": "roots, factorial, Int/Mod/Div/Sign/Abs; deg dec"
+    },
+    {
+      "input": "171!",
+      "result": "1.24101807021767E309",
+      "expression": "171!",
+      "memory": "0",
+      "editCount": 2,
+      "note": "roots, factorial, Int/Mod/Div/Sign/Abs; deg dec"
+    },
+    {
+      "input": "175!",
+      "result": "1.12444949108574E318",
+      "expression": "175!",
+      "memory": "0",
+      "editCount": 2,
+      "note": "roots, factorial, Int/Mod/Div/Sign/Abs; deg dec"
+    },
+    {
+      "input": "1000!",
+      "result": "4.02387260077094E2567",
+      "expression": "1000!",
+      "memory": "0",
+      "editCount": 2,
+      "note": "roots, factorial, Int/Mod/Div/Sign/Abs; deg dec"
+    },
+    {
+      "input": "(-1)!",
+      "result": null,
+      "expression": "(-1)!",
+      "memory": "0",
+      "editCount": 1,
+      "note": "roots, factorial, Int/Mod/Div/Sign/Abs; deg dec"
+    },
+    {
+      "input": "Int(-0.5)",
+      "result": "0",
+      "expression": "Int(-0.5)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "roots, factorial, Int/Mod/Div/Sign/Abs; deg dec"
+    },
+    {
+      "input": "Int(1e30)",
+      "result": "1E30",
+      "expression": "Int(1e30)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "roots, factorial, Int/Mod/Div/Sign/Abs; deg dec"
+    },
+    {
+      "input": "Mod(-11;4)",
+      "result": "-3",
+      "expression": "Mod(-11;4)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "roots, factorial, Int/Mod/Div/Sign/Abs; deg dec"
+    },
+    {
+      "input": "Mod(11;-4)",
+      "result": "3",
+      "expression": "Mod(11;-4)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "roots, factorial, Int/Mod/Div/Sign/Abs; deg dec"
+    },
+    {
+      "input": "Mod(-11;-4)",
+      "result": "-3",
+      "expression": "Mod(-11;-4)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "roots, factorial, Int/Mod/Div/Sign/Abs; deg dec"
+    },
+    {
+      "input": "Mod(5.5;2)",
+      "result": "1.5",
+      "expression": "Mod(5.5;2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "roots, factorial, Int/Mod/Div/Sign/Abs; deg dec"
+    },
+    {
+      "input": "Mod(11;0)",
+      "result": null,
+      "expression": "Mod(11;0)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "roots, factorial, Int/Mod/Div/Sign/Abs; deg dec"
+    },
+    {
+      "input": "Mod(0;4)",
+      "result": "0",
+      "expression": "Mod(0;4)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "roots, factorial, Int/Mod/Div/Sign/Abs; deg dec"
+    },
+    {
+      "input": "Div(-5;2)",
+      "result": "-2",
+      "expression": "Div(-5;2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "roots, factorial, Int/Mod/Div/Sign/Abs; deg dec"
+    },
+    {
+      "input": "Div(5;-2)",
+      "result": "-2",
+      "expression": "Div(5;-2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "roots, factorial, Int/Mod/Div/Sign/Abs; deg dec"
+    },
+    {
+      "input": "Div(-5;-2)",
+      "result": "2",
+      "expression": "Div(-5;-2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "roots, factorial, Int/Mod/Div/Sign/Abs; deg dec"
+    },
+    {
+      "input": "Div(5;0)",
+      "result": null,
+      "expression": "Div(5;0)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "roots, factorial, Int/Mod/Div/Sign/Abs; deg dec"
+    },
+    {
+      "input": "Div(1;0.3)",
+      "result": "3",
+      "expression": "Div(1;0.3)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "roots, factorial, Int/Mod/Div/Sign/Abs; deg dec"
+    },
+    {
+      "input": "Div(5.5;2.5)",
+      "result": "2",
+      "expression": "Div(5.5;2.5)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "roots, factorial, Int/Mod/Div/Sign/Abs; deg dec"
+    },
+    {
+      "input": "Sign(-0)",
+      "result": "0",
+      "expression": "Sign(-0)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "roots, factorial, Int/Mod/Div/Sign/Abs; deg dec"
+    },
+    {
+      "input": "Abs(-0)",
+      "result": "0",
+      "expression": "Abs(-0)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "roots, factorial, Int/Mod/Div/Sign/Abs; deg dec"
+    },
+    {
+      "input": "If(1;10;20)",
+      "result": "10",
+      "expression": "If(1;10;20)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "logic/short-circuit/AverageA/LinesAngle; deg"
+    },
+    {
+      "input": "If(0;10;20)",
+      "result": "20",
+      "expression": "If(0;10;20)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "logic/short-circuit/AverageA/LinesAngle; deg"
+    },
+    {
+      "input": "If(2;10;20)",
+      "result": null,
+      "expression": "If(2;10;20)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "logic/short-circuit/AverageA/LinesAngle; deg"
+    },
+    {
+      "input": "If(-1;10;20)",
+      "result": null,
+      "expression": "If(-1;10;20)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "logic/short-circuit/AverageA/LinesAngle; deg"
+    },
+    {
+      "input": "If(0.0;10;20)",
+      "result": "20",
+      "expression": "If(0.0;10;20)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "logic/short-circuit/AverageA/LinesAngle; deg"
+    },
+    {
+      "input": "If(1.0;10;20)",
+      "result": "10",
+      "expression": "If(1.0;10;20)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "logic/short-circuit/AverageA/LinesAngle; deg"
+    },
+    {
+      "input": "If(0;1/0;5)",
+      "result": null,
+      "expression": "If(0;1/0;5)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "logic/short-circuit/AverageA/LinesAngle; deg"
+    },
+    {
+      "input": "If(1;5;1/0)",
+      "result": null,
+      "expression": "If(1;5;1/0)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "logic/short-circuit/AverageA/LinesAngle; deg"
+    },
+    {
+      "input": "And(0;1/0)",
+      "result": null,
+      "expression": "And(0;1/0)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "logic/short-circuit/AverageA/LinesAngle; deg"
+    },
+    {
+      "input": "Or(1;1/0)",
+      "result": null,
+      "expression": "Or(1;1/0)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "logic/short-circuit/AverageA/LinesAngle; deg"
+    },
+    {
+      "input": "And(1)",
+      "result": null,
+      "expression": "And(1)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "logic/short-circuit/AverageA/LinesAngle; deg"
+    },
+    {
+      "input": "Or(1)",
+      "result": null,
+      "expression": "Or(1)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "logic/short-circuit/AverageA/LinesAngle; deg"
+    },
+    {
+      "input": "And(1;1;1)",
+      "result": "1",
+      "expression": "And(1;1;1)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "logic/short-circuit/AverageA/LinesAngle; deg"
+    },
+    {
+      "input": "Or(0;0;1;0)",
+      "result": "1",
+      "expression": "Or(0;0;1;0)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "logic/short-circuit/AverageA/LinesAngle; deg"
+    },
+    {
+      "input": "And(2;1)",
+      "result": null,
+      "expression": "And(2;1)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "logic/short-circuit/AverageA/LinesAngle; deg"
+    },
+    {
+      "input": "And(1;0.5)",
+      "result": null,
+      "expression": "And(1;0.5)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "logic/short-circuit/AverageA/LinesAngle; deg"
+    },
+    {
+      "input": "Not(2)",
+      "result": null,
+      "expression": "Not(2)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "logic/short-circuit/AverageA/LinesAngle; deg"
+    },
+    {
+      "input": "Not(0.0)",
+      "result": "1",
+      "expression": "Not(0.0)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "logic/short-circuit/AverageA/LinesAngle; deg"
+    },
+    {
+      "input": "Not(1.0)",
+      "result": "0",
+      "expression": "Not(1.0)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "logic/short-circuit/AverageA/LinesAngle; deg"
+    },
+    {
+      "input": "AverageA()",
+      "result": null,
+      "expression": "AverageA()",
+      "memory": "0",
+      "editCount": 1,
+      "note": "logic/short-circuit/AverageA/LinesAngle; deg"
+    },
+    {
+      "input": "AverageA(2;4)",
+      "result": "3",
+      "expression": "AverageA(2;4)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "logic/short-circuit/AverageA/LinesAngle; deg"
+    },
+    {
+      "input": "AverageA(1;2;3;4)",
+      "result": "2.5",
+      "expression": "AverageA(1;2;3;4)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "logic/short-circuit/AverageA/LinesAngle; deg"
+    },
+    {
+      "input": "AverageA(2;-2)",
+      "result": "0",
+      "expression": "AverageA(2;-2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "logic/short-circuit/AverageA/LinesAngle; deg"
+    },
+    {
+      "input": "LinesAngle(0;0;0;0;1;0;1;1)",
+      "result": "0",
+      "expression": "LinesAngle(0;0;0;0;1;0;1;1)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "logic/short-circuit/AverageA/LinesAngle; deg"
+    },
+    {
+      "input": "LinesAngle(0;0;1;0;0;1;1;1)",
+      "result": "0",
+      "expression": "LinesAngle(0;0;1;0;0;1;1;1)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "logic/short-circuit/AverageA/LinesAngle; deg"
+    },
+    {
+      "input": "LinesAngle(0;0;1;1;2;2;3;3)",
+      "result": "0",
+      "expression": "LinesAngle(0;0;1;1;2;2;3;3)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "logic/short-circuit/AverageA/LinesAngle; deg"
+    },
+    {
+      "input": "LinesAngle(0;0;1;0;1;0;1;1)",
+      "result": "90",
+      "expression": "LinesAngle(0;0;1;0;1;0;1;1)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "logic/short-circuit/AverageA/LinesAngle; deg"
+    },
+    {
+      "input": "LinesAngle(0;0;1;0;2;0;3;0)",
+      "result": "0",
+      "expression": "LinesAngle(0;0;1;0;2;0;3;0)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "logic/short-circuit/AverageA/LinesAngle; deg"
+    },
+    {
+      "input": "Combinations(5;5)",
+      "result": "1",
+      "expression": "Combinations(5;5)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "combinatorics boundaries; deg dec"
+    },
+    {
+      "input": "Combinations(4;5)",
+      "result": null,
+      "expression": "Combinations(4;5)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "combinatorics boundaries; deg dec"
+    },
+    {
+      "input": "Combinations(0;0)",
+      "result": "1",
+      "expression": "Combinations(0;0)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "combinatorics boundaries; deg dec"
+    },
+    {
+      "input": "Combinations(5;0)",
+      "result": "1",
+      "expression": "Combinations(5;0)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "combinatorics boundaries; deg dec"
+    },
+    {
+      "input": "Combinations(5.9;2.9)",
+      "result": "10",
+      "expression": "Combinations(5.9;2.9)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "combinatorics boundaries; deg dec"
+    },
+    {
+      "input": "Combinations(5.1;2.1)",
+      "result": "10",
+      "expression": "Combinations(5.1;2.1)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "combinatorics boundaries; deg dec"
+    },
+    {
+      "input": "Combinations(-1;2)",
+      "result": null,
+      "expression": "Combinations(-1;2)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "combinatorics boundaries; deg dec"
+    },
+    {
+      "input": "Combinations(10;3)",
+      "result": "120",
+      "expression": "Combinations(10;3)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "combinatorics boundaries; deg dec"
+    },
+    {
+      "input": "Combinations(1000;2)",
+      "result": "499`500",
+      "expression": "Combinations(1000;2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "combinatorics boundaries; deg dec"
+    },
+    {
+      "input": "CombinationsA(5;5)",
+      "result": "126",
+      "expression": "CombinationsA(5;5)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "combinatorics boundaries; deg dec"
+    },
+    {
+      "input": "CombinationsA(0;0)",
+      "result": "0",
+      "expression": "CombinationsA(0;0)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "combinatorics boundaries; deg dec"
+    },
+    {
+      "input": "CombinationsA(5;0)",
+      "result": "1",
+      "expression": "CombinationsA(5;0)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "combinatorics boundaries; deg dec"
+    },
+    {
+      "input": "CombinationsA(5.9;2.9)",
+      "result": "15",
+      "expression": "CombinationsA(5.9;2.9)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "combinatorics boundaries; deg dec"
+    },
+    {
+      "input": "CombinationsA(0;1)",
+      "result": null,
+      "expression": "CombinationsA(0;1)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "combinatorics boundaries; deg dec"
+    },
+    {
+      "input": "CombinationsA(-1;2)",
+      "result": null,
+      "expression": "CombinationsA(-1;2)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "combinatorics boundaries; deg dec"
+    },
+    {
+      "input": "Permutations(0)",
+      "result": null,
+      "expression": "Permutations(0)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "combinatorics boundaries; deg dec"
+    },
+    {
+      "input": "Permutations(1)",
+      "result": "1",
+      "expression": "Permutations(1)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "combinatorics boundaries; deg dec"
+    },
+    {
+      "input": "Permutations(5.9)",
+      "result": "120",
+      "expression": "Permutations(5.9)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "combinatorics boundaries; deg dec"
+    },
+    {
+      "input": "Permutations(-1)",
+      "result": null,
+      "expression": "Permutations(-1)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "combinatorics boundaries; deg dec"
+    },
+    {
+      "input": "Permutations(1000)",
+      "result": "4.02387260077094E2567",
+      "expression": "Permutations(1000)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "combinatorics boundaries; deg dec"
+    },
+    {
+      "input": "PermutationsA(5;2;2)",
+      "result": "30",
+      "expression": "PermutationsA(5;2;2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "combinatorics boundaries; deg dec"
+    },
+    {
+      "input": "PermutationsA(5;6)",
+      "result": null,
+      "expression": "PermutationsA(5;6)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "combinatorics boundaries; deg dec"
+    },
+    {
+      "input": "PermutationsA(5;2;2;2)",
+      "result": null,
+      "expression": "PermutationsA(5;2;2;2)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "combinatorics boundaries; deg dec"
+    },
+    {
+      "input": "PermutationsA(5)",
+      "result": "120",
+      "expression": "PermutationsA(5)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "combinatorics boundaries; deg dec"
+    },
+    {
+      "input": "PermutationsA(0)",
+      "result": "1",
+      "expression": "PermutationsA(0)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "combinatorics boundaries; deg dec"
+    },
+    {
+      "input": "PermutationsA(5;0)",
+      "result": "120",
+      "expression": "PermutationsA(5;0)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "combinatorics boundaries; deg dec"
+    },
+    {
+      "input": "PermutationsA(5.9;2.9)",
+      "result": "60",
+      "expression": "PermutationsA(5.9;2.9)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "combinatorics boundaries; deg dec"
+    },
+    {
+      "input": "Variations(4;4)",
+      "result": "24",
+      "expression": "Variations(4;4)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "combinatorics boundaries; deg dec"
+    },
+    {
+      "input": "Variations(4;5)",
+      "result": null,
+      "expression": "Variations(4;5)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "combinatorics boundaries; deg dec"
+    },
+    {
+      "input": "Variations(4;0)",
+      "result": "1",
+      "expression": "Variations(4;0)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "combinatorics boundaries; deg dec"
+    },
+    {
+      "input": "Variations(4.9;2.9)",
+      "result": "12",
+      "expression": "Variations(4.9;2.9)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "combinatorics boundaries; deg dec"
+    },
+    {
+      "input": "Variations(0;0)",
+      "result": "1",
+      "expression": "Variations(0;0)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "combinatorics boundaries; deg dec"
+    },
+    {
+      "input": "Variations(7;3)",
+      "result": "210",
+      "expression": "Variations(7;3)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "combinatorics boundaries; deg dec"
+    },
+    {
+      "input": "VariationsA(4;2)",
+      "result": "16",
+      "expression": "VariationsA(4;2)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "combinatorics boundaries; deg dec"
+    },
+    {
+      "input": "VariationsA(0;0)",
+      "result": "1",
+      "expression": "VariationsA(0;0)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "combinatorics boundaries; deg dec"
+    },
+    {
+      "input": "VariationsA(4;0)",
+      "result": "1",
+      "expression": "VariationsA(4;0)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "combinatorics boundaries; deg dec"
+    },
+    {
+      "input": "VariationsA(4;5)",
+      "result": "1`024",
+      "expression": "VariationsA(4;5)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "combinatorics boundaries; deg dec"
+    },
+    {
+      "input": "VariationsA(4.9;2.9)",
+      "result": "16",
+      "expression": "VariationsA(4.9;2.9)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "combinatorics boundaries; deg dec"
+    },
+    {
+      "input": "VariationsA(0;1)",
+      "result": "0",
+      "expression": "VariationsA(0;1)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "combinatorics boundaries; deg dec"
+    },
+    {
+      "input": "BitNot(0)",
+      "result": "-1",
+      "expression": "BitNot(0)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "bit operations: widths, integers, ranges; deg dec"
+    },
+    {
+      "input": "BitNot(-1)",
+      "result": "0",
+      "expression": "BitNot(-1)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "bit operations: widths, integers, ranges; deg dec"
+    },
+    {
+      "input": "BitNot(234.5)",
+      "result": null,
+      "expression": "BitNot(234.5)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "bit operations: widths, integers, ranges; deg dec"
+    },
+    {
+      "input": "BitAnd(5.5;3)",
+      "result": null,
+      "expression": "BitAnd(5.5;3)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "bit operations: widths, integers, ranges; deg dec"
+    },
+    {
+      "input": "BitAnd(-1;255)",
+      "result": "255",
+      "expression": "BitAnd(-1;255)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "bit operations: widths, integers, ranges; deg dec"
+    },
+    {
+      "input": "BitAnd(-5;3)",
+      "result": "3",
+      "expression": "BitAnd(-5;3)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "bit operations: widths, integers, ranges; deg dec"
+    },
+    {
+      "input": "BitOr(-8;3)",
+      "result": "-5",
+      "expression": "BitOr(-8;3)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "bit operations: widths, integers, ranges; deg dec"
+    },
+    {
+      "input": "BitXor(-1;0)",
+      "result": "-1",
+      "expression": "BitXor(-1;0)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "bit operations: widths, integers, ranges; deg dec"
+    },
+    {
+      "input": "BitLeft(1;0)",
+      "result": "1",
+      "expression": "BitLeft(1;0)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "bit operations: widths, integers, ranges; deg dec"
+    },
+    {
+      "input": "BitLeft(1;1)",
+      "result": "2",
+      "expression": "BitLeft(1;1)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "bit operations: widths, integers, ranges; deg dec"
+    },
+    {
+      "input": "BitLeft(1;31)",
+      "result": "2`147`483`648",
+      "expression": "BitLeft(1;31)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "bit operations: widths, integers, ranges; deg dec"
+    },
+    {
+      "input": "BitLeft(1;32)",
+      "result": "4`294`967`296",
+      "expression": "BitLeft(1;32)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "bit operations: widths, integers, ranges; deg dec"
+    },
+    {
+      "input": "BitLeft(1;62)",
+      "result": "4.61168601842739E18",
+      "expression": "BitLeft(1;62)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "bit operations: widths, integers, ranges; deg dec"
+    },
+    {
+      "input": "BitLeft(1;63)",
+      "result": null,
+      "expression": "BitLeft(1;63)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "bit operations: widths, integers, ranges; deg dec"
+    },
+    {
+      "input": "BitLeft(1;64)",
+      "result": null,
+      "expression": "BitLeft(1;64)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "bit operations: widths, integers, ranges; deg dec"
+    },
+    {
+      "input": "BitLeft(1;65)",
+      "result": null,
+      "expression": "BitLeft(1;65)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "bit operations: widths, integers, ranges; deg dec"
+    },
+    {
+      "input": "BitLeft(1;-1)",
+      "result": null,
+      "expression": "BitLeft(1;-1)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "bit operations: widths, integers, ranges; deg dec"
+    },
+    {
+      "input": "BitLeft(-1;1)",
+      "result": "-2",
+      "expression": "BitLeft(-1;1)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "bit operations: widths, integers, ranges; deg dec"
+    },
+    {
+      "input": "BitLeft(1.5;1)",
+      "result": null,
+      "expression": "BitLeft(1.5;1)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "bit operations: widths, integers, ranges; deg dec"
+    },
+    {
+      "input": "BitLeft(1;1.5)",
+      "result": null,
+      "expression": "BitLeft(1;1.5)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "bit operations: widths, integers, ranges; deg dec"
+    },
+    {
+      "input": "BitRight(8;1)",
+      "result": "4",
+      "expression": "BitRight(8;1)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "bit operations: widths, integers, ranges; deg dec"
+    },
+    {
+      "input": "BitRight(1;1)",
+      "result": "0",
+      "expression": "BitRight(1;1)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "bit operations: widths, integers, ranges; deg dec"
+    },
+    {
+      "input": "BitRight(-8;1)",
+      "result": "-4",
+      "expression": "BitRight(-8;1)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "bit operations: widths, integers, ranges; deg dec"
+    },
+    {
+      "input": "BitRight(-1;1)",
+      "result": "0",
+      "expression": "BitRight(-1;1)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "bit operations: widths, integers, ranges; deg dec"
+    },
+    {
+      "input": "BitRight(1;64)",
+      "result": null,
+      "expression": "BitRight(1;64)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "bit operations: widths, integers, ranges; deg dec"
+    },
+    {
+      "input": "BitRight(1;65)",
+      "result": null,
+      "expression": "BitRight(1;65)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "bit operations: widths, integers, ranges; deg dec"
+    },
+    {
+      "input": "BitRight(8;-1)",
+      "result": null,
+      "expression": "BitRight(8;-1)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "bit operations: widths, integers, ranges; deg dec"
+    },
+    {
+      "input": "BitRight(8.5;1)",
+      "result": null,
+      "expression": "BitRight(8.5;1)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "bit operations: widths, integers, ranges; deg dec"
+    },
+    {
+      "input": "BitRight(8;1.5)",
+      "result": null,
+      "expression": "BitRight(8;1.5)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "bit operations: widths, integers, ranges; deg dec"
+    },
+    {
+      "input": "BitAnd(2147483647;1)",
+      "result": "1",
+      "expression": "BitAnd(2147483647;1)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "bit operations: widths, integers, ranges; deg dec"
+    },
+    {
+      "input": "BitLeft(1;30)",
+      "result": "1`073`741`824",
+      "expression": "BitLeft(1;30)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "bit operations: widths, integers, ranges; deg dec"
+    },
+    {
+      "input": "BitLeft(1073741824;1)",
+      "result": "2`147`483`648",
+      "expression": "BitLeft(1073741824;1)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "bit operations: widths, integers, ranges; deg dec"
+    },
+    {
+      "input": "BitNot(2147483647)",
+      "result": "-2`147`483`648",
+      "expression": "BitNot(2147483647)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "bit operations: widths, integers, ranges; deg dec"
+    },
+    {
+      "input": "Bin(0)",
+      "result": "0",
+      "expression": "Bin(0)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "base conversion lexical forms; deg dec"
+    },
+    {
+      "input": "Bin(00)",
+      "result": "0",
+      "expression": "Bin(00)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "base conversion lexical forms; deg dec"
+    },
+    {
+      "input": "Bin(101)",
+      "result": "5",
+      "expression": "Bin(101)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "base conversion lexical forms; deg dec"
+    },
+    {
+      "input": "Bin(11111111)",
+      "result": "255",
+      "expression": "Bin(11111111)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "base conversion lexical forms; deg dec"
+    },
+    {
+      "input": "Bin(2)",
+      "result": null,
+      "expression": "Bin(2)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "base conversion lexical forms; deg dec"
+    },
+    {
+      "input": "Bin(102)",
+      "result": null,
+      "expression": "Bin(102)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "base conversion lexical forms; deg dec"
+    },
+    {
+      "input": "Bin(-1)",
+      "result": null,
+      "expression": "Bin(-1)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "base conversion lexical forms; deg dec"
+    },
+    {
+      "input": "Bin(+1)",
+      "result": null,
+      "expression": "Bin(+1)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "base conversion lexical forms; deg dec"
+    },
+    {
+      "input": "Bin(1.1)",
+      "result": null,
+      "expression": "Bin(1.1)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "base conversion lexical forms; deg dec"
+    },
+    {
+      "input": "Bin(0b101)",
+      "result": null,
+      "expression": "Bin(0b101)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "base conversion lexical forms; deg dec"
+    },
+    {
+      "input": "Bin(1e2)",
+      "result": null,
+      "expression": "Bin(1e2)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "base conversion lexical forms; deg dec"
+    },
+    {
+      "input": "Oct(8)",
+      "result": null,
+      "expression": "Oct(8)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "base conversion lexical forms; deg dec"
+    },
+    {
+      "input": "Oct(78)",
+      "result": null,
+      "expression": "Oct(78)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "base conversion lexical forms; deg dec"
+    },
+    {
+      "input": "Oct(-10)",
+      "result": null,
+      "expression": "Oct(-10)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "base conversion lexical forms; deg dec"
+    },
+    {
+      "input": "Oct(777)",
+      "result": "511",
+      "expression": "Oct(777)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "base conversion lexical forms; deg dec"
+    },
+    {
+      "input": "Hex(A)",
+      "result": "10",
+      "expression": "Hex(A)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "base conversion lexical forms; deg dec"
+    },
+    {
+      "input": "Hex(a)",
+      "result": "10",
+      "expression": "Hex(a)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "base conversion lexical forms; deg dec"
+    },
+    {
+      "input": "Hex(f)",
+      "result": "15",
+      "expression": "Hex(f)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "base conversion lexical forms; deg dec"
+    },
+    {
+      "input": "Hex(af)",
+      "result": "175",
+      "expression": "Hex(af)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "base conversion lexical forms; deg dec"
+    },
+    {
+      "input": "Hex(0F)",
+      "result": "15",
+      "expression": "Hex(0F)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "base conversion lexical forms; deg dec"
+    },
+    {
+      "input": "Hex(FF1A)",
+      "result": "65`306",
+      "expression": "Hex(FF1A)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "base conversion lexical forms; deg dec"
+    },
+    {
+      "input": "Hex(-F)",
+      "result": null,
+      "expression": "Hex(-F)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "base conversion lexical forms; deg dec"
+    },
+    {
+      "input": "Hex(1G)",
+      "result": null,
+      "expression": "Hex(1G)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "base conversion lexical forms; deg dec"
+    },
+    {
+      "input": "Hex(0x10)",
+      "result": null,
+      "expression": "Hex(0x10)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "base conversion lexical forms; deg dec"
+    },
+    {
+      "input": "Hex(FF)",
+      "result": "255",
+      "expression": "Hex(FF)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "base conversion lexical forms; deg dec"
+    },
+    {
+      "input": "Bin(11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111)",
+      "result": "3.40282366920938E38",
+      "expression": "Bin(11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "base conversion length; bin128",
+      "lengthLabel": "bin128"
+    },
+    {
+      "input": "Bin(111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111)",
+      "result": null,
+      "expression": "Bin(111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "base conversion length; bin129",
+      "lengthLabel": "bin129"
+    },
+    {
+      "input": "Hex(FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF)",
+      "result": "1.34078079299426E154",
+      "expression": "Hex(FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "base conversion length; hex128",
+      "lengthLabel": "hex128"
+    },
+    {
+      "input": "Hex(FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF)",
+      "result": null,
+      "expression": "Hex(FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "base conversion length; hex129",
+      "lengthLabel": "hex129"
+    },
+    {
+      "input": "15",
+      "result": "hex: 0F",
+      "expression": "15",
+      "memory": "0",
+      "editCount": 2,
+      "note": "output base switch to hex check"
+    },
+    {
+      "input": "0",
+      "result": "hex: 00",
+      "expression": "0",
+      "memory": "0",
+      "editCount": 2,
+      "note": "output base hex; default deg digits"
+    },
+    {
+      "input": "15",
+      "result": "hex: 0F",
+      "expression": "15",
+      "memory": "0",
+      "editCount": 2,
+      "note": "output base hex; default deg digits"
+    },
+    {
+      "input": "16",
+      "result": "hex: 10",
+      "expression": "16",
+      "memory": "0",
+      "editCount": 2,
+      "note": "output base hex; default deg digits"
+    },
+    {
+      "input": "255",
+      "result": "hex: FF",
+      "expression": "255",
+      "memory": "0",
+      "editCount": 2,
+      "note": "output base hex; default deg digits"
+    },
+    {
+      "input": "256",
+      "result": "hex: 01`00",
+      "expression": "256",
+      "memory": "0",
+      "editCount": 2,
+      "note": "output base hex; default deg digits"
+    },
+    {
+      "input": "4095",
+      "result": "hex: 0F`FF",
+      "expression": "4095",
+      "memory": "0",
+      "editCount": 2,
+      "note": "output base hex; default deg digits"
+    },
+    {
+      "input": "65535",
+      "result": "hex: FF`FF",
+      "expression": "65535",
+      "memory": "0",
+      "editCount": 2,
+      "note": "output base hex; default deg digits"
+    },
+    {
+      "input": "-1",
+      "result": "hex: -01",
+      "expression": "-1",
+      "memory": "0",
+      "editCount": 2,
+      "note": "output base hex; default deg digits"
+    },
+    {
+      "input": "-15",
+      "result": "hex: -0F",
+      "expression": "-15",
+      "memory": "0",
+      "editCount": 2,
+      "note": "output base hex; default deg digits"
+    },
+    {
+      "input": "-255",
+      "result": "hex: -FF",
+      "expression": "-255",
+      "memory": "0",
+      "editCount": 2,
+      "note": "output base hex; default deg digits"
+    },
+    {
+      "input": "1.5",
+      "result": null,
+      "expression": "1.5",
+      "memory": "0",
+      "editCount": 1,
+      "note": "output base hex; default deg digits"
+    },
+    {
+      "input": "0.5",
+      "result": null,
+      "expression": "0.5",
+      "memory": "0",
+      "editCount": 1,
+      "note": "output base hex; default deg digits"
+    },
+    {
+      "input": "1e3",
+      "result": "hex: 03`E8",
+      "expression": "1e3",
+      "memory": "0",
+      "editCount": 2,
+      "note": "output base hex; default deg digits"
+    },
+    {
+      "input": "2^64",
+      "result": null,
+      "expression": "2^64",
+      "memory": "0",
+      "editCount": 1,
+      "note": "output base hex; default deg digits"
+    },
+    {
+      "input": "2^64-1",
+      "result": null,
+      "expression": "2^64-1",
+      "memory": "0",
+      "editCount": 1,
+      "note": "output base hex; default deg digits"
+    },
+    {
+      "input": "2^100",
+      "result": null,
+      "expression": "2^100",
+      "memory": "0",
+      "editCount": 1,
+      "note": "output base hex; default deg digits"
+    },
+    {
+      "input": "2^127",
+      "result": null,
+      "expression": "2^127",
+      "memory": "0",
+      "editCount": 1,
+      "note": "output base hex; default deg digits"
+    },
+    {
+      "input": "-2^63",
+      "result": null,
+      "expression": "-2^63",
+      "memory": "0",
+      "editCount": 1,
+      "note": "output base hex; default deg digits"
+    },
+    {
+      "input": "1/3",
+      "result": null,
+      "expression": "1/3",
+      "memory": "0",
+      "editCount": 1,
+      "note": "output base hex; default deg digits"
+    },
+    {
+      "input": "1e-5",
+      "result": null,
+      "expression": "1e-5",
+      "memory": "0",
+      "editCount": 1,
+      "note": "output base hex; default deg digits"
+    },
+    {
+      "input": "Pi",
+      "result": null,
+      "expression": "Pi",
+      "memory": "0",
+      "editCount": 1,
+      "note": "output base hex; default deg digits"
+    },
+    {
+      "input": "Root(2)",
+      "result": null,
+      "expression": "Root(2)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "output base hex; default deg digits"
+    },
+    {
+      "input": "257",
+      "result": "hex: 01`01",
+      "expression": "257",
+      "memory": "0",
+      "editCount": 2,
+      "note": "hex output grouping and signed range"
+    },
+    {
+      "input": "4660",
+      "result": "hex: 12`34",
+      "expression": "4660",
+      "memory": "0",
+      "editCount": 2,
+      "note": "hex output grouping and signed range"
+    },
+    {
+      "input": "4661",
+      "result": "hex: 12`35",
+      "expression": "4661",
+      "memory": "0",
+      "editCount": 2,
+      "note": "hex output grouping and signed range"
+    },
+    {
+      "input": "74565",
+      "result": "hex: 01`23`45",
+      "expression": "74565",
+      "memory": "0",
+      "editCount": 2,
+      "note": "hex output grouping and signed range"
+    },
+    {
+      "input": "1193046",
+      "result": "hex: 12`34`56",
+      "expression": "1193046",
+      "memory": "0",
+      "editCount": 2,
+      "note": "hex output grouping and signed range"
+    },
+    {
+      "input": "305419896",
+      "result": "hex: 12`34`56`78",
+      "expression": "305419896",
+      "memory": "0",
+      "editCount": 2,
+      "note": "hex output grouping and signed range"
+    },
+    {
+      "input": "2^31-1",
+      "result": "hex: 7F`FF`FF`FF",
+      "expression": "2^31-1",
+      "memory": "0",
+      "editCount": 2,
+      "note": "hex output grouping and signed range"
+    },
+    {
+      "input": "2^31",
+      "result": "hex: 80`00`00`00",
+      "expression": "2^31",
+      "memory": "0",
+      "editCount": 2,
+      "note": "hex output grouping and signed range"
+    },
+    {
+      "input": "2^32-1",
+      "result": "hex: FF`FF`FF`FF",
+      "expression": "2^32-1",
+      "memory": "0",
+      "editCount": 2,
+      "note": "hex output grouping and signed range"
+    },
+    {
+      "input": "2^32",
+      "result": "hex: 01`00`00`00`00",
+      "expression": "2^32",
+      "memory": "0",
+      "editCount": 2,
+      "note": "hex output grouping and signed range"
+    },
+    {
+      "input": "-2^31",
+      "result": "hex: -80`00`00`00",
+      "expression": "-2^31",
+      "memory": "0",
+      "editCount": 2,
+      "note": "hex output grouping and signed range"
+    },
+    {
+      "input": "-2^31-1",
+      "result": "hex: -80`00`00`01",
+      "expression": "-2^31-1",
+      "memory": "0",
+      "editCount": 2,
+      "note": "hex output grouping and signed range"
+    },
+    {
+      "input": "-2^32",
+      "result": "hex: 01`00`00`00`00",
+      "expression": "-2^32",
+      "memory": "0",
+      "editCount": 2,
+      "note": "hex output grouping and signed range"
+    },
+    {
+      "input": "2^62-1",
+      "result": null,
+      "expression": "2^62-1",
+      "memory": "0",
+      "editCount": 1,
+      "note": "hex output grouping and signed range"
+    },
+    {
+      "input": "2^62",
+      "result": null,
+      "expression": "2^62",
+      "memory": "0",
+      "editCount": 1,
+      "note": "hex output grouping and signed range"
+    },
+    {
+      "input": "-2^62",
+      "result": null,
+      "expression": "-2^62",
+      "memory": "0",
+      "editCount": 1,
+      "note": "hex output grouping and signed range"
+    },
+    {
+      "input": "2^63-1",
+      "result": null,
+      "expression": "2^63-1",
+      "memory": "0",
+      "editCount": 1,
+      "note": "hex output grouping and signed range"
+    },
+    {
+      "input": "-(2^63)",
+      "result": null,
+      "expression": "-(2^63)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "hex output grouping and signed range"
+    },
+    {
+      "input": "-9223372036854775808",
+      "result": null,
+      "expression": "-9223372036854775808",
+      "memory": "0",
+      "editCount": 1,
+      "note": "hex output grouping and signed range"
+    },
+    {
+      "input": "2^33",
+      "result": "hex: 02`00`00`00`00",
+      "expression": "2^33",
+      "memory": "0",
+      "editCount": 2,
+      "note": "hex output range powers of two"
+    },
+    {
+      "input": "2^36",
+      "result": "hex: 10`00`00`00`00",
+      "expression": "2^36",
+      "memory": "0",
+      "editCount": 2,
+      "note": "hex output range powers of two"
+    },
+    {
+      "input": "2^40",
+      "result": "hex: 01`00`00`00`00`00",
+      "expression": "2^40",
+      "memory": "0",
+      "editCount": 2,
+      "note": "hex output range powers of two"
+    },
+    {
+      "input": "2^44",
+      "result": "hex: 10`00`00`00`00`00",
+      "expression": "2^44",
+      "memory": "0",
+      "editCount": 2,
+      "note": "hex output range powers of two"
+    },
+    {
+      "input": "2^48",
+      "result": "hex: 01`00`00`00`00`00`00",
+      "expression": "2^48",
+      "memory": "0",
+      "editCount": 2,
+      "note": "hex output range powers of two"
+    },
+    {
+      "input": "2^50",
+      "result": null,
+      "expression": "2^50",
+      "memory": "0",
+      "editCount": 1,
+      "note": "hex output range powers of two"
+    },
+    {
+      "input": "2^52",
+      "result": null,
+      "expression": "2^52",
+      "memory": "0",
+      "editCount": 1,
+      "note": "hex output range powers of two"
+    },
+    {
+      "input": "2^54",
+      "result": null,
+      "expression": "2^54",
+      "memory": "0",
+      "editCount": 1,
+      "note": "hex output range powers of two"
+    },
+    {
+      "input": "2^56",
+      "result": null,
+      "expression": "2^56",
+      "memory": "0",
+      "editCount": 1,
+      "note": "hex output range powers of two"
+    },
+    {
+      "input": "2^60",
+      "result": null,
+      "expression": "2^60",
+      "memory": "0",
+      "editCount": 1,
+      "note": "hex output range powers of two"
+    },
+    {
+      "input": "-(2^32)",
+      "result": "hex: -01`00`00`00`00",
+      "expression": "-(2^32)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "hex output range powers of two"
+    },
+    {
+      "input": "-(2^40)",
+      "result": "hex: -01`00`00`00`00`00",
+      "expression": "-(2^40)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "hex output range powers of two"
+    },
+    {
+      "input": "-(2^48)",
+      "result": "hex: -01`00`00`00`00`00`00",
+      "expression": "-(2^48)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "hex output range powers of two"
+    },
+    {
+      "input": "(2^48)-1",
+      "result": "hex: FF`FF`FF`FF`FF`FF",
+      "expression": "(2^48)-1",
+      "memory": "0",
+      "editCount": 2,
+      "note": "hex output range powers of two"
+    },
+    {
+      "input": "2^52-1",
+      "result": null,
+      "expression": "2^52-1",
+      "memory": "0",
+      "editCount": 1,
+      "note": "hex output range powers of two"
+    },
+    {
+      "input": "2^53",
+      "result": null,
+      "expression": "2^53",
+      "memory": "0",
+      "editCount": 1,
+      "note": "hex output range powers of two"
+    },
+    {
+      "input": "2^53+1",
+      "result": null,
+      "expression": "2^53+1",
+      "memory": "0",
+      "editCount": 1,
+      "note": "hex output range powers of two"
+    },
+    {
+      "input": "15",
+      "result": "bin: 1111",
+      "expression": "15",
+      "memory": "0",
+      "editCount": 2,
+      "note": "output base switch to bin check"
+    },
+    {
+      "input": "0",
+      "result": "bin: 0000",
+      "expression": "0",
+      "memory": "0",
+      "editCount": 2,
+      "note": "output base bin; default deg digits"
+    },
+    {
+      "input": "1",
+      "result": "bin: 0001",
+      "expression": "1",
+      "memory": "0",
+      "editCount": 2,
+      "note": "output base bin; default deg digits"
+    },
+    {
+      "input": "2",
+      "result": "bin: 0010",
+      "expression": "2",
+      "memory": "0",
+      "editCount": 2,
+      "note": "output base bin; default deg digits"
+    },
+    {
+      "input": "3",
+      "result": "bin: 0011",
+      "expression": "3",
+      "memory": "0",
+      "editCount": 2,
+      "note": "output base bin; default deg digits"
+    },
+    {
+      "input": "5",
+      "result": "bin: 0101",
+      "expression": "5",
+      "memory": "0",
+      "editCount": 2,
+      "note": "output base bin; default deg digits"
+    },
+    {
+      "input": "255",
+      "result": "bin: 1111`1111",
+      "expression": "255",
+      "memory": "0",
+      "editCount": 2,
+      "note": "output base bin; default deg digits"
+    },
+    {
+      "input": "256",
+      "result": "bin: 0001`0000`0000",
+      "expression": "256",
+      "memory": "0",
+      "editCount": 2,
+      "note": "output base bin; default deg digits"
+    },
+    {
+      "input": "-1",
+      "result": "bin: -0001",
+      "expression": "-1",
+      "memory": "0",
+      "editCount": 2,
+      "note": "output base bin; default deg digits"
+    },
+    {
+      "input": "-5",
+      "result": "bin: -0101",
+      "expression": "-5",
+      "memory": "0",
+      "editCount": 2,
+      "note": "output base bin; default deg digits"
+    },
+    {
+      "input": "1.5",
+      "result": null,
+      "expression": "1.5",
+      "memory": "0",
+      "editCount": 1,
+      "note": "output base bin; default deg digits"
+    },
+    {
+      "input": "1e3",
+      "result": "bin: 0011`1110`1000",
+      "expression": "1e3",
+      "memory": "0",
+      "editCount": 2,
+      "note": "output base bin; default deg digits"
+    },
+    {
+      "input": "2^31",
+      "result": "bin: 1000`0000`0000`0000`0000`0000`0000`0000",
+      "expression": "2^31",
+      "memory": "0",
+      "editCount": 2,
+      "note": "output base bin; default deg digits"
+    },
+    {
+      "input": "2^32",
+      "result": "bin: 0001`0000`0000`0000`0000`0000`0000`0000`0000",
+      "expression": "2^32",
+      "memory": "0",
+      "editCount": 2,
+      "note": "output base bin; default deg digits"
+    },
+    {
+      "input": "2^49",
+      "result": "bin: 0010`0000`0000`0000`0000`0000`0000`0000`0000`0000`0000`0000`0000",
+      "expression": "2^49",
+      "memory": "0",
+      "editCount": 2,
+      "note": "output base bin; default deg digits"
+    },
+    {
+      "input": "999999999999999",
+      "result": "bin: 0011`1000`1101`0111`1110`1010`0100`1100`0110`0111`1111`1111`1111",
+      "expression": "999999999999999",
+      "memory": "0",
+      "editCount": 2,
+      "note": "output base bin; default deg digits"
+    },
+    {
+      "input": "1E15",
+      "result": null,
+      "expression": "1E15",
+      "memory": "0",
+      "editCount": 1,
+      "note": "output base bin; default deg digits"
+    },
+    {
+      "input": "-999999999999999",
+      "result": "bin: -0011`1000`1101`0111`1110`1010`0100`1100`0110`0111`1111`1111`1111",
+      "expression": "-999999999999999",
+      "memory": "0",
+      "editCount": 2,
+      "note": "output base bin; default deg digits"
+    },
+    {
+      "input": "-1E15",
+      "result": null,
+      "expression": "-1E15",
+      "memory": "0",
+      "editCount": 1,
+      "note": "output base bin; default deg digits"
+    },
+    {
+      "input": "15",
+      "result": "oct: 17",
+      "expression": "15",
+      "memory": "0",
+      "editCount": 2,
+      "note": "output base oct check"
+    },
+    {
+      "input": "0",
+      "result": "oct: 0",
+      "expression": "0",
+      "memory": "0",
+      "editCount": 2,
+      "note": "output base oct; default deg digits"
+    },
+    {
+      "input": "1",
+      "result": "oct: 1",
+      "expression": "1",
+      "memory": "0",
+      "editCount": 2,
+      "note": "output base oct; default deg digits"
+    },
+    {
+      "input": "7",
+      "result": "oct: 7",
+      "expression": "7",
+      "memory": "0",
+      "editCount": 2,
+      "note": "output base oct; default deg digits"
+    },
+    {
+      "input": "8",
+      "result": "oct: 10",
+      "expression": "8",
+      "memory": "0",
+      "editCount": 2,
+      "note": "output base oct; default deg digits"
+    },
+    {
+      "input": "63",
+      "result": "oct: 77",
+      "expression": "63",
+      "memory": "0",
+      "editCount": 2,
+      "note": "output base oct; default deg digits"
+    },
+    {
+      "input": "64",
+      "result": "oct: 100",
+      "expression": "64",
+      "memory": "0",
+      "editCount": 2,
+      "note": "output base oct; default deg digits"
+    },
+    {
+      "input": "255",
+      "result": "oct: 377",
+      "expression": "255",
+      "memory": "0",
+      "editCount": 2,
+      "note": "output base oct; default deg digits"
+    },
+    {
+      "input": "256",
+      "result": "oct: 400",
+      "expression": "256",
+      "memory": "0",
+      "editCount": 2,
+      "note": "output base oct; default deg digits"
+    },
+    {
+      "input": "-1",
+      "result": "oct: -1",
+      "expression": "-1",
+      "memory": "0",
+      "editCount": 2,
+      "note": "output base oct; default deg digits"
+    },
+    {
+      "input": "-8",
+      "result": "oct: -10",
+      "expression": "-8",
+      "memory": "0",
+      "editCount": 2,
+      "note": "output base oct; default deg digits"
+    },
+    {
+      "input": "1.5",
+      "result": null,
+      "expression": "1.5",
+      "memory": "0",
+      "editCount": 1,
+      "note": "output base oct; default deg digits"
+    },
+    {
+      "input": "1e3",
+      "result": "oct: 1750",
+      "expression": "1e3",
+      "memory": "0",
+      "editCount": 2,
+      "note": "output base oct; default deg digits"
+    },
+    {
+      "input": "999999999999999",
+      "result": "oct: 34327724461477777",
+      "expression": "999999999999999",
+      "memory": "0",
+      "editCount": 2,
+      "note": "output base oct; default deg digits"
+    },
+    {
+      "input": "1E15",
+      "result": null,
+      "expression": "1E15",
+      "memory": "0",
+      "editCount": 1,
+      "note": "output base oct; default deg digits"
+    },
+    {
+      "input": "2^49",
+      "result": "oct: 20000000000000000",
+      "expression": "2^49",
+      "memory": "0",
+      "editCount": 2,
+      "note": "output base oct; default deg digits"
+    },
+    {
+      "input": "15",
+      "result": "15",
+      "expression": "15",
+      "memory": "0",
+      "editCount": 2,
+      "note": "return to decimal output"
+    },
+    {
+      "input": "OracleAddOne(41)",
+      "result": "42",
+      "expression": "OracleAddOne(41)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "user function OracleAddOne after saving in isolated profile"
+    },
+    {
+      "input": "oracleaddone(41)",
+      "result": "42",
+      "expression": "oracleaddone(41)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "user function OracleAddOne after saving in isolated profile"
+    },
+    {
+      "input": "ORACLEADDONE(0)",
+      "result": "1",
+      "expression": "ORACLEADDONE(0)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "user function OracleAddOne after saving in isolated profile"
+    },
+    {
+      "input": "OracleAddOne()",
+      "result": null,
+      "expression": "OracleAddOne()",
+      "memory": "0",
+      "editCount": 1,
+      "note": "user function OracleAddOne after saving in isolated profile"
+    },
+    {
+      "input": "OracleAddOne(1;2)",
+      "result": null,
+      "expression": "OracleAddOne(1;2)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "user function OracleAddOne after saving in isolated profile"
+    },
+    {
+      "input": "OracleAddOne(1/0)",
+      "result": null,
+      "expression": "OracleAddOne(1/0)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "user function OracleAddOne after saving in isolated profile"
+    },
+    {
+      "input": "OracleAddOne(x)",
+      "result": null,
+      "expression": "OracleAddOne(x)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "user function OracleAddOne after saving in isolated profile"
+    },
+    {
+      "input": "<insertar botón Insert>",
+      "result": null,
+      "expression": "OracleAddOne(x)oracle_x",
+      "memory": "0",
+      "editCount": 1,
+      "note": "variable Insert appends at cursor in existing expression"
+    },
+    {
+      "input": "oracle_x",
+      "result": "2.5",
+      "expression": "oracle_x",
+      "memory": "0",
+      "editCount": 2,
+      "note": "user variable oracle_x=2.5; case and expression use"
+    },
+    {
+      "input": "oracle_x+1",
+      "result": "3.5",
+      "expression": "oracle_x+1",
+      "memory": "0",
+      "editCount": 2,
+      "note": "user variable oracle_x=2.5; case and expression use"
+    },
+    {
+      "input": "ORACLE_X",
+      "result": "2.5",
+      "expression": "ORACLE_X",
+      "memory": "0",
+      "editCount": 2,
+      "note": "user variable oracle_x=2.5; case and expression use"
+    },
+    {
+      "input": "Oracle_X",
+      "result": "2.5",
+      "expression": "Oracle_X",
+      "memory": "0",
+      "editCount": 2,
+      "note": "user variable oracle_x=2.5; case and expression use"
+    },
+    {
+      "input": "oracle_x*oracle_x",
+      "result": "6.25",
+      "expression": "oracle_x*oracle_x",
+      "memory": "0",
+      "editCount": 2,
+      "note": "user variable oracle_x=2.5; case and expression use"
+    },
+    {
+      "input": "oracle_x(2)",
+      "result": null,
+      "expression": "oracle_x(2)",
+      "memory": "0",
+      "editCount": 1,
+      "note": "user variable oracle_x=2.5; case and expression use"
+    },
+    {
+      "input": "oracle_x2",
+      "result": null,
+      "expression": "oracle_x2",
+      "memory": "0",
+      "editCount": 1,
+      "note": "user variable oracle_x=2.5; case and expression use"
+    },
+    {
+      "input": "OracleAddOne(oracle_x)",
+      "result": "3.5",
+      "expression": "OracleAddOne(oracle_x)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "user variable oracle_x=2.5; case and expression use"
+    },
+    {
+      "input": "oracle_x",
+      "result": "2.5",
+      "expression": "oracle_x",
+      "memory": "0",
+      "editCount": 2,
+      "note": "after restart; persistence check"
+    },
+    {
+      "input": "OracleAddOne(41)",
+      "result": "42",
+      "expression": "OracleAddOne(41)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "after restart; persistence check"
+    },
+    {
+      "input": "2+3*4",
+      "result": "14",
+      "expression": "2+3*4",
+      "memory": "0",
+      "editCount": 2,
+      "note": "history: Ctrl+Insert confirmation dialog says The math expression is added into the history."
+    },
+    {
+      "input": "OracleAddOne(41)",
+      "result": "42",
+      "expression": "OracleAddOne(41)",
+      "memory": "0",
+      "editCount": 2,
+      "note": "history: double-click older entry; confirmation accepted; expression restored"
+    }
+  ]
+}

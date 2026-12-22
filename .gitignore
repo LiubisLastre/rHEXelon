@@ -1,0 +1,6 @@
+/target/
+/dist/
+/.probe-x87/
+/Legacy_app/
+/reference/
+**/*.rs.bk

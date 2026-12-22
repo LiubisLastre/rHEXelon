@@ -1,0 +1,103 @@
+Date : 2026-12-19 09:28:16
+Directory : d:\Rust\rHEXelon
+Total : 58 files,  21660 codes, 550 comments, 1667 blanks, all 23877 lines
+
+Languages
++----------+------------+------------+------------+------------+------------+
+| language | files      | code       | comment    | blank      | total      |
++----------+------------+------------+------------+------------+------------+
+| Rust     |         23 |      8,575 |        548 |        633 |      9,756 |
+| JSON     |          4 |      8,293 |          0 |          0 |      8,293 |
+| TOML     |          4 |      3,186 |          2 |        369 |      3,557 |
+| Markdown |         27 |      1,606 |          0 |        665 |      2,271 |
++----------+------------+------------+------------+------------+------------+
+
+Directories
++---------------------------------------------------------------+------------+------------+------------+------------+------------+
+| path                                                          | files      | code       | comment    | blank      | total      |
++---------------------------------------------------------------+------------+------------+------------+------------+------------+
+| .                                                             |         58 |     21,660 |        550 |      1,667 |     23,877 |
+| . (Files)                                                     |          4 |      3,303 |          2 |        401 |      3,706 |
+| crates                                                        |         27 |      8,642 |        548 |        666 |      9,856 |
+| crates\rhex-app                                               |         13 |      4,914 |        294 |        367 |      5,575 |
+| crates\rhex-app (Files)                                       |          2 |         29 |          0 |         13 |         42 |
+| crates\rhex-app\src                                           |          8 |      4,066 |        286 |        257 |      4,609 |
+| crates\rhex-app\tests                                         |          3 |        819 |          8 |         97 |        924 |
+| crates\rhex-core                                              |         14 |      3,728 |        254 |        299 |      4,281 |
+| crates\rhex-core (Files)                                      |          2 |         38 |          0 |         20 |         58 |
+| crates\rhex-core\src                                          |         10 |      3,263 |        247 |        243 |      3,753 |
+| crates\rhex-core\tests                                        |          2 |        427 |          7 |         36 |        470 |
+| docs                                                          |         27 |      9,715 |          0 |        600 |     10,315 |
+| docs (Files)                                                  |          3 |        266 |          0 |        120 |        386 |
+| docs\especificacion                                           |          6 |        314 |          0 |        101 |        415 |
+| docs\fase1                                                    |          1 |         89 |          0 |         34 |        123 |
+| docs\fase2                                                    |          1 |        121 |          0 |         58 |        179 |
+| docs\fase3                                                    |          1 |         60 |          0 |         24 |         84 |
+| docs\g0                                                       |          2 |        137 |          0 |         56 |        193 |
+| docs\oraculo                                                  |         13 |      8,728 |          0 |        207 |      8,935 |
++---------------------------------------------------------------+------------+------------+------------+------------+------------+
+
+Files
++---------------------------------------------------------------+----------+------------+------------+------------+------------+
+| filename                                                      | language | code       | comment    | blank      | total      |
++---------------------------------------------------------------+----------+------------+------------+------------+------------+
+| d:\Rust\rHEXelon\AGENTS.md                                    | Markdown |        125 |          0 |         31 |        156 |
+| d:\Rust\rHEXelon\Cargo.lock                                   | TOML     |      3,139 |          2 |        355 |      3,496 |
+| d:\Rust\rHEXelon\Cargo.toml                                   | TOML     |         15 |          0 |          4 |         19 |
+| d:\Rust\rHEXelon\README.md                                    | Markdown |         24 |          0 |         11 |         35 |
+| d:\Rust\rHEXelon\crates\rhex-app\Cargo.toml                   | TOML     |         19 |          0 |          5 |         24 |
+| d:\Rust\rHEXelon\crates\rhex-app\README.md                    | Markdown |         10 |          0 |          8 |         18 |
+| d:\Rust\rHEXelon\crates\rhex-app\src\app.rs                   | Rust     |      1,329 |        127 |         88 |      1,544 |
+| d:\Rust\rHEXelon\crates\rhex-app\src\catalog.rs               | Rust     |        101 |         10 |          8 |        119 |
+| d:\Rust\rHEXelon\crates\rhex-app\src\keyboard.rs              | Rust     |        331 |         16 |         18 |        365 |
+| d:\Rust\rHEXelon\crates\rhex-app\src\lib.rs                   | Rust     |         45 |         23 |          7 |         75 |
+| d:\Rust\rHEXelon\crates\rhex-app\src\main.rs                  | Rust     |          4 |          1 |          3 |          8 |
+| d:\Rust\rHEXelon\crates\rhex-app\src\storage.rs               | Rust     |        704 |         82 |         49 |        835 |
+| d:\Rust\rHEXelon\crates\rhex-app\src\theme.rs                 | Rust     |        352 |         25 |         27 |        404 |
+| d:\Rust\rHEXelon\crates\rhex-app\src\view.rs                  | Rust     |      1,200 |          2 |         57 |      1,259 |
+| d:\Rust\rHEXelon\crates\rhex-app\tests\persistence.rs         | Rust     |        165 |          3 |         27 |        195 |
+| d:\Rust\rHEXelon\crates\rhex-app\tests\state.rs               | Rust     |        336 |          1 |         40 |        377 |
+| d:\Rust\rHEXelon\crates\rhex-app\tests\users.rs               | Rust     |        318 |          4 |         30 |        352 |
+| d:\Rust\rHEXelon\crates\rhex-core\Cargo.toml                  | TOML     |         13 |          0 |          5 |         18 |
+| d:\Rust\rHEXelon\crates\rhex-core\README.md                   | Markdown |         25 |          0 |         15 |         40 |
+| d:\Rust\rHEXelon\crates\rhex-core\src\ast.rs                  | Rust     |         50 |          3 |          5 |         58 |
+| d:\Rust\rHEXelon\crates\rhex-core\src\bigint.rs               | Rust     |        311 |          7 |         29 |        347 |
+| d:\Rust\rHEXelon\crates\rhex-core\src\engine.rs               | Rust     |      1,052 |         71 |         57 |      1,180 |
+| d:\Rust\rHEXelon\crates\rhex-core\src\error.rs                | Rust     |         94 |         38 |         15 |        147 |
+| d:\Rust\rHEXelon\crates\rhex-core\src\extended.rs             | Rust     |        620 |         58 |         53 |        731 |
+| d:\Rust\rHEXelon\crates\rhex-core\src\format.rs               | Rust     |        320 |         33 |         22 |        375 |
+| d:\Rust\rHEXelon\crates\rhex-core\src\lexer.rs                | Rust     |        194 |          5 |         11 |        210 |
+| d:\Rust\rHEXelon\crates\rhex-core\src\lib.rs                  | Rust     |         17 |         12 |          4 |         33 |
+| d:\Rust\rHEXelon\crates\rhex-core\src\math.rs                 | Rust     |        315 |         15 |         29 |        359 |
+| d:\Rust\rHEXelon\crates\rhex-core\src\parser.rs               | Rust     |        290 |          5 |         18 |        313 |
+| d:\Rust\rHEXelon\crates\rhex-core\tests\api.rs                | Rust     |        316 |          3 |         28 |        347 |
+| d:\Rust\rHEXelon\crates\rhex-core\tests\oraculo.rs            | Rust     |        111 |          4 |          8 |        123 |
+| d:\Rust\rHEXelon\docs\decisiones.md                           | Markdown |         66 |          0 |         48 |        114 |
+| d:\Rust\rHEXelon\docs\especificacion\README.md                | Markdown |         24 |          0 |         10 |         34 |
+| d:\Rust\rHEXelon\docs\especificacion\chart2d.md               | Markdown |         49 |          0 |         15 |         64 |
+| d:\Rust\rHEXelon\docs\especificacion\errores.md               | Markdown |         44 |          0 |         12 |         56 |
+| d:\Rust\rHEXelon\docs\especificacion\expresiones.md           | Markdown |        107 |          0 |         30 |        137 |
+| d:\Rust\rHEXelon\docs\especificacion\interfaz.md              | Markdown |         45 |          0 |         15 |         60 |
+| d:\Rust\rHEXelon\docs\especificacion\unidades.md              | Markdown |         45 |          0 |         19 |         64 |
+| d:\Rust\rHEXelon\docs\fase1\motor-expresiones.md              | Markdown |         89 |          0 |         34 |        123 |
+| d:\Rust\rHEXelon\docs\fase2\ventana-principal.md              | Markdown |        121 |          0 |         58 |        179 |
+| d:\Rust\rHEXelon\docs\fase3\gestion-usuario.md                | Markdown |         60 |          0 |         24 |         84 |
+| d:\Rust\rHEXelon\docs\funcionalidades.md                      | Markdown |         67 |          0 |         18 |         85 |
+| d:\Rust\rHEXelon\docs\g0\criterios-aceptacion.md              | Markdown |         76 |          0 |         31 |        107 |
+| d:\Rust\rHEXelon\docs\g0\entrega-fase0.md                     | Markdown |         61 |          0 |         25 |         86 |
+| d:\Rust\rHEXelon\docs\oraculo\ajustes-resultados.md           | Markdown |         69 |          0 |         43 |        112 |
+| d:\Rust\rHEXelon\docs\oraculo\chart2d-resultados.md           | Markdown |         18 |          0 |          9 |         27 |
+| d:\Rust\rHEXelon\docs\oraculo\columna-numeros-resultados.md   | Markdown |         29 |          0 |         15 |         44 |
+| d:\Rust\rHEXelon\docs\oraculo\gestion-usuario-resultados.md   | Markdown |         37 |          0 |         17 |         54 |
+| d:\Rust\rHEXelon\docs\oraculo\historial-y-persistencia.md     | Markdown |         17 |          0 |         10 |         27 |
+| d:\Rust\rHEXelon\docs\oraculo\observaciones.json              | JSON     |      6,112 |          0 |          0 |      6,112 |
+| d:\Rust\rHEXelon\docs\oraculo\prompter-observacion-manual.md  | Markdown |         27 |          0 |         19 |         46 |
+| d:\Rust\rHEXelon\docs\oraculo\resultados.md                   | Markdown |        131 |          0 |         50 |        181 |
+| d:\Rust\rHEXelon\docs\oraculo\unidades-categorias.json        | JSON     |        466 |          0 |          0 |        466 |
+| d:\Rust\rHEXelon\docs\oraculo\unidades-interaccion.json       | JSON     |        163 |          0 |          0 |        163 |
+| d:\Rust\rHEXelon\docs\oraculo\unidades-mediciones-1.json      | JSON     |      1,552 |          0 |          0 |      1,552 |
+| d:\Rust\rHEXelon\docs\oraculo\unidades-resultados.md          | Markdown |         71 |          0 |         26 |         97 |
+| d:\Rust\rHEXelon\docs\oraculo\ventana-principal-resultados.md | Markdown |         36 |          0 |         18 |         54 |
+| d:\Rust\rHEXelon\docs\plan.md                                 | Markdown |        133 |          0 |         54 |        187 |
+| Total                                                         |          |     21,660 |        550 |      1,667 |     23,877 |
++---------------------------------------------------------------+----------+------------+------------+------------+------------+

@@ -1,0 +1,163 @@
+{
+  "note": "amount/temperature interaction probes on isolated oracle; results array is accessibility order [right->left, left->right], reverse of visual top-to-bottom",
+  "amountTests": [
+    {
+      "typed": "0",
+      "amount": "0",
+      "results": [
+        "0 inch [in.] = 0 metre [m]",
+        "0 metre [m] = 0 inch [in.]"
+      ],
+      "windows": [
+        "Units converter:488x394",
+        "HEXelon MAX 6.07:455x425"
+      ]
+    },
+    {
+      "typed": "-1",
+      "amount": "-1",
+      "results": [
+        "-1 inch [in.] = -0.0254 metre [m]",
+        "-1 metre [m] = -39.3700787401575 inch [in.]"
+      ],
+      "windows": [
+        "Units converter:488x394",
+        "HEXelon MAX 6.07:455x425"
+      ]
+    },
+    {
+      "typed": "0.5",
+      "amount": "0.5",
+      "results": [
+        "0.5 inch [in.] = 0.0127 metre [m]",
+        "0.5 metre [m] = 19.6850393700787 inch [in.]"
+      ],
+      "windows": [
+        "Units converter:488x394",
+        "HEXelon MAX 6.07:455x425"
+      ]
+    },
+    {
+      "typed": "1,5",
+      "amount": "1,5",
+      "results": [
+        "...",
+        "..."
+      ],
+      "windows": [
+        "Units converter:488x394",
+        "HEXelon MAX 6.07:455x425"
+      ]
+    },
+    {
+      "typed": "1e3",
+      "amount": "1e3",
+      "results": [
+        "1000 inch [in.] = 25.4 metre [m]",
+        "1000 metre [m] = 39370.0787401575 inch [in.]"
+      ],
+      "windows": [
+        "Units converter:488x394",
+        "HEXelon MAX 6.07:455x425"
+      ]
+    },
+    {
+      "typed": "0.3333333333333333",
+      "amount": "0.3333333333333333",
+      "results": [
+        "0.333333333333333 inch [in.] = 0.00846666666666667 metre [m]",
+        "0.333333333333333 metre [m] = 13.1233595800525 inch [in.]"
+      ],
+      "windows": [
+        "Units converter:488x394",
+        "HEXelon MAX 6.07:455x425"
+      ]
+    },
+    {
+      "typed": "1000000000000000",
+      "amount": "1000000000000000",
+      "results": [
+        "1E15 inch [in.] = 25400000000000 metre [m]",
+        "1E15 metre [m] = 3.93700787401575E16 inch [in.]"
+      ],
+      "windows": [
+        "Units converter:488x394",
+        "HEXelon MAX 6.07:455x425"
+      ]
+    },
+    {
+      "typed": "abc",
+      "amount": "abc",
+      "results": [
+        "...",
+        "..."
+      ],
+      "windows": [
+        "Units converter:488x394",
+        "HEXelon MAX 6.07:455x425"
+      ]
+    }
+  ],
+  "tempTests": [
+    {
+      "typed": "100",
+      "amount": "100",
+      "results": [
+        "100 Fahrenheit [F] = 37.7777777777778 Celsjusz [C]",
+        "100 Celsjusz [C] = 212 Fahrenheit [F]"
+      ],
+      "windows": [
+        "Units converter:488x394",
+        "HEXelon MAX 6.07:455x425"
+      ]
+    },
+    {
+      "typed": "0",
+      "amount": "0",
+      "results": [
+        "0 Fahrenheit [F] = -17.7777777777778 Celsjusz [C]",
+        "0 Celsjusz [C] = 32 Fahrenheit [F]"
+      ],
+      "windows": [
+        "Units converter:488x394",
+        "HEXelon MAX 6.07:455x425"
+      ]
+    },
+    {
+      "typed": "-40",
+      "amount": "-40",
+      "results": [
+        "-40 Fahrenheit [F] = -40 Celsjusz [C]",
+        "-40 Celsjusz [C] = -40 Fahrenheit [F]"
+      ],
+      "windows": [
+        "Units converter:488x394",
+        "HEXelon MAX 6.07:455x425"
+      ]
+    },
+    {
+      "typed": "37",
+      "amount": "37",
+      "results": [
+        "37 Fahrenheit [F] = 2.77777777777778 Celsjusz [C]",
+        "37 Celsjusz [C] = 98.6 Fahrenheit [F]"
+      ],
+      "windows": [
+        "Units converter:488x394",
+        "HEXelon MAX 6.07:455x425"
+      ]
+    },
+    {
+      "typed": "1",
+      "amount": "1",
+      "results": [
+        "1 Fahrenheit [F] = -17.2222222222222 Celsjusz [C]",
+        "1 Celsjusz [C] = 33.8 Fahrenheit [F]"
+      ],
+      "windows": [
+        "Units converter:488x394",
+        "HEXelon MAX 6.07:455x425"
+      ]
+    }
+  ]
+}

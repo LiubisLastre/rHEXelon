@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Variante compacta del icono propio de rHEXelon (D-059) para 16, 20 y 24 px.
+  Se omiten la marca y los símbolos de las teclas salvo «+» y «=» para que la
+  silueta de calculadora siga siendo legible en la bandeja.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3F7F9A"/>
+      <stop offset="0.55" stop-color="#2B5267"/>
+      <stop offset="1" stop-color="#193D51"/>
+    </linearGradient>
+    <linearGradient id="pantalla" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D9EEFF"/>
+      <stop offset="1" stop-color="#96CCF6"/>
+    </linearGradient>
+    <linearGradient id="tecla" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FBFDFF"/>
+      <stop offset="1" stop-color="#D2DEEA"/>
+    </linearGradient>
+    <linearGradient id="teclaAmarilla" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE987"/>
+      <stop offset="1" stop-color="#FBCF36"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="15" height="15" rx="3.2" fill="url(#fondo)"
+        stroke="#123648" stroke-width="1"/>
+  <rect x="2.4" y="2.2" width="11.2" height="4" rx="1.2" fill="url(#pantalla)"
+        stroke="#2B5267" stroke-width="0.55"/>
+
+  <rect x="2.4" y="7.3" width="5.2" height="3.2" rx="0.9" fill="url(#tecla)"
+        stroke="#7F96A8" stroke-width="0.45"/>
+  <path d="M4.1 8.9 L5.9 8.9 M5 8 L5 9.8" fill="none" stroke="#234D64"
+        stroke-width="0.65" stroke-linecap="round"/>
+
+  <rect x="8.4" y="7.3" width="5.2" height="3.2" rx="0.9" fill="url(#tecla)"
+        stroke="#7F96A8" stroke-width="0.45"/>
+
+  <rect x="2.4" y="11.4" width="5.2" height="3.2" rx="0.9" fill="url(#tecla)"
+        stroke="#7F96A8" stroke-width="0.45"/>
+
+  <rect x="8.4" y="11.4" width="5.2" height="3.2" rx="0.9" fill="url(#teclaAmarilla)"
+        stroke="#A87D12" stroke-width="0.45"/>
+  <path d="M9.9 12.5 L12.1 12.5 M9.9 13.5 L12.1 13.5" fill="none" stroke="#1C3F55"
+        stroke-width="0.62" stroke-linecap="round"/>
+</svg>

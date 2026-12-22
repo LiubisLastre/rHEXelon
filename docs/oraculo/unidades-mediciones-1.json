@@ -1,0 +1,1552 @@
+[
+  {
+    "category": "angle",
+    "amount": "1",
+    "left": "point",
+    "right": "radian",
+    "results": [
+      "1 radian = 4.98224169678977 point",
+      "1 point = 0.200712863979348 radian"
+    ]
+  },
+  {
+    "category": "angle",
+    "amount": "1",
+    "left": "degree",
+    "right": "radian",
+    "results": [
+      "1 radian = 57.2957795130823 degree",
+      "1 degree = 0.0174532925199433 radian"
+    ]
+  },
+  {
+    "category": "angle",
+    "amount": "1",
+    "left": "grad",
+    "right": "radian",
+    "results": [
+      "1 radian = 63.6619772367581 grad",
+      "1 grad = 0.015707963267949 radian"
+    ]
+  },
+  {
+    "category": "angle",
+    "amount": "1",
+    "left": "minute",
+    "right": "radian",
+    "results": [
+      "1 radian = 3437.74677078494 minute",
+      "1 minute = 0.000290888208665722 radian"
+    ]
+  },
+  {
+    "category": "angle",
+    "amount": "1",
+    "left": "second",
+    "right": "radian",
+    "results": [
+      "1 radian = 206264.806247096 second",
+      "1 second = 4.84813681109536E-6 radian"
+    ]
+  },
+  {
+    "category": "area",
+    "amount": "1",
+    "left": "hectare [ha]",
+    "right": "square kilometre [km^2]",
+    "results": [
+      "1 square kilometre [km^2] = 100 hectare [ha]",
+      "1 hectare [ha] = 0.01 square kilometre [km^2]"
+    ]
+  },
+  {
+    "category": "area",
+    "amount": "1",
+    "left": "morga",
+    "right": "square kilometre [km^2]",
+    "results": [
+      "1 square kilometre [km^2] = 181.818181818182 morga",
+      "1 morga = 0.0055 square kilometre [km^2]"
+    ]
+  },
+  {
+    "category": "area",
+    "amount": "1",
+    "left": "acre [ac]",
+    "right": "square kilometre [km^2]",
+    "results": [
+      "1 square kilometre [km^2] = 247.105382834933 acre [ac]",
+      "1 acre [ac] = 0.0040468564 square kilometre [km^2]"
+    ]
+  },
+  {
+    "category": "area",
+    "amount": "1",
+    "left": "are [a]",
+    "right": "square kilometre [km^2]",
+    "results": [
+      "1 square kilometre [km^2] = 10000 are [a]",
+      "1 are [a] = 0.0001 square kilometre [km^2]"
+    ]
+  },
+  {
+    "category": "area",
+    "amount": "1",
+    "left": "square metre [m^2]",
+    "right": "square kilometre [km^2]",
+    "results": [
+      "1 square kilometre [km^2] = 1000000 square metre [m^2]",
+      "1 square metre [m^2] = 1E-6 square kilometre [km^2]"
+    ]
+  },
+  {
+    "category": "area",
+    "amount": "1",
+    "left": "square yard [yard^2]",
+    "right": "square kilometre [km^2]",
+    "results": [
+      "1 square kilometre [km^2] = 1196029.18311207 square yard [yard^2]",
+      "1 square yard [yard^2] = 8.361E-7 square kilometre [km^2]"
+    ]
+  },
+  {
+    "category": "area",
+    "amount": "1",
+    "left": "square foot [ft^2]",
+    "right": "square kilometre [km^2]",
+    "results": [
+      "1 square kilometre [km^2] = 10764262.6480086 square foot [ft^2]",
+      "1 square foot [ft^2] = 9.29E-8 square kilometre [km^2]"
+    ]
+  },
+  {
+    "category": "area",
+    "amount": "1",
+    "left": "square decimetre [dm^2]",
+    "right": "square kilometre [km^2]",
+    "results": [
+      "1 square kilometre [km^2] = 100000000 square decimetre [dm^2]",
+      "1 square decimetre [dm^2] = 1E-8 square kilometre [km^2]"
+    ]
+  },
+  {
+    "category": "area",
+    "amount": "1",
+    "left": "square inch [in^2]",
+    "right": "square kilometre [km^2]",
+    "results": [
+      "1 square kilometre [km^2] = 1550003100.0062 square inch [in^2]",
+      "1 square inch [in^2] = 6.4516E-10 square kilometre [km^2]"
+    ]
+  },
+  {
+    "category": "area",
+    "amount": "1",
+    "left": "square centimetre [cm^2]",
+    "right": "square kilometre [km^2]",
+    "results": [
+      "1 square kilometre [km^2] = 10000000000 square centimetre [cm^2]",
+      "1 square centimetre [cm^2] = 1E-10 square kilometre [km^2]"
+    ]
+  },
+  {
+    "category": "area",
+    "amount": "1",
+    "left": "square millimetre [mm^2]",
+    "right": "square kilometre [km^2]",
+    "results": [
+      "1 square kilometre [km^2] = 1000000000000 square millimetre [mm^2]",
+      "1 square millimetre [mm^2] = 1E-12 square kilometre [km^2]"
+    ]
+  },
+  {
+    "category": "energy",
+    "amount": "1",
+    "left": "kilocalorie [kcal]",
+    "right": "kilowatt-hour [kWh]",
+    "results": [
+      "1 kilowatt-hour [kWh] = 859.845227858985 kilocalorie [kcal]",
+      "1 kilocalorie [kcal] = 0.001163 kilowatt-hour [kWh]"
+    ]
+  },
+  {
+    "category": "energy",
+    "amount": "1",
+    "left": "mega electron volt [MeV]",
+    "right": "kilowatt-hour [kWh]",
+    "results": [
+      "1 kilowatt-hour [kWh] = 2.24692452206043E19 mega electron volt [MeV]",
+      "1 mega electron volt [MeV] = 4.45052777777778E-20 kilowatt-hour [kWh]"
+    ]
+  },
+  {
+    "category": "energy",
+    "amount": "1",
+    "left": "metre-kilogram [kGm]",
+    "right": "kilowatt-hour [kWh]",
+    "results": [
+      "1 kilowatt-hour [kWh] = 367097.836672054 metre-kilogram [kGm]",
+      "1 metre-kilogram [kGm] = 2.72406944444444E-6 kilowatt-hour [kWh]"
+    ]
+  },
+  {
+    "category": "energy",
+    "amount": "1",
+    "left": "calorie [cal]",
+    "right": "kilowatt-hour [kWh]",
+    "results": [
+      "1 kilowatt-hour [kWh] = 859845.227858985 calorie [cal]",
+      "1 calorie [cal] = 1.163E-6 kilowatt-hour [kWh]"
+    ]
+  },
+  {
+    "category": "energy",
+    "amount": "1",
+    "left": "joule [J]",
+    "right": "kilowatt-hour [kWh]",
+    "results": [
+      "1 kilowatt-hour [kWh] = 3600000 joule [J]",
+      "1 joule [J] = 2.77777777777778E-7 kilowatt-hour [kWh]"
+    ]
+  },
+  {
+    "category": "energy",
+    "amount": "1",
+    "left": "erg [erg]",
+    "right": "kilowatt-hour [kWh]",
+    "results": [
+      "1 kilowatt-hour [kWh] = 36000000000000 erg [erg]",
+      "1 erg [erg] = 2.77777777777778E-14 kilowatt-hour [kWh]"
+    ]
+  },
+  {
+    "category": "information",
+    "amount": "1",
+    "left": "yottabajt [JB]",
+    "right": "brontobajt [BB]",
+    "results": [
+      "1 brontobajt [BB] = 1024 yottabajt [JB]",
+      "1 yottabajt [JB] = 0.0009765625 brontobajt [BB]"
+    ]
+  },
+  {
+    "category": "information",
+    "amount": "1",
+    "left": "zettabajt [ZB]",
+    "right": "brontobajt [BB]",
+    "results": [
+      "1 brontobajt [BB] = 1048576 zettabajt [ZB]",
+      "1 zettabajt [ZB] = 9.5367431640625E-7 brontobajt [BB]"
+    ]
+  },
+  {
+    "category": "information",
+    "amount": "1",
+    "left": "exabyte [EB]",
+    "right": "brontobajt [BB]",
+    "results": [
+      "1 brontobajt [BB] = 1073741824 exabyte [EB]",
+      "1 exabyte [EB] = 9.31322574615479E-10 brontobajt [BB]"
+    ]
+  },
+  {
+    "category": "information",
+    "amount": "1",
+    "left": "petabyte [PB]",
+    "right": "brontobajt [BB]",
+    "results": [
+      "1 brontobajt [BB] = 1099511627776 petabyte [PB]",
+      "1 petabyte [PB] = 9.09494701772928E-13 brontobajt [BB]"
+    ]
+  },
+  {
+    "category": "information",
+    "amount": "1",
+    "left": "terabyte [TB]",
+    "right": "brontobajt [BB]",
+    "results": [
+      "1 brontobajt [BB] = 1.12589990684262E15 terabyte [TB]",
+      "1 terabyte [TB] = 8.88178419700125E-16 brontobajt [BB]"
+    ]
+  },
+  {
+    "category": "information",
+    "amount": "1",
+    "left": "gigabyte [GB]",
+    "right": "brontobajt [BB]",
+    "results": [
+      "1 brontobajt [BB] = 1.15292150460685E18 gigabyte [GB]",
+      "1 gigabyte [GB] = 8.67361737988404E-19 brontobajt [BB]"
+    ]
+  },
+  {
+    "category": "information",
+    "amount": "1",
+    "left": "megabyte [MB]",
+    "right": "brontobajt [BB]",
+    "results": [
+      "1 brontobajt [BB] = 1.18059162071741E21 megabyte [MB]",
+      "1 megabyte [MB] = 8.47032947254301E-22 brontobajt [BB]"
+    ]
+  },
+  {
+    "category": "information",
+    "amount": "1",
+    "left": "kilobyte [kB]",
+    "right": "brontobajt [BB]",
+    "results": [
+      "1 brontobajt [BB] = 1.20892581961463E24 kilobyte [kB]",
+      "1 kilobyte [kB] = 8.27180612553028E-25 brontobajt [BB]"
+    ]
+  },
+  {
+    "category": "information",
+    "amount": "1",
+    "left": "byte [B]",
+    "right": "brontobajt [BB]",
+    "results": [
+      "1 brontobajt [BB] = 1.23794003928538E27 byte [B]",
+      "1 byte [B] = 8.07793566946316E-28 brontobajt [BB]"
+    ]
+  },
+  {
+    "category": "information",
+    "amount": "1",
+    "left": "yottabit [Yb]",
+    "right": "brontobajt [BB]",
+    "results": [
+      "1 brontobajt [BB] = 9903.52031428304 yottabit [Yb]",
+      "1 yottabit [Yb] = 0.00010097419586829 brontobajt [BB]"
+    ]
+  },
+  {
+    "category": "information",
+    "amount": "1",
+    "left": "zettabit [Zb]",
+    "right": "brontobajt [BB]",
+    "results": [
+      "1 brontobajt [BB] = 9903520.31428304 zettabit [Zb]",
+      "1 zettabit [Zb] = 1.0097419586829E-7 brontobajt [BB]"
+    ]
+  },
+  {
+    "category": "information",
+    "amount": "1",
+    "left": "exabit [Eb]",
+    "right": "brontobajt [BB]",
+    "results": [
+      "1 brontobajt [BB] = 9903520314.28304 exabit [Eb]",
+      "1 exabit [Eb] = 1.0097419586829E-10 brontobajt [BB]"
+    ]
+  },
+  {
+    "category": "information",
+    "amount": "1",
+    "left": "petabit [Pb]",
+    "right": "brontobajt [BB]",
+    "results": [
+      "1 brontobajt [BB] = 9903520314283.04 petabit [Pb]",
+      "1 petabit [Pb] = 1.0097419586829E-13 brontobajt [BB]"
+    ]
+  },
+  {
+    "category": "information",
+    "amount": "1",
+    "left": "terabit [Tb]",
+    "right": "brontobajt [BB]",
+    "results": [
+      "1 brontobajt [BB] = 9.90352031428304E15 terabit [Tb]",
+      "1 terabit [Tb] = 1.0097419586829E-16 brontobajt [BB]"
+    ]
+  },
+  {
+    "category": "information",
+    "amount": "1",
+    "left": "gigabit [Gb]",
+    "right": "brontobajt [BB]",
+    "results": [
+      "1 brontobajt [BB] = 9.90352031428304E18 gigabit [Gb]",
+      "1 gigabit [Gb] = 1.0097419586829E-19 brontobajt [BB]"
+    ]
+  },
+  {
+    "category": "information",
+    "amount": "1",
+    "left": "megabit [Mb]",
+    "right": "brontobajt [BB]",
+    "results": [
+      "1 brontobajt [BB] = 9.90352031428304E21 megabit [Mb]",
+      "1 megabit [Mb] = 1.0097419586829E-22 brontobajt [BB]"
+    ]
+  },
+  {
+    "category": "information",
+    "amount": "1",
+    "left": "kilobit [kb]",
+    "right": "brontobajt [BB]",
+    "results": [
+      "1 brontobajt [BB] = 9.90352031428304E24 kilobit [kb]",
+      "1 kilobit [kb] = 1.0097419586829E-25 brontobajt [BB]"
+    ]
+  },
+  {
+    "category": "information",
+    "amount": "1",
+    "left": "bit [b]",
+    "right": "brontobajt [BB]",
+    "results": [
+      "1 brontobajt [BB] = 9.90352031428304E27 bit [b]",
+      "1 bit [b] = 1.0097419586829E-28 brontobajt [BB]"
+    ]
+  },
+  {
+    "category": "length",
+    "amount": "1",
+    "left": "light year [ly]",
+    "right": "parsec [pc]",
+    "results": [
+      "1 parsec [pc] = 3.26198403889858 light year [ly]",
+      "1 light year [ly] = 0.306561892417369 parsec [pc]"
+    ]
+  },
+  {
+    "category": "length",
+    "amount": "1",
+    "left": "astronomical unit [AU]",
+    "right": "parsec [pc]",
+    "results": [
+      "1 parsec [pc] = 206286.358179522 astronomical unit [AU]",
+      "1 astronomical unit [AU] = 4.84763029812054E-6 parsec [pc]"
+    ]
+  },
+  {
+    "category": "length",
+    "amount": "1",
+    "left": "verst",
+    "right": "parsec [pc]",
+    "results": [
+      "1 parsec [pc] = 28928176381259.5 verst",
+      "1 verst = 3.45683732987686E-14 parsec [pc]"
+    ]
+  },
+  {
+    "category": "length",
+    "amount": "1",
+    "left": "cable-length",
+    "right": "parsec [pc]",
+    "results": [
+      "1 parsec [pc] = 166630669546436 cable-length",
+      "1 cable-length = 6.00129617627997E-15 parsec [pc]"
+    ]
+  },
+  {
+    "category": "length",
+    "amount": "1",
+    "left": "fathom [fm]",
+    "right": "parsec [pc]",
+    "results": [
+      "1 parsec [pc] = 1.68744531933508E16 fathom [fm]",
+      "1 fathom [fm] = 5.92611795204148E-17 parsec [pc]"
+    ]
+  },
+  {
+    "category": "length",
+    "amount": "1",
+    "left": "geographical mile",
+    "right": "parsec [pc]",
+    "results": [
+      "1 parsec [pc] = 4261489173663.28 geographical mile",
+      "1 geographical mile = 2.34659753726507E-13 parsec [pc]"
+    ]
+  },
+  {
+    "category": "length",
+    "amount": "1",
+    "left": "nautical mile [NM]",
+    "right": "parsec [pc]",
+    "results": [
+      "1 parsec [pc] = 16663066954643.6 nautical mile [NM]",
+      "1 nautical mile [NM] = 6.00129617627997E-14 parsec [pc]"
+    ]
+  },
+  {
+    "category": "length",
+    "amount": "1",
+    "left": "land mile",
+    "right": "parsec [pc]",
+    "results": [
+      "1 parsec [pc] = 19175514992444.1 land mile",
+      "1 land mile = 5.2149837977965E-14 parsec [pc]"
+    ]
+  },
+  {
+    "category": "length",
+    "amount": "1",
+    "left": "english yard",
+    "right": "parsec [pc]",
+    "results": [
+      "1 parsec [pc] = 3.37500136706147E16 english yard",
+      "1 english yard = 2.96296176279974E-17 parsec [pc]"
+    ]
+  },
+  {
+    "category": "length",
+    "amount": "1",
+    "left": "english foot [ft]",
+    "right": "parsec [pc]",
+    "results": [
+      "1 parsec [pc] = 1.01250041011844E17 english foot [ft]",
+      "1 english foot [ft] = 9.87653920933247E-18 parsec [pc]"
+    ]
+  },
+  {
+    "category": "length",
+    "amount": "1",
+    "left": "pica",
+    "right": "parsec [pc]",
+    "results": [
+      "1 parsec [pc] = 6.8395390070922E18 pica",
+      "1 pica = 1.46208684381076E-19 parsec [pc]"
+    ]
+  },
+  {
+    "category": "length",
+    "amount": "1",
+    "left": "inch [in.]",
+    "right": "parsec [pc]",
+    "results": [
+      "1 parsec [pc] = 1.21496062992126E18 inch [in.]",
+      "1 inch [in.] = 8.23071937783539E-19 parsec [pc]"
+    ]
+  },
+  {
+    "category": "length",
+    "amount": "1",
+    "left": "kilometre [km]",
+    "right": "parsec [pc]",
+    "results": [
+      "1 parsec [pc] = 30860000000000 kilometre [km]",
+      "1 kilometre [km] = 3.24044069993519E-14 parsec [pc]"
+    ]
+  },
+  {
+    "category": "length",
+    "amount": "1",
+    "left": "metre [m]",
+    "right": "parsec [pc]",
+    "results": [
+      "1 parsec [pc] = 3.086E16 metre [m]",
+      "1 metre [m] = 3.24044069993519E-17 parsec [pc]"
+    ]
+  },
+  {
+    "category": "length",
+    "amount": "1",
+    "left": "decimetre [dm]",
+    "right": "parsec [pc]",
+    "results": [
+      "1 parsec [pc] = 3.086E17 decimetre [dm]",
+      "1 decimetre [dm] = 3.24044069993519E-18 parsec [pc]"
+    ]
+  },
+  {
+    "category": "length",
+    "amount": "1",
+    "left": "centimetre [cm]",
+    "right": "parsec [pc]",
+    "results": [
+      "1 parsec [pc] = 3.086E18 centimetre [cm]",
+      "1 centimetre [cm] = 3.24044069993519E-19 parsec [pc]"
+    ]
+  },
+  {
+    "category": "length",
+    "amount": "1",
+    "left": "millimetre [mm]",
+    "right": "parsec [pc]",
+    "results": [
+      "1 parsec [pc] = 3.086E19 millimetre [mm]",
+      "1 millimetre [mm] = 3.24044069993519E-20 parsec [pc]"
+    ]
+  },
+  {
+    "category": "length",
+    "amount": "1",
+    "left": "mil (thou)",
+    "right": "parsec [pc]",
+    "results": [
+      "1 parsec [pc] = 1.21496062992126E21 mil (thou)",
+      "1 mil (thou) = 8.23071937783539E-22 parsec [pc]"
+    ]
+  },
+  {
+    "category": "length",
+    "amount": "1",
+    "left": "micrometer",
+    "right": "parsec [pc]",
+    "results": [
+      "1 parsec [pc] = 3.086E22 micrometer",
+      "1 micrometer = 3.24044069993519E-23 parsec [pc]"
+    ]
+  },
+  {
+    "category": "mass",
+    "amount": "1",
+    "left": "cental [cwt]",
+    "right": "quintal",
+    "results": [
+      "1 quintal = 1.9684128785381 cental [cwt]",
+      "1 cental [cwt] = 0.5080235 quintal"
+    ]
+  },
+  {
+    "category": "mass",
+    "amount": "1",
+    "left": "pound mass [Lb]",
+    "right": "quintal",
+    "results": [
+      "1 quintal = 220.462034720222 pound mass [Lb]",
+      "1 pound mass [Lb] = 0.00453592838 quintal"
+    ]
+  },
+  {
+    "category": "mass",
+    "amount": "1",
+    "left": "pharmacist pound [lb]",
+    "right": "quintal",
+    "results": [
+      "1 quintal = 267.922831794295 pharmacist pound [lb]",
+      "1 pharmacist pound [lb] = 0.003732418 quintal"
+    ]
+  },
+  {
+    "category": "mass",
+    "amount": "1",
+    "left": "ounce apothecary [oz ap]",
+    "right": "quintal",
+    "results": [
+      "1 quintal = 3215.07432608827 ounce apothecary [oz ap]",
+      "1 ounce apothecary [oz ap] = 0.0003110348 quintal"
+    ]
+  },
+  {
+    "category": "mass",
+    "amount": "1",
+    "left": "ounce [oz]",
+    "right": "quintal",
+    "results": [
+      "1 quintal = 3527.39533953473 ounce [oz]",
+      "1 ounce [oz] = 0.0002834953 quintal"
+    ]
+  },
+  {
+    "category": "mass",
+    "amount": "1",
+    "left": "drachm",
+    "right": "quintal",
+    "results": [
+      "1 quintal = 25720.5946087062 drachm",
+      "1 drachm = 3.887935E-5 quintal"
+    ]
+  },
+  {
+    "category": "mass",
+    "amount": "1",
+    "left": "skrupel",
+    "right": "quintal",
+    "results": [
+      "1 quintal = 77161.8036725932 skrupel",
+      "1 skrupel = 1.295978E-5 quintal"
+    ]
+  },
+  {
+    "category": "mass",
+    "amount": "1",
+    "left": "carat",
+    "right": "quintal",
+    "results": [
+      "1 quintal = 500000 carat",
+      "1 carat = 2E-6 quintal"
+    ]
+  },
+  {
+    "category": "mass",
+    "amount": "1",
+    "left": "grain",
+    "right": "quintal",
+    "results": [
+      "1 quintal = 1543209.87654321 grain",
+      "1 grain = 6.48E-7 quintal"
+    ]
+  },
+  {
+    "category": "mass",
+    "amount": "1",
+    "left": "ton [t]",
+    "right": "quintal",
+    "results": [
+      "1 quintal = 0.1 ton [t]",
+      "1 ton [t] = 10 quintal"
+    ]
+  },
+  {
+    "category": "mass",
+    "amount": "1",
+    "left": "kilogram [kg]",
+    "right": "quintal",
+    "results": [
+      "1 quintal = 100 kilogram [kg]",
+      "1 kilogram [kg] = 0.01 quintal"
+    ]
+  },
+  {
+    "category": "mass",
+    "amount": "1",
+    "left": "hectogram [hg]",
+    "right": "quintal",
+    "results": [
+      "1 quintal = 1000 hectogram [hg]",
+      "1 hectogram [hg] = 0.001 quintal"
+    ]
+  },
+  {
+    "category": "mass",
+    "amount": "1",
+    "left": "decagram [dag]",
+    "right": "quintal",
+    "results": [
+      "1 quintal = 10000 decagram [dag]",
+      "1 decagram [dag] = 0.0001 quintal"
+    ]
+  },
+  {
+    "category": "mass",
+    "amount": "1",
+    "left": "gram [g]",
+    "right": "quintal",
+    "results": [
+      "1 quintal = 100000 gram [g]",
+      "1 gram [g] = 1E-5 quintal"
+    ]
+  },
+  {
+    "category": "mass",
+    "amount": "1",
+    "left": "miligram [mg]",
+    "right": "quintal",
+    "results": [
+      "1 quintal = 100000000 miligram [mg]",
+      "1 miligram [mg] = 1E-8 quintal"
+    ]
+  },
+  {
+    "category": "mass",
+    "amount": "1",
+    "left": "microgram [micro g]",
+    "right": "quintal",
+    "results": [
+      "1 quintal = 100000000000 microgram [micro g]",
+      "1 microgram [micro g] = 1E-11 quintal"
+    ]
+  },
+  {
+    "category": "mass",
+    "amount": "1",
+    "left": "nanogram [ng]",
+    "right": "quintal",
+    "results": [
+      "1 quintal = 100000000000000 nanogram [ng]",
+      "1 nanogram [ng] = 1E-14 quintal"
+    ]
+  },
+  {
+    "category": "mass",
+    "amount": "1",
+    "left": "pikogram [pg]",
+    "right": "quintal",
+    "results": [
+      "1 quintal = 1E17 pikogram [pg]",
+      "1 pikogram [pg] = 1E-17 quintal"
+    ]
+  },
+  {
+    "category": "power",
+    "amount": "1",
+    "left": "kilowatt [kW]",
+    "right": "kilocalorie per second [kcal/s]",
+    "results": [
+      "1 kilocalorie per second [kcal/s] = 4.1862 kilowatt [kW]",
+      "1 kilowatt [kW] = 0.238880129950791 kilocalorie per second [kcal/s]"
+    ]
+  },
+  {
+    "category": "power",
+    "amount": "1",
+    "left": "horsepower [KM]",
+    "right": "kilocalorie per second [kcal/s]",
+    "results": [
+      "1 kilocalorie per second [kcal/s] = 5.6916480143576 horsepower [KM]",
+      "1 horsepower [KM] = 0.175696036978644 kilocalorie per second [kcal/s]"
+    ]
+  },
+  {
+    "category": "power",
+    "amount": "1",
+    "left": "watt [W]",
+    "right": "kilocalorie per second [kcal/s]",
+    "results": [
+      "1 kilocalorie per second [kcal/s] = 4186.2 watt [W]",
+      "1 watt [W] = 0.000238880129950791 kilocalorie per second [kcal/s]"
+    ]
+  },
+  {
+    "category": "prefix",
+    "amount": "1",
+    "left": "giga (1E+09) [G]",
+    "right": "tera (1E+12) [T]",
+    "results": [
+      "1 tera (1E+12) [T] = 1000 giga (1E+09) [G]",
+      "1 giga (1E+09) [G] = 0.001 tera (1E+12) [T]"
+    ]
+  },
+  {
+    "category": "prefix",
+    "amount": "1",
+    "left": "mega (1E+06) [M]",
+    "right": "tera (1E+12) [T]",
+    "results": [
+      "1 tera (1E+12) [T] = 1000000 mega (1E+06) [M]",
+      "1 mega (1E+06) [M] = 1E-6 tera (1E+12) [T]"
+    ]
+  },
+  {
+    "category": "prefix",
+    "amount": "1",
+    "left": "kilo (1E+03) [k]",
+    "right": "tera (1E+12) [T]",
+    "results": [
+      "1 tera (1E+12) [T] = 1000000000 kilo (1E+03) [k]",
+      "1 kilo (1E+03) [k] = 1E-9 tera (1E+12) [T]"
+    ]
+  },
+  {
+    "category": "prefix",
+    "amount": "1",
+    "left": "hecto (1E+02) [h]",
+    "right": "tera (1E+12) [T]",
+    "results": [
+      "1 tera (1E+12) [T] = 10000000000 hecto (1E+02) [h]",
+      "1 hecto (1E+02) [h] = 1E-10 tera (1E+12) [T]"
+    ]
+  },
+  {
+    "category": "prefix",
+    "amount": "1",
+    "left": "deca (1E+01) [da]",
+    "right": "tera (1E+12) [T]",
+    "results": [
+      "1 tera (1E+12) [T] = 100000000000 deca (1E+01) [da]",
+      "1 deca (1E+01) [da] = 1E-11 tera (1E+12) [T]"
+    ]
+  },
+  {
+    "category": "prefix",
+    "amount": "1",
+    "left": "one",
+    "right": "tera (1E+12) [T]",
+    "results": [
+      "1 tera (1E+12) [T] = 1000000000000 one",
+      "1 one = 1E-12 tera (1E+12) [T]"
+    ]
+  },
+  {
+    "category": "prefix",
+    "amount": "1",
+    "left": "decy (1E-01) [d]",
+    "right": "tera (1E+12) [T]",
+    "results": [
+      "1 tera (1E+12) [T] = 10000000000000 decy (1E-01) [d]",
+      "1 decy (1E-01) [d] = 1E-13 tera (1E+12) [T]"
+    ]
+  },
+  {
+    "category": "prefix",
+    "amount": "1",
+    "left": "centi (1E-02) [c]",
+    "right": "tera (1E+12) [T]",
+    "results": [
+      "1 tera (1E+12) [T] = 100000000000000 centi (1E-02) [c]",
+      "1 centi (1E-02) [c] = 1E-14 tera (1E+12) [T]"
+    ]
+  },
+  {
+    "category": "prefix",
+    "amount": "1",
+    "left": "milli (1E-03) [m]",
+    "right": "tera (1E+12) [T]",
+    "results": [
+      "1 tera (1E+12) [T] = 1E15 milli (1E-03) [m]",
+      "1 milli (1E-03) [m] = 1E-15 tera (1E+12) [T]"
+    ]
+  },
+  {
+    "category": "prefix",
+    "amount": "1",
+    "left": "micro (1E-06)",
+    "right": "tera (1E+12) [T]",
+    "results": [
+      "1 tera (1E+12) [T] = 1E18 micro (1E-06)",
+      "1 micro (1E-06) = 1E-18 tera (1E+12) [T]"
+    ]
+  },
+  {
+    "category": "prefix",
+    "amount": "1",
+    "left": "nano (1E-09) [n]",
+    "right": "tera (1E+12) [T]",
+    "results": [
+      "1 tera (1E+12) [T] = 1E21 nano (1E-09) [n]",
+      "1 nano (1E-09) [n] = 1E-21 tera (1E+12) [T]"
+    ]
+  },
+  {
+    "category": "prefix",
+    "amount": "1",
+    "left": "pico (1E-12) [p]",
+    "right": "tera (1E+12) [T]",
+    "results": [
+      "1 tera (1E+12) [T] = 1E24 pico (1E-12) [p]",
+      "1 pico (1E-12) [p] = 1E-24 tera (1E+12) [T]"
+    ]
+  },
+  {
+    "category": "prefix",
+    "amount": "1",
+    "left": "femto (1E-15) [f]",
+    "right": "tera (1E+12) [T]",
+    "results": [
+      "1 tera (1E+12) [T] = 1E27 femto (1E-15) [f]",
+      "1 femto (1E-15) [f] = 1E-27 tera (1E+12) [T]"
+    ]
+  },
+  {
+    "category": "prefix",
+    "amount": "1",
+    "left": "atto (1E-18) [a]",
+    "right": "tera (1E+12) [T]",
+    "results": [
+      "1 tera (1E+12) [T] = 1E30 atto (1E-18) [a]",
+      "1 atto (1E-18) [a] = 1E-30 tera (1E+12) [T]"
+    ]
+  },
+  {
+    "category": "pressure",
+    "amount": "1",
+    "left": "ton per foot^2",
+    "right": "ton per inch^2",
+    "results": [
+      "1 ton per inch^2 = 143.999965160465 ton per foot^2",
+      "1 ton per foot^2 = 0.0069444461245922 ton per inch^2"
+    ]
+  },
+  {
+    "category": "pressure",
+    "amount": "1",
+    "left": "standard atmosphere [atm]",
+    "right": "ton per inch^2",
+    "results": [
+      "1 ton per inch^2 = 136.091935001403 standard atmosphere [atm]",
+      "1 standard atmosphere [atm] = 0.007347974 ton per inch^2"
+    ]
+  },
+  {
+    "category": "pressure",
+    "amount": "1",
+    "left": "technical atmosphere [at]",
+    "right": "ton per inch^2",
+    "results": [
+      "1 ton per inch^2 = 140.613923348107 technical atmosphere [at]",
+      "1 technical atmosphere [at] = 0.00711167127827288 ton per inch^2"
+    ]
+  },
+  {
+    "category": "pressure",
+    "amount": "1",
+    "left": "kilogram per centimetre^2",
+    "right": "ton per inch^2",
+    "results": [
+      "1 ton per inch^2 = 140.613923348107 kilogram per centimetre^2",
+      "1 kilogram per centimetre^2 = 0.00711167127827288 ton per inch^2"
+    ]
+  },
+  {
+    "category": "pressure",
+    "amount": "1",
+    "left": "kilogram per metre^2",
+    "right": "ton per inch^2",
+    "results": [
+      "1 ton per inch^2 = 1406139.23375341 kilogram per metre^2",
+      "1 kilogram per metre^2 = 7.1116712768955E-7 ton per inch^2"
+    ]
+  },
+  {
+    "category": "pressure",
+    "amount": "1",
+    "left": "gram per centimetre^2 [g/cm^2]",
+    "right": "ton per inch^2",
+    "results": [
+      "1 ton per inch^2 = 140653.056202975 gram per centimetre^2 [g/cm^2]",
+      "1 gram per centimetre^2 [g/cm^2] = 7.10969265080816E-6 ton per inch^2"
+    ]
+  },
+  {
+    "category": "pressure",
+    "amount": "1",
+    "left": "bar [bar]",
+    "right": "ton per inch^2",
+    "results": [
+      "1 ton per inch^2 = 137.895153140172 bar [bar]",
+      "1 bar [bar] = 0.00725188650382433 ton per inch^2"
+    ]
+  },
+  {
+    "category": "pressure",
+    "amount": "1",
+    "left": "pound per inch^2 [PSI]",
+    "right": "ton per inch^2",
+    "results": [
+      "1 ton per inch^2 = 2000.00027218387 pound per inch^2 [PSI]",
+      "1 pound per inch^2 [PSI] = 0.000499999931954042 ton per inch^2"
+    ]
+  },
+  {
+    "category": "pressure",
+    "amount": "1",
+    "left": "pound per foot^2",
+    "right": "ton per inch^2",
+    "results": [
+      "1 ton per inch^2 = 288000.066412864 pound per foot^2",
+      "1 pound per foot^2 = 3.47222142152719E-6 ton per inch^2"
+    ]
+  },
+  {
+    "category": "pressure",
+    "amount": "1",
+    "left": "meter water [m H2O]",
+    "right": "ton per inch^2",
+    "results": [
+      "1 ton per inch^2 = 1405.65905341663 meter water [m H2O]",
+      "1 meter water [m H2O] = 0.000711410066025167 ton per inch^2"
+    ]
+  },
+  {
+    "category": "pressure",
+    "amount": "1",
+    "left": "foot of water",
+    "right": "ton per inch^2",
+    "results": [
+      "1 ton per inch^2 = 4614.90415825873 foot of water",
+      "1 foot of water = 0.000216689223807698 ton per inch^2"
+    ]
+  },
+  {
+    "category": "pressure",
+    "amount": "1",
+    "left": "inch water",
+    "right": "ton per inch^2",
+    "results": [
+      "1 ton per inch^2 = 55415.1877271225 inch water",
+      "1 inch water = 1.80455943761165E-5 ton per inch^2"
+    ]
+  },
+  {
+    "category": "pressure",
+    "amount": "1",
+    "left": "millimeter water [mm H2O]",
+    "right": "ton per inch^2",
+    "results": [
+      "1 ton per inch^2 = 1405659.05341663 millimeter water [mm H2O]",
+      "1 millimeter water [mm H2O] = 7.11410066025167E-7 ton per inch^2"
+    ]
+  },
+  {
+    "category": "pressure",
+    "amount": "1",
+    "left": "inch of mercury [inHg]",
+    "right": "ton per inch^2",
+    "results": [
+      "1 ton per inch^2 = 55366.0160122105 inch of mercury [inHg]",
+      "1 inch of mercury [inHg] = 1.80616210452899E-5 ton per inch^2"
+    ]
+  },
+  {
+    "category": "pressure",
+    "amount": "1",
+    "left": "centimeter of mercury [cmHg]",
+    "right": "ton per inch^2",
+    "results": [
+      "1 ton per inch^2 = 10342.1364855129 centimeter of mercury [cmHg]",
+      "1 centimeter of mercury [cmHg] = 9.6691820050991E-5 ton per inch^2"
+    ]
+  },
+  {
+    "category": "pressure",
+    "amount": "1",
+    "left": "millimetre of mercury [mmHg]",
+    "right": "ton per inch^2",
+    "results": [
+      "1 ton per inch^2 = 103421.364855129 millimetre of mercury [mmHg]",
+      "1 millimetre of mercury [mmHg] = 9.6691820050991E-6 ton per inch^2"
+    ]
+  },
+  {
+    "category": "pressure",
+    "amount": "1",
+    "left": "megapascal [MPa]",
+    "right": "ton per inch^2",
+    "results": [
+      "1 ton per inch^2 = 13.7895153140172 megapascal [MPa]",
+      "1 megapascal [MPa] = 0.0725188650382433 ton per inch^2"
+    ]
+  },
+  {
+    "category": "pressure",
+    "amount": "1",
+    "left": "kilopascal [kPa]",
+    "right": "ton per inch^2",
+    "results": [
+      "1 ton per inch^2 = 13789.5153140172 kilopascal [kPa]",
+      "1 kilopascal [kPa] = 7.25188650382433E-5 ton per inch^2"
+    ]
+  },
+  {
+    "category": "pressure",
+    "amount": "1",
+    "left": "hectopascal [hPa]",
+    "right": "ton per inch^2",
+    "results": [
+      "1 ton per inch^2 = 137895.153140172 hectopascal [hPa]",
+      "1 hectopascal [hPa] = 7.25188650382433E-6 ton per inch^2"
+    ]
+  },
+  {
+    "category": "pressure",
+    "amount": "1",
+    "left": "milibar [mBar]",
+    "right": "ton per inch^2",
+    "results": [
+      "1 ton per inch^2 = 137895.153140172 milibar [mBar]",
+      "1 milibar [mBar] = 7.25188650382433E-6 ton per inch^2"
+    ]
+  },
+  {
+    "category": "pressure",
+    "amount": "1",
+    "left": "pascal [Pa]",
+    "right": "ton per inch^2",
+    "results": [
+      "1 ton per inch^2 = 13789515.3140172 pascal [Pa]",
+      "1 pascal [Pa] = 7.25188650382433E-8 ton per inch^2"
+    ]
+  },
+  {
+    "category": "quantity",
+    "amount": "1",
+    "left": "gross",
+    "right": "ream",
+    "results": [
+      "1 ream = 3.47222222222222 gross",
+      "1 gross = 0.288 ream"
+    ]
+  },
+  {
+    "category": "quantity",
+    "amount": "1",
+    "left": "kopa",
+    "right": "ream",
+    "results": [
+      "1 ream = 8.33333333333333 kopa",
+      "1 kopa = 0.12 ream"
+    ]
+  },
+  {
+    "category": "quantity",
+    "amount": "1",
+    "left": "mendel",
+    "right": "ream",
+    "results": [
+      "1 ream = 33.3333333333333 mendel",
+      "1 mendel = 0.03 ream"
+    ]
+  },
+  {
+    "category": "quantity",
+    "amount": "1",
+    "left": "tuzin",
+    "right": "ream",
+    "results": [
+      "1 ream = 41.6666666666667 tuzin",
+      "1 tuzin = 0.024 ream"
+    ]
+  },
+  {
+    "category": "quantity",
+    "amount": "1",
+    "left": "unit",
+    "right": "ream",
+    "results": [
+      "1 ream = 500 unit",
+      "1 unit = 0.002 ream"
+    ]
+  },
+  {
+    "category": "speed",
+    "amount": "1",
+    "left": "4th cosmic speed",
+    "right": "light speed [c]",
+    "results": [
+      "1 light speed [c] = 2306.09230769231 4th cosmic speed",
+      "1 4th cosmic speed = 0.000433633986230453 light speed [c]"
+    ]
+  },
+  {
+    "category": "speed",
+    "amount": "1",
+    "left": "3rd cosmic speed",
+    "right": "light speed [c]",
+    "results": [
+      "1 light speed [c] = 17951.6167664671 3rd cosmic speed",
+      "1 3rd cosmic speed = 5.57052890003736E-5 light speed [c]"
+    ]
+  },
+  {
+    "category": "speed",
+    "amount": "1",
+    "left": "2nd cosmic speed",
+    "right": "light speed [c]",
+    "results": [
+      "1 light speed [c] = 26791.0634495085 2nd cosmic speed",
+      "1 2nd cosmic speed = 3.73258792762982E-5 light speed [c]"
+    ]
+  },
+  {
+    "category": "speed",
+    "amount": "1",
+    "left": "1st cosmic speed",
+    "right": "light speed [c]",
+    "results": [
+      "1 light speed [c] = 37900.3792667509 1st cosmic speed",
+      "1 1st cosmic speed = 2.63849602390991E-5 light speed [c]"
+    ]
+  },
+  {
+    "category": "speed",
+    "amount": "1",
+    "left": "kilometre per second [km/s]",
+    "right": "light speed [c]",
+    "results": [
+      "1 light speed [c] = 299792 kilometre per second [km/s]",
+      "1 kilometre per second [km/s] = 3.33564604792656E-6 light speed [c]"
+    ]
+  },
+  {
+    "category": "speed",
+    "amount": "1",
+    "left": "metre per second [m/s]",
+    "right": "light speed [c]",
+    "results": [
+      "1 light speed [c] = 299792000 metre per second [m/s]",
+      "1 metre per second [m/s] = 3.33564604792656E-9 light speed [c]"
+    ]
+  },
+  {
+    "category": "speed",
+    "amount": "1",
+    "left": "knot [kn]",
+    "right": "light speed [c]",
+    "results": [
+      "1 light speed [c] = 582749028.077754 knot [kn]",
+      "1 knot [kn] = 1.71600457798889E-9 light speed [c]"
+    ]
+  },
+  {
+    "category": "speed",
+    "amount": "1",
+    "left": "mile per hour [mph]",
+    "right": "light speed [c]",
+    "results": [
+      "1 light speed [c] = 670758980.733375 mile per hour [mph]",
+      "1 mile per hour [mph] = 1.49084846975384E-9 light speed [c]"
+    ]
+  },
+  {
+    "category": "speed",
+    "amount": "1",
+    "left": "kilometre per hour [km/h]",
+    "right": "light speed [c]",
+    "results": [
+      "1 light speed [c] = 1079251200 kilometre per hour [km/h]",
+      "1 kilometre per hour [km/h] = 9.26568346646267E-10 light speed [c]"
+    ]
+  },
+  {
+    "category": "temperature",
+    "amount": "1",
+    "left": "Celsjusz [C]",
+    "right": "Kelvin [K]",
+    "results": [
+      "1 Kelvin [K] = -272.15 Celsjusz [C]",
+      "1 Celsjusz [C] = 274.15 Kelvin [K]"
+    ]
+  },
+  {
+    "category": "temperature",
+    "amount": "1",
+    "left": "Fahrenheit [F]",
+    "right": "Kelvin [K]",
+    "results": [
+      "1 Kelvin [K] = -457.87 Fahrenheit [F]",
+      "1 Fahrenheit [F] = 255.927777777778 Kelvin [K]"
+    ]
+  },
+  {
+    "category": "temperature",
+    "amount": "1",
+    "left": "Reaumur [R]",
+    "right": "Kelvin [K]",
+    "results": [
+      "1 Kelvin [K] = -217.72 Reaumur [R]",
+      "1 Reaumur [R] = 274.4 Kelvin [K]"
+    ]
+  },
+  {
+    "category": "temperature",
+    "amount": "1",
+    "left": "Rankin [Rank]",
+    "right": "Kelvin [K]",
+    "results": [
+      "1 Kelvin [K] = 1.8 Rankin [Rank]",
+      "1 Rankin [Rank] = 0.555555555555556 Kelvin [K]"
+    ]
+  },
+  {
+    "category": "time",
+    "amount": "1",
+    "left": "hour [h]",
+    "right": "day",
+    "results": [
+      "1 day = 24 hour [h]",
+      "1 hour [h] = 0.0416666666666667 day"
+    ]
+  },
+  {
+    "category": "time",
+    "amount": "1",
+    "left": "minute [min]",
+    "right": "day",
+    "results": [
+      "1 day = 1440 minute [min]",
+      "1 minute [min] = 0.000694444444444444 day"
+    ]
+  },
+  {
+    "category": "time",
+    "amount": "1",
+    "left": "second [s]",
+    "right": "day",
+    "results": [
+      "1 day = 86400 second [s]",
+      "1 second [s] = 1.15740740740741E-5 day"
+    ]
+  },
+  {
+    "category": "volume",
+    "amount": "1",
+    "left": "cubic metre [m^3]",
+    "right": "register ton [RT]",
+    "results": [
+      "1 register ton [RT] = 2.8317 cubic metre [m^3]",
+      "1 cubic metre [m^3] = 0.353144754034679 register ton [RT]"
+    ]
+  },
+  {
+    "category": "volume",
+    "amount": "1",
+    "left": "kubik",
+    "right": "register ton [RT]",
+    "results": [
+      "1 register ton [RT] = 2.8317 kubik",
+      "1 kubik = 0.353144754034679 register ton [RT]"
+    ]
+  },
+  {
+    "category": "volume",
+    "amount": "1",
+    "left": "cubic yard [yard^3]",
+    "right": "register ton [RT]",
+    "results": [
+      "1 register ton [RT] = 3.70350510070625 cubic yard [yard^3]",
+      "1 cubic yard [yard^3] = 0.270014478934915 register ton [RT]"
+    ]
+  },
+  {
+    "category": "volume",
+    "amount": "1",
+    "left": "barrel",
+    "right": "register ton [RT]",
+    "results": [
+      "1 register ton [RT] = 17.8108901985697 barrel",
+      "1 barrel = 0.0561454250097115 register ton [RT]"
+    ]
+  },
+  {
+    "category": "volume",
+    "amount": "1",
+    "left": "bushel (english)",
+    "right": "register ton [RT]",
+    "results": [
+      "1 register ton [RT] = 77.8602656108224 bushel (english)",
+      "1 bushel (english) = 0.0128435215594872 register ton [RT]"
+    ]
+  },
+  {
+    "category": "volume",
+    "amount": "1",
+    "left": "bushel (US)",
+    "right": "register ton [RT]",
+    "results": [
+      "1 register ton [RT] = 80.3592712412736 bushel (US)",
+      "1 bushel (US) = 0.012444114842674 register ton [RT]"
+    ]
+  },
+  {
+    "category": "volume",
+    "amount": "1",
+    "left": "cubic foot [ft^3]",
+    "right": "register ton [RT]",
+    "results": [
+      "1 register ton [RT] = 100 cubic foot [ft^3]",
+      "1 cubic foot [ft^3] = 0.01 register ton [RT]"
+    ]
+  },
+  {
+    "category": "volume",
+    "amount": "1",
+    "left": "imperial gallon",
+    "right": "register ton [RT]",
+    "results": [
+      "1 register ton [RT] = 622.912954530456 imperial gallon",
+      "1 imperial gallon = 0.00160536073736625 register ton [RT]"
+    ]
+  },
+  {
+    "category": "volume",
+    "amount": "1",
+    "left": "US gallon",
+    "right": "register ton [RT]",
+    "results": [
+      "1 register ton [RT] = 748.137384412153 US gallon",
+      "1 US gallon = 0.00133665289402126 register ton [RT]"
+    ]
+  },
+  {
+    "category": "volume",
+    "amount": "1",
+    "left": "butla",
+    "right": "register ton [RT]",
+    "results": [
+      "1 register ton [RT] = 1245.25065963061 butla",
+      "1 butla = 0.00080305117067486 register ton [RT]"
+    ]
+  },
+  {
+    "category": "volume",
+    "amount": "1",
+    "left": "quart (english)",
+    "right": "register ton [RT]",
+    "results": [
+      "1 register ton [RT] = 2492.69366197183 quart (english)",
+      "1 quart (english) = 0.000401172440583395 register ton [RT]"
+    ]
+  },
+  {
+    "category": "volume",
+    "amount": "1",
+    "left": "cubic decymetre [dm^3]",
+    "right": "register ton [RT]",
+    "results": [
+      "1 register ton [RT] = 2831.7 cubic decymetre [dm^3]",
+      "1 cubic decymetre [dm^3] = 0.000353144754034679 register ton [RT]"
+    ]
+  },
+  {
+    "category": "volume",
+    "amount": "1",
+    "left": "litre [l]",
+    "right": "register ton [RT]",
+    "results": [
+      "1 register ton [RT] = 2831.7 litre [l]",
+      "1 litre [l] = 0.000353144754034679 register ton [RT]"
+    ]
+  },
+  {
+    "category": "volume",
+    "amount": "1",
+    "left": "quart (US)",
+    "right": "register ton [RT]",
+    "results": [
+      "1 register ton [RT] = 2993.34038054968 quart (US)",
+      "1 quart (US) = 0.000334074937316806 register ton [RT]"
+    ]
+  },
+  {
+    "category": "volume",
+    "amount": "1",
+    "left": "cubic centymetre [ccm]",
+    "right": "register ton [RT]",
+    "results": [
+      "1 register ton [RT] = 2831700 cubic centymetre [ccm]",
+      "1 cubic centymetre [ccm] = 3.53144754034679E-7 register ton [RT]"
+    ]
+  },
+  {
+    "category": "volume",
+    "amount": "1",
+    "left": "mililitre [ml]",
+    "right": "register ton [RT]",
+    "results": [
+      "1 register ton [RT] = 2831700 mililitre [ml]",
+      "1 mililitre [ml] = 3.53144754034679E-7 register ton [RT]"
+    ]
+  },
+  {
+    "category": "volume",
+    "amount": "1",
+    "left": "ounce (US)",
+    "right": "register ton [RT]",
+    "results": [
+      "1 register ton [RT] = 95761.5852047556 ounce (US)",
+      "1 ounce (US) = 1.04426007345411E-5 register ton [RT]"
+    ]
+  },
+  {
+    "category": "volume",
+    "amount": "1",
+    "left": "cubic inch [in^3]",
+    "right": "register ton [RT]",
+    "results": [
+      "1 register ton [RT] = 172801.611033136 cubic inch [in^3]",
+      "1 cubic inch [in^3] = 5.78698308436628E-6 register ton [RT]"
+    ]
+  },
+  {
+    "category": "volume",
+    "amount": "1",
+    "left": "milimetre [mm^3]",
+    "right": "register ton [RT]",
+    "results": [
+      "1 register ton [RT] = 2831700000 milimetre [mm^3]",
+      "1 milimetre [mm^3] = 3.53144754034679E-10 register ton [RT]"
+    ]
+  }
+]

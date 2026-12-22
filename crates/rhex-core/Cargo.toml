@@ -1,0 +1,21 @@
+[package]
+name = "rhex-core"
+description = "Núcleo puro de expresiones de rHEXelon: Extended de 80 bits, sin interfaz ni E/S"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[lib]
+path = "src/lib.rs"
+
+[lints]
+workspace = true
+
+[dependencies]
+
+[dev-dependencies]
+serde_json = "1"

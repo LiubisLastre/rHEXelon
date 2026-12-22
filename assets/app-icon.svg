@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Icono propio de rHEXelon (D-059). Diseño original: tecla de calculadora
+  sobre una placa azul petróleo, pantalla azul clara con la marca «rH» y
+  tecla amarilla de igual. No procede de recursos del original (D-002).
+
+  Los colores coinciden con la paleta de la interfaz (theme.rs):
+  azul petróleo de la barra de título, azul de pantalla y amarillo activo.
+  Esta es la variante para 32 px o más; app-icon-small.svg es la versión
+  simplificada para 16, 20 y 24 px.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3F7F9A"/>
+      <stop offset="0.55" stop-color="#2B5267"/>
+      <stop offset="1" stop-color="#193D51"/>
+    </linearGradient>
+    <linearGradient id="pantalla" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D9EEFF"/>
+      <stop offset="1" stop-color="#96CCF6"/>
+    </linearGradient>
+    <linearGradient id="tecla" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FBFDFF"/>
+      <stop offset="1" stop-color="#D2DEEA"/>
+    </linearGradient>
+    <linearGradient id="teclaAmarilla" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE987"/>
+      <stop offset="1" stop-color="#FBCF36"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Placa -->
+  <rect x="8" y="8" width="240" height="240" rx="54" fill="url(#fondo)"/>
+  <rect x="11.5" y="11.5" width="233" height="233" rx="50.5" fill="none"
+        stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="3"/>
+  <rect x="8" y="8" width="240" height="240" rx="54" fill="none"
+        stroke="#123648" stroke-width="6"/>
+
+  <!-- Pantalla -->
+  <rect x="40" y="37" width="176" height="66" rx="15" fill="#0E2C3D" fill-opacity="0.45"/>
+  <rect x="40" y="34" width="176" height="66" rx="15" fill="url(#pantalla)"
+        stroke="#2B5267" stroke-width="4"/>
+  <rect x="46" y="40" width="164" height="54" rx="10" fill="none"
+        stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="2"/>
+
+  <!-- Marca «rH» dibujada con trazos para no depender de fuentes -->
+  <g fill="none" stroke="#184B69" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M100 80 L100 56"/>
+    <path d="M100 67 C103 59 111 55 120 56"/>
+    <path d="M133 55 L133 84"/>
+    <path d="M159 55 L159 84"/>
+    <path d="M133 69.5 L159 69.5"/>
+  </g>
+
+  <!-- Teclas: sombra, cara y símbolo -->
+  <g>
+    <rect x="40" y="124" width="84" height="46" rx="12" fill="#0B2635" fill-opacity="0.38"/>
+    <rect x="40" y="120" width="84" height="46" rx="12" fill="url(#tecla)"
+          stroke="#7F96A8" stroke-width="2.5"/>
+    <path d="M72 143 L92 143 M82 133 L82 153" fill="none" stroke="#234D64"
+          stroke-width="9" stroke-linecap="round"/>
+
+    <rect x="132" y="124" width="84" height="46" rx="12" fill="#0B2635" fill-opacity="0.38"/>
+    <rect x="132" y="120" width="84" height="46" rx="12" fill="url(#tecla)"
+          stroke="#7F96A8" stroke-width="2.5"/>
+    <path d="M164 143 L184 143" fill="none" stroke="#234D64"
+          stroke-width="9" stroke-linecap="round"/>
+
+    <rect x="40" y="178" width="84" height="46" rx="12" fill="#0B2635" fill-opacity="0.38"/>
+    <rect x="40" y="174" width="84" height="46" rx="12" fill="url(#tecla)"
+          stroke="#7F96A8" stroke-width="2.5"/>
+    <path d="M72 187 L92 207 M92 187 L72 207" fill="none" stroke="#234D64"
+          stroke-width="9" stroke-linecap="round"/>
+
+    <rect x="132" y="178" width="84" height="46" rx="12" fill="#0B2635" fill-opacity="0.38"/>
+    <rect x="132" y="174" width="84" height="46" rx="12" fill="url(#teclaAmarilla)"
+          stroke="#A87D12" stroke-width="2.5"/>
+    <path d="M164 191 L184 191 M164 203 L184 203" fill="none" stroke="#1C3F55"
+          stroke-width="9" stroke-linecap="round"/>
+  </g>
+</svg>

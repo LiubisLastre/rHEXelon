@@ -1,0 +1,148 @@
+﻿id	fuente	tema	entrada	esperado_documentado	modo_angular	estado	nota
+DOC-001	H	+	2+1	3		documental, sin ejecutar	
+DOC-002	H	+	2,6+1,4	4		documental, sin ejecutar	Coma decimal tal como la fuente
+DOC-003	H	+	3+-1	2		documental, sin ejecutar	Signo unario tras operador binario
+DOC-004	H	-	5-3	2		documental, sin ejecutar	
+DOC-005	H	-	5--3	8		documental, sin ejecutar	Dos signos menos
+DOC-006	H	-	-5--3	-2		documental, sin ejecutar	
+DOC-007	H	*	3*5	15		documental, sin ejecutar	
+DOC-008	H	*	3*0	0		documental, sin ejecutar	
+DOC-009	H	/	8/2	4		documental, sin ejecutar	
+DOC-010	H	/	8/-2	-4		documental, sin ejecutar	
+DOC-011	H	/	2/0	error		documental, sin ejecutar	La ficha no transcribe el texto exacto
+DOC-012	H	^	2^3	8		documental, sin ejecutar	
+DOC-013	L	^	2^-3	0,125		documental, sin ejecutar	
+DOC-014	H	%	5%	0,05		documental, sin ejecutar	
+DOC-015	H	%	100%	1		documental, sin ejecutar	
+DOC-016	H	%	150%	1,5		documental, sin ejecutar	
+DOC-017	H	!	4!	24		documental, sin ejecutar	
+DOC-018	H	!	4,5!	24		documental, sin ejecutar	La ficha dice entrada entera >=0; ejemplo dudoso que exige prueba
+DOC-019	H	!	1!	1		documental, sin ejecutar	
+DOC-020	H	!	0!	1		documental, sin ejecutar	
+DOC-021	H	!	-2!	error		documental, sin ejecutar	Valor negativo documentado como error
+DOC-022	H	<	2<3	1		documental, sin ejecutar	
+DOC-023	H	<	2<2	0		documental, sin ejecutar	
+DOC-024	H	<	2<1	0		documental, sin ejecutar	
+DOC-025	H	>	4>3	1		documental, sin ejecutar	
+DOC-026	H	>	4>4	0		documental, sin ejecutar	
+DOC-027	H	==	4==4	1		documental, sin ejecutar	
+DOC-028	H	==	4==3	0		documental, sin ejecutar	
+DOC-029	H	<>	4<>3	1		documental, sin ejecutar	
+DOC-030	H	<>	4<>4	0		documental, sin ejecutar	
+DOC-031	H	<=	3<=4	1		documental, sin ejecutar	
+DOC-032	H	<=	3<=3	1		documental, sin ejecutar	
+DOC-033	H	<=	3<=2	0		documental, sin ejecutar	
+DOC-034	H	>=	5>=4	1		documental, sin ejecutar	
+DOC-035	H	>=	5>=5	1		documental, sin ejecutar	
+DOC-036	H	>=	5>=6	0		documental, sin ejecutar	
+DOC-037	H	Exp	Exp(1)	2,71828182845904524		documental, sin ejecutar	
+DOC-038	H	Exp	Exp(2)	7,38905609893065023		documental, sin ejecutar	
+DOC-039	H	Combinations	Combinations(10;3)	120		documental, sin ejecutar	
+DOC-040	H	Combinations	Combinations(8;2)	28		documental, sin ejecutar	
+DOC-041	H	CombinationsA	CombinationsA(10;3)	220		documental, sin ejecutar	
+DOC-042	H	Abs	Abs(-1)	1		documental, sin ejecutar	
+DOC-043	H	Abs	Abs(1)	1		documental, sin ejecutar	
+DOC-044	H	Abs	Abs(0)	0		documental, sin ejecutar	
+DOC-045	H	Permutations	Permutations(5)	120		documental, sin ejecutar	
+DOC-046	H	PermutationsA	PermutationsA(18;5;3;4)	370507737600		documental, sin ejecutar	
+DOC-047	H	PermutationsA	PermutationsA(11;2;2;2)	4989600		documental, sin ejecutar	Ejemplo del anagrama mathematics
+DOC-048	H	Root	Root(9;2)	3		documental, sin ejecutar	
+DOC-049	H	Root	Root(9)	3		documental, sin ejecutar	Índice omitido
+DOC-050	H	Root	Root(-8;3)	-2		documental, sin ejecutar	Base negativa, índice impar
+DOC-051	H	Root	Root(-8;-3)	-0,5		documental, sin ejecutar	Índice negativo; revisar contra mensajes de error
+DOC-052	H	Root	Root(8;-3)	0,5		documental, sin ejecutar	Índice negativo
+DOC-053	H	Mod	Mod(11;4)	3		documental, sin ejecutar	
+DOC-054	H	Mod	Mod(6;2)	0		documental, sin ejecutar	
+DOC-055	H	AverageA	AverageA(2;2;2)	2		documental, sin ejecutar	
+DOC-056	H	AverageA	AverageA(1;2;3)	2		documental, sin ejecutar	
+DOC-057	H	AverageA	AverageA(2)	2		documental, sin ejecutar	
+DOC-058	H	Variations	Variations(4;2)	12		documental, sin ejecutar	
+DOC-059	H	Variations	Variations(9;4)	3024		documental, sin ejecutar	
+DOC-060	H	VariationsA	VariationsA(4;2)	16		documental, sin ejecutar	
+DOC-061	H	VariationsA	VariationsA(6;2)	36		documental, sin ejecutar	
+DOC-062	H	Ln	Ln(1)	0		documental, sin ejecutar	
+DOC-063	H	Ln	Ln(2)	0,693147180559945309		documental, sin ejecutar	
+DOC-064	H	Log10	Log10(10)	1		documental, sin ejecutar	
+DOC-065	H	Log10	Log10(1)	0		documental, sin ejecutar	
+DOC-066	H	Log10	Log10(0,5)	-0,301029995663981195		documental, sin ejecutar	
+DOC-067	H	Log2	Log2(1)	0		documental, sin ejecutar	
+DOC-068	H	Log2	Log2(2)	1		documental, sin ejecutar	
+DOC-069	H	Log2	Log2(3)	1,58496250072115618		documental, sin ejecutar	
+DOC-070	H	LogN	LogN(2;2)	1		documental, sin ejecutar	
+DOC-071	H	LogN	LogN(4;3)	1,26185950714291487		documental, sin ejecutar	
+DOC-072	H	CosH	CosH(2)	3,76219569108363146		documental, sin ejecutar	
+DOC-073	H	SinH	SinH(2)	3,62686040784701877		documental, sin ejecutar	
+DOC-074	H	TanH	TanH(2)	0,964027580075816884		documental, sin ejecutar	
+DOC-075	L	Cos	Cos(45)	0,70710678	deg	documental, sin ejecutar	
+DOC-076	L	Cos	Cos(45)	0,52532199	rad	documental, sin ejecutar	
+DOC-077	L	Cos	Cos(45)	0,76040597	grad	documental, sin ejecutar	
+DOC-078	H	Cos	Cos(270)	0	deg	documental, sin ejecutar	
+DOC-079	H	Cos	Cos(270)	0,98438195	rad	documental, sin ejecutar	
+DOC-080	L	Sin	Sin(45)	0,70710678	deg	documental, sin ejecutar	
+DOC-081	L	Sin	Sin(45)	0,85090352	rad	documental, sin ejecutar	
+DOC-082	L	Sin	Sin(45)	0,64944805	grad	documental, sin ejecutar	
+DOC-083	H	Sin	Sin(Pi)	0	rad	documental, sin ejecutar	
+DOC-084	H	Sin	Sin(180)	0	deg	documental, sin ejecutar	
+DOC-085	H	Tan	Tan(45)	1	deg	documental, sin ejecutar	
+DOC-086	H	Tan	Tan(Pi/4)	1	rad	documental, sin ejecutar	
+DOC-087	H	ACos	ACos(1)	0	deg	documental, sin ejecutar	
+DOC-088	H	ASin	ASin(1)	90	deg	documental, sin ejecutar	
+DOC-089	H	ATan	ATan(1)	45	deg	documental, sin ejecutar	
+DOC-090	H	Sign	Sign(-5)	-1		documental, sin ejecutar	
+DOC-091	H	Sign	Sign(3)	1		documental, sin ejecutar	
+DOC-092	H	Sign	Sign(0)	0		documental, sin ejecutar	
+DOC-093	H	If	If(1==1;10;20)	10		documental, sin ejecutar	
+DOC-094	H	If	If(1>2;10;20)	20		documental, sin ejecutar	
+DOC-095	L	If	If(1==2;10;20)	20		documental, sin ejecutar	
+DOC-096	L	If	If(3>2;10;20)	10		documental, sin ejecutar	
+DOC-097	H	If	If(4+2>3;Sin(Pi);Cos(Pi))	0,05480367		documental, sin ejecutar	La ayuda lo presenta como Sin(Pi); confirmar modo y precedencia
+DOC-098	H	And	And(1;1)	1		documental, sin ejecutar	
+DOC-099	H	And	And(1;0)	0		documental, sin ejecutar	
+DOC-100	H	And	And(2>1;3>2)	1		documental, sin ejecutar	
+DOC-101	H	And	And(2>=1;3<2)	0		documental, sin ejecutar	
+DOC-102	H	Or	Or(1;0;0;0;0)	1		documental, sin ejecutar	
+DOC-103	H	Or	Or(0;0;0;0;0;0)	0		documental, sin ejecutar	
+DOC-104	H	Or	Or(2>1;1>2)	1		documental, sin ejecutar	
+DOC-105	H	Or	Or(2<=1;3<2)	0		documental, sin ejecutar	
+DOC-106	H	Not	Not(1)	0		documental, sin ejecutar	
+DOC-107	H	Not	Not(0)	1		documental, sin ejecutar	
+DOC-108	H	Not	Not(2>1)	0		documental, sin ejecutar	
+DOC-109	H	Not	Not(2<=1)	1		documental, sin ejecutar	
+DOC-110	H	Int	Int(2,7)	2		documental, sin ejecutar	
+DOC-111	H	Int	Int(-2,7)	-2		documental, sin ejecutar	
+DOC-112	H	Int	Int(3.5)	3		documental, sin ejecutar	Punto decimal tal como L:Functions
+DOC-113	H	Int	Int(-3.5)	-3		documental, sin ejecutar	Punto decimal tal como L:Functions
+DOC-114	H	Div	Div(8;4)	2		documental, sin ejecutar	
+DOC-115	H	Div	Div(5;2,5)	2		documental, sin ejecutar	
+DOC-116	H	Div	Div(5;2,6)	1		documental, sin ejecutar	
+DOC-117	L	Div	Div(5;2)	2		documental, sin ejecutar	
+DOC-118	L	Div	Div(-9;4)	-2		documental, sin ejecutar	
+DOC-119	H	BitLeft	BitLeft(7;1)	14		documental, sin ejecutar	
+DOC-120	H	BitRight	BitRight(8;1)	4		documental, sin ejecutar	
+DOC-121	L	BitAnd	BitAnd(234;134)	130		documental, sin ejecutar	
+DOC-122	H	BitAnd	BitAnd(21;13)	5		documental, sin ejecutar	Ejemplo alternativo de la ficha de ayuda
+DOC-123	H	BitOr	BitOr(234;134)	238		documental, sin ejecutar	
+DOC-124	H	BitXor	BitXor(234;134)	108		documental, sin ejecutar	
+DOC-125	H	BitNot	BitNot(234)	-235		documental, sin ejecutar	
+DOC-126	H	Bin	Bin(1)	1		documental, sin ejecutar	
+DOC-127	H	Bin	Bin(01)	2		documental, sin ejecutar	
+DOC-128	H	Bin	Bin(1111)	15		documental, sin ejecutar	
+DOC-129	H	Oct	Oct(1)	1		documental, sin ejecutar	
+DOC-130	H	Oct	Oct(7)	7		documental, sin ejecutar	
+DOC-131	H	Oct	Oct(10)	8		documental, sin ejecutar	
+DOC-132	H	Hex	Hex(1)	1		documental, sin ejecutar	
+DOC-133	H	Hex	Hex(F)	15		documental, sin ejecutar	
+DOC-134	H	Hex	Hex(10)	16		documental, sin ejecutar	
+DOC-135	H	Hex	Hex(FF)	255		documental, sin ejecutar	
+DOC-136	H	LinesAngle	LinesAngle(-2;0;2;-2;-2;-1;2;2)	63,434948822922	deg	documental, sin ejecutar	Primer valor de la ficha
+DOC-137	H	LinesAngle	LinesAngle(-2;0;2;-2;-2;-1;2;2)	1,10714871779409	rad	documental, sin ejecutar	Segundo valor de la ficha
+DOC-138	H	LinesAngle	LinesAngle(-2;0;2;-2;-2;-1;2;2)	70,4832764699133	grad	documental, sin ejecutar	Tercer valor de la ficha
+DOC-139	L	LinesAngle	LinesAngle(-1;2;4;4;1;4;8;2)	37,74	deg	documental, sin ejecutar	dice que el resultado depende del modo
+DOC-140	H	Pi	Pi	3,14159265358979324		documental, sin ejecutar	Constante sin paréntesis; valor impreso por la ayuda
+DOC-141	H	Euler	Euler	2,71828182845904524		documental, sin ejecutar	Constante sin paréntesis; valor impreso por la ayuda
+DOC-142	H	LightSpeed	LightSpeed	299792458		documental, sin ejecutar	Constante sin paréntesis; valor impreso por la ayuda
+DOC-143	H	gAccel	gAccel	9,80665		documental, sin ejecutar	Constante sin paréntesis; valor impreso por la ayuda
+DOC-144	H	ConstPlanck	ConstPlanck	6,626075540404E-33		documental, sin ejecutar	Constante sin paréntesis; valor impreso por la ayuda
+DOC-145	H	ElectronMassKg	ElectronMassKg	9,10938188727273E-31		documental, sin ejecutar	Constante sin paréntesis; valor impreso por la ayuda
+DOC-146	H	NeutronMassKg	NeutronMassKg	1,67492716131313E-27		documental, sin ejecutar	Constante sin paréntesis; valor impreso por la ayuda
+DOC-147	H	ProtonMassKg	ProtonMassKg	1,67262158131313E-27		documental, sin ejecutar	Constante sin paréntesis; valor impreso por la ayuda

@@ -1,0 +1,659 @@
+﻿id	entrada	modo_angular	base_salida	cifras_forzadas	resultado_observado	error_en_dialogo	doc_id	nota
+ORC-0001	1+2	deg	dec	automática	3			default deg dec
+ORC-0002	2+3*4	deg	dec	automática	14			default deg dec
+ORC-0003	(2+3)*4	deg	dec	automática	20			default deg dec
+ORC-0004	2^3^2	deg	dec	automática	64			precedence/associativity/lexical; default deg dec
+ORC-0005	-2^2	deg	dec	automática	4			precedence/associativity/lexical; default deg dec
+ORC-0006	1.5+1	deg	dec	automática	2.5			default deg dec
+ORC-0007	1,5+1	deg	dec	automática	2.5			default deg dec
+ORC-0008	0.1+0.2	deg	dec	automática	0.3			numeric precision/format defaults
+ORC-0009	1/3	deg	dec	automática	0.333333333333333			after F9 attempts
+ORC-0010	2/3	deg	dec	automática	0.666666666666667			numeric precision/format defaults
+ORC-0011	1/7	deg	dec	automática	0.142857142857143			numeric precision/format defaults
+ORC-0012	10/7	deg	dec	automática	1.42857142857143			numeric precision/format defaults
+ORC-0013	1/9	deg	dec	automática	0.111111111111111			numeric precision/format defaults
+ORC-0014	2/9	deg	dec	automática	0.222222222222222			numeric precision/format defaults
+ORC-0015	Root(2)	deg	dec	automática	1.4142135623731			numeric precision/format defaults
+ORC-0016	Pi	deg	dec	automática	3.14159265358979			numeric precision/format defaults
+ORC-0017	Euler	deg	dec	automática	2.71828182845905			numeric precision/format defaults
+ORC-0018	Ln(2)	deg	dec	automática	0.693147180559945			numeric precision/format defaults
+ORC-0019	Exp(1)	deg	dec	automática	2.71828182845905			numeric precision/format defaults
+ORC-0020	1.2345678901234567890	deg	dec	automática	1.23456789012346			numeric precision/format defaults
+ORC-0021	123456789	deg	dec	automática	123`456`789			numeric precision/format defaults
+ORC-0022	1234567890123456789	deg	dec	automática	1.23456789012346E18			numeric precision/format defaults
+ORC-0023	9999999999999999999	deg	dec	automática	1E19			numeric precision/format defaults
+ORC-0024	1/1000000	deg	dec	automática	1E-6			numeric precision/format defaults
+ORC-0025	1/1000000000000	deg	dec	automática	1E-12			numeric precision/format defaults
+ORC-0026	10^20	deg	dec	automática	1E20			numeric precision/format defaults
+ORC-0027	10^30	deg	dec	automática	1E30			numeric precision/format defaults
+ORC-0028	10^-1	deg	dec	automática	0.1			numeric precision/format defaults
+ORC-0029	10^-10	deg	dec	automática	1E-10			numeric precision/format defaults
+ORC-0030	10^-20	deg	dec	automática	1E-20			numeric precision/format defaults
+ORC-0031	1/3	deg	dec	5	0.33333			default profile; DigitCount1=5 accepted?
+ORC-0032	Pi	deg	dec	5	3.14159			default profile; DigitCount1=5 accepted?
+ORC-0033	Root(2)	deg	dec	5	1.41421			default profile; DigitCount1=5 accepted?
+ORC-0034	0.1+0.2	deg	dec	5	0.30000			default profile; DigitCount1=5 accepted?
+ORC-0035	1/1000000	deg	dec	5	1.00000E-6			default profile; DigitCount1=5 accepted?
+ORC-0036	123456789	deg	dec	5	123`456`789.00000			default profile; DigitCount1=5 accepted?
+ORC-0037	1/3	deg	dec	6	0.333333			default profile; DigitCount1=6 accepted
+ORC-0038	2/3	deg	dec	6	0.666667			default profile; DigitCount1=6 accepted
+ORC-0039	Pi	deg	dec	6	3.141593			default profile; DigitCount1=6 accepted
+ORC-0040	Euler	deg	dec	6	2.718282			default profile; DigitCount1=6 accepted
+ORC-0041	Root(2)	deg	dec	6	1.414214			default profile; DigitCount1=6 accepted
+ORC-0042	Ln(2)	deg	dec	6	0.693147			default profile; DigitCount1=6 accepted
+ORC-0043	Exp(1)	deg	dec	6	2.718282			default profile; DigitCount1=6 accepted
+ORC-0044	0.1+0.2	deg	dec	6	0.300000			default profile; DigitCount1=6 accepted
+ORC-0045	1/1000000	deg	dec	6	1.000000E-6			default profile; DigitCount1=6 accepted
+ORC-0046	123456789	deg	dec	6	123`456`789.000000			default profile; DigitCount1=6 accepted
+ORC-0047	1.2345678901234567890	deg	dec	6	1.234568			default profile; DigitCount1=6 accepted
+ORC-0048	10^100	deg	dec	6	1.000000E100			default profile; DigitCount1=6 accepted
+ORC-0049	10^-100	deg	dec	6	1.000000E-100			default profile; DigitCount1=6 accepted
+ORC-0050	10^308	deg	dec	automática	1E308			range/precision default deg dec DigitCount -1
+ORC-0051	10^309	deg	dec	automática	1E309			range/precision default deg dec DigitCount -1
+ORC-0052	10^400	deg	dec	automática	1E400			range/precision default deg dec DigitCount -1
+ORC-0053	10^1000	deg	dec	automática	1E1000			range/precision default deg dec DigitCount -1
+ORC-0054	10^4932	deg	dec	automática	1E4932			range/precision default deg dec DigitCount -1
+ORC-0055	10^4933	deg	dec	automática				range/precision default deg dec DigitCount -1
+ORC-0056	2^1023	deg	dec	automática	8.98846567431158E307			range/precision default deg dec DigitCount -1
+ORC-0057	2^1024	deg	dec	automática	1.79769313486232E308			range/precision default deg dec DigitCount -1
+ORC-0058	2^16383	deg	dec	automática	5.94865747678616E4931			range/precision default deg dec DigitCount -1
+ORC-0059	2^16384	deg	dec	automática				range/precision default deg dec DigitCount -1
+ORC-0060	1e308	deg	dec	automática	1E308			range/precision default deg dec DigitCount -1
+ORC-0061	1e309	deg	dec	automática	1E309			range/precision default deg dec DigitCount -1
+ORC-0062	1e400	deg	dec	automática	1E400			range/precision default deg dec DigitCount -1
+ORC-0063	1e4932	deg	dec	automática	1E4932			literals/format/case sensitivity; default deg dec -1
+ORC-0064	Root(2)^2-2	deg	dec	automática	-1.0842021724855E-19			range/precision default deg dec DigitCount -1
+ORC-0065	(1/7)*7-1	deg	dec	automática	0			range/precision default deg dec DigitCount -1
+ORC-0066	(1/3)*3-1	deg	dec	automática	0			range/precision default deg dec DigitCount -1
+ORC-0067	Exp(Ln(2))-2	deg	dec	automática	0			range/precision default deg dec DigitCount -1
+ORC-0068	Sin(Pi)	deg	dec	automática	0.05480367			range/precision default deg dec DigitCount -1
+ORC-0069	Cos(Pi/2)	deg	dec	automática	0.99962422			range/precision default deg dec DigitCount -1
+ORC-0070	Sin(180)	deg	dec	automática	0			trig values, deg mode, default digits
+ORC-0071	Pi*1E18-3141592653589793238	deg	dec	automática	0.5			range/precision default deg dec DigitCount -1
+ORC-0072	1/3*3	deg	dec	automática	1			range/precision default deg dec DigitCount -1
+ORC-0073	0.1+0.2-0.3	deg	dec	automática	0			range/precision default deg dec DigitCount -1
+ORC-0074	1000000000000000+1	deg	dec	automática	1E15			range/precision default deg dec DigitCount -1
+ORC-0075	0-2^2	deg	dec	automática	-4			precedence/associativity/lexical; default deg dec
+ORC-0076	(-2)^2	deg	dec	automática	4			precedence/associativity/lexical; default deg dec
+ORC-0077	-(2^2)	deg	dec	automática	-4			precedence/associativity/lexical; default deg dec
+ORC-0078	2^2^3	deg	dec	automática	64			precedence/associativity/lexical; default deg dec
+ORC-0079	2^3!	deg	dec	automática	64			precedence/associativity/lexical; default deg dec
+ORC-0080	3!^2	deg	dec	automática	36			precedence/associativity/lexical; default deg dec
+ORC-0081	(2^3)!	deg	dec	automática	40`320			precedence/associativity/lexical; default deg dec
+ORC-0082	-3!	deg	dec	automática				precedence/associativity/lexical; default deg dec
+ORC-0083	(-3)!	deg	dec	automática				precedence/associativity/lexical; default deg dec
+ORC-0084	-0!	deg	dec	automática	1			precedence/associativity/lexical; default deg dec
+ORC-0085	2*-3!	deg	dec	automática				precedence/associativity/lexical; default deg dec
+ORC-0086	2*3!	deg	dec	automática	12			precedence/associativity/lexical; default deg dec
+ORC-0087	(2*3)!	deg	dec	automática	720			precedence/associativity/lexical; default deg dec
+ORC-0088	50%+2	deg	dec	automática	2.5			precedence/associativity/lexical; default deg dec
+ORC-0089	1+50%	deg	dec	automática	1.5			precedence/associativity/lexical; default deg dec
+ORC-0090	2*50%	deg	dec	automática	1			precedence/associativity/lexical; default deg dec
+ORC-0091	2^50%	deg	dec	automática	1.4142135623731			precedence/associativity/lexical; default deg dec
+ORC-0092	50%^2	deg	dec	automática	0.25			precedence/associativity/lexical; default deg dec
+ORC-0093	-50%	deg	dec	automática	-0.5			precedence/associativity/lexical; default deg dec
+ORC-0094	50%!	deg	dec	automática				precedence/associativity/lexical; default deg dec
+ORC-0095	(50%)!	deg	dec	automática	1			precedence/associativity/lexical; default deg dec
+ORC-0096	50!%	deg	dec	automática				precedence/associativity/lexical; default deg dec
+ORC-0097	2^3%	deg	dec	automática	1.02101212570719			precedence/associativity/lexical; default deg dec
+ORC-0098	2%^3	deg	dec	automática	8E-6			precedence/associativity/lexical; default deg dec
+ORC-0099	8/4/2	deg	dec	automática	1			precedence/associativity/lexical; default deg dec
+ORC-0100	8/4*2	deg	dec	automática	4			precedence/associativity/lexical; default deg dec
+ORC-0101	8-4-2	deg	dec	automática	2			precedence/associativity/lexical; default deg dec
+ORC-0102	8-4+2	deg	dec	automática	6			precedence/associativity/lexical; default deg dec
+ORC-0103	8+4-2	deg	dec	automática	10			precedence/associativity/lexical; default deg dec
+ORC-0104	1+2==3	deg	dec	automática	1			precedence/associativity/lexical; default deg dec
+ORC-0105	1==1+2	deg	dec	automática	0			precedence/associativity/lexical; default deg dec
+ORC-0106	2==2<3	deg	dec	automática	1			precedence/associativity/lexical; default deg dec
+ORC-0107	1<2<3	deg	dec	automática	1			precedence/associativity/lexical; default deg dec
+ORC-0108	3>2>1	deg	dec	automática	0			precedence/associativity/lexical; default deg dec
+ORC-0109	1<2==1	deg	dec	automática	1			precedence/associativity/lexical; default deg dec
+ORC-0110	2<3==1	deg	dec	automática	1			precedence/associativity/lexical; default deg dec
+ORC-0111	1==2==3	deg	dec	automática	0			precedence/associativity/lexical; default deg dec
+ORC-0112	2<>3==1	deg	dec	automática	1			precedence/associativity/lexical; default deg dec
+ORC-0113	+2	deg	dec	automática				precedence/associativity/lexical; default deg dec
+ORC-0114	++2	deg	dec	automática				precedence/associativity/lexical; default deg dec
+ORC-0115	2++3	deg	dec	automática				precedence/associativity/lexical; default deg dec
+ORC-0116	2-+3	deg	dec	automática				precedence/associativity/lexical; default deg dec
+ORC-0117	2(3)	deg	dec	automática				precedence/associativity/lexical; default deg dec
+ORC-0118	2Pi	deg	dec	automática				precedence/associativity/lexical; default deg dec
+ORC-0119	(2)(3)	deg	dec	automática				precedence/associativity/lexical; default deg dec
+ORC-0120	2--3	deg	dec	automática	5			precedence/associativity/lexical; default deg dec
+ORC-0121	2---3	deg	dec	automática				precedence/associativity/lexical; default deg dec
+ORC-0122	,5	deg	dec	automática	0.5			literals/format/case sensitivity; default deg dec -1
+ORC-0123	.5	deg	dec	automática	0.5			literals/format/case sensitivity; default deg dec -1
+ORC-0124	1.	deg	dec	automática				literals/format/case sensitivity; default deg dec -1
+ORC-0125	1,	deg	dec	automática				literals/format/case sensitivity; default deg dec -1
+ORC-0126	1,234	deg	dec	automática	1.234			literals/format/case sensitivity; default deg dec -1
+ORC-0127	1.234	deg	dec	automática	1.234			literals/format/case sensitivity; default deg dec -1
+ORC-0128	1.234,56	deg	dec	automática				literals/format/case sensitivity; default deg dec -1
+ORC-0129	1,234.56	deg	dec	automática				literals/format/case sensitivity; default deg dec -1
+ORC-0130	1`234	deg	dec	automática	1`234			literals/format/case sensitivity; default deg dec -1
+ORC-0131	12`345.67	deg	dec	automática	12`345.67			literals/format/case sensitivity; default deg dec -1
+ORC-0132	1 2	deg	dec	automática	12			literals/format/case sensitivity; default deg dec -1
+ORC-0133	 1 + 2 	deg	dec	automática	3			literals/format/case sensitivity; default deg dec -1
+ORC-0134	1e3	deg	dec	automática	1`000			literals/format/case sensitivity; default deg dec -1
+ORC-0135	1E3	deg	dec	automática	1`000			literals/format/case sensitivity; default deg dec -1
+ORC-0136	1e+3	deg	dec	automática	1`000			literals/format/case sensitivity; default deg dec -1
+ORC-0137	1E+3	deg	dec	automática	1`000			literals/format/case sensitivity; default deg dec -1
+ORC-0138	1e-3	deg	dec	automática	0.001			literals/format/case sensitivity; default deg dec -1
+ORC-0139	1e	deg	dec	automática				literals/format/case sensitivity; default deg dec -1
+ORC-0140	e3	deg	dec	automática				literals/format/case sensitivity; default deg dec -1
+ORC-0141	.5e2	deg	dec	automática	50			literals/format/case sensitivity; default deg dec -1
+ORC-0142	,5e2	deg	dec	automática	50			literals/format/case sensitivity; default deg dec -1
+ORC-0143	1e3.5	deg	dec	automática				literals/format/case sensitivity; default deg dec -1
+ORC-0144	1.1897314953572317e4932	deg	dec	automática	1.18973149535723E4932			literals/format/case sensitivity; default deg dec -1
+ORC-0145	1.1897314953572318e4932	deg	dec	automática				literals/format/case sensitivity; default deg dec -1
+ORC-0146	1.2e4932	deg	dec	automática				literals/format/case sensitivity; default deg dec -1
+ORC-0147	1e-4932	deg	dec	automática	0			literals/format/case sensitivity; default deg dec -1
+ORC-0148	1e-4933	deg	dec	automática	0			literals/format/case sensitivity; default deg dec -1
+ORC-0149	1e-4951	deg	dec	automática	0			literals/format/case sensitivity; default deg dec -1
+ORC-0150	1e-4952	deg	dec	automática	0			literals/format/case sensitivity; default deg dec -1
+ORC-0151	10^14	deg	dec	automática	100`000`000`000`000			literals/format/case sensitivity; default deg dec -1
+ORC-0152	10^15	deg	dec	automática	1E15			literals/format/case sensitivity; default deg dec -1
+ORC-0153	10^16	deg	dec	automática	1E16			literals/format/case sensitivity; default deg dec -1
+ORC-0154	999999999999999	deg	dec	automática	999`999`999`999`999			literals/format/case sensitivity; default deg dec -1
+ORC-0155	0.0001	deg	dec	automática	0.0001			literals/format/case sensitivity; default deg dec -1
+ORC-0156	0.00001	deg	dec	automática	1E-5			literals/format/case sensitivity; default deg dec -1
+ORC-0157	0.000001	deg	dec	automática	1E-6			literals/format/case sensitivity; default deg dec -1
+ORC-0158	0.000123456789	deg	dec	automática	0.000123456789			literals/format/case sensitivity; default deg dec -1
+ORC-0159	123456.7890123456	deg	dec	automática	123`456.789012346			literals/format/case sensitivity; default deg dec -1
+ORC-0160	-0	deg	dec	automática	0			literals/format/case sensitivity; default deg dec -1
+ORC-0161	0*-1	deg	dec	automática	0			literals/format/case sensitivity; default deg dec -1
+ORC-0162	-0.0	deg	dec	automática	0			literals/format/case sensitivity; default deg dec -1
+ORC-0163	sin(30)	deg	dec	automática	0.5			literals/format/case sensitivity; default deg dec -1
+ORC-0164	Sin (30)	deg	dec	automática	0.5			literals/format/case sensitivity; default deg dec -1
+ORC-0165	PI	deg	dec	automática	3.14159265358979			literals/format/case sensitivity; default deg dec -1
+ORC-0166	pi	deg	dec	automática	3.14159265358979			literals/format/case sensitivity; default deg dec -1
+ORC-0167	EULER	deg	dec	automática	2.71828182845905			literals/format/case sensitivity; default deg dec -1
+ORC-0168	euler	deg	dec	automática	2.71828182845905			literals/format/case sensitivity; default deg dec -1
+ORC-0169	2+1	deg	dec	automática	3		DOC-001	doc-audit DOC-001 (deg, dec, default digits)
+ORC-0170	2.6+1.4	deg	dec	automática	4		DOC-002	doc-audit DOC-002 (deg, dec, default digits)
+ORC-0171	3+-1	deg	dec	automática	2		DOC-003	doc-audit DOC-003 (deg, dec, default digits)
+ORC-0172	5-3	deg	dec	automática	2		DOC-004	doc-audit DOC-004 (deg, dec, default digits)
+ORC-0173	5--3	deg	dec	automática	8		DOC-005	doc-audit DOC-005 (deg, dec, default digits)
+ORC-0174	-5--3	deg	dec	automática	-2		DOC-006	doc-audit DOC-006 (deg, dec, default digits)
+ORC-0175	3*5	deg	dec	automática	15		DOC-007	doc-audit DOC-007 (deg, dec, default digits)
+ORC-0176	3*0	deg	dec	automática	0		DOC-008	doc-audit DOC-008 (deg, dec, default digits)
+ORC-0177	8/2	deg	dec	automática	4		DOC-009	doc-audit DOC-009 (deg, dec, default digits)
+ORC-0178	8/-2	deg	dec	automática	-4		DOC-010	doc-audit DOC-010 (deg, dec, default digits)
+ORC-0179	2/0	deg	dec	automática			DOC-011	doc-audit DOC-011 (deg, dec, default digits)
+ORC-0180	2^3	deg	dec	automática	8		DOC-012	doc-audit DOC-012 (deg, dec, default digits)
+ORC-0181	2^-3	deg	dec	automática	0.125		DOC-013	doc-audit DOC-013 (deg, dec, default digits)
+ORC-0182	5%	deg	dec	automática	0.05		DOC-014	doc-audit DOC-014 (deg, dec, default digits)
+ORC-0183	100%	deg	dec	automática	1		DOC-015	doc-audit DOC-015 (deg, dec, default digits)
+ORC-0184	150%	deg	dec	automática	1.5		DOC-016	doc-audit DOC-016 (deg, dec, default digits)
+ORC-0185	4!	deg	dec	automática	24		DOC-017	doc-audit DOC-017 (deg, dec, default digits)
+ORC-0186	4.5!	deg	dec	automática	24		DOC-018	doc-audit DOC-018 (deg, dec, default digits)
+ORC-0187	1!	deg	dec	automática	1		DOC-019	doc-audit DOC-019 (deg, dec, default digits)
+ORC-0188	0!	deg	dec	automática	1		DOC-020	doc-audit DOC-020 (deg, dec, default digits)
+ORC-0189	-2!	deg	dec	automática			DOC-021	doc-audit DOC-021 (deg, dec, default digits)
+ORC-0190	2<3	deg	dec	automática	1		DOC-022	doc-audit DOC-022 (deg, dec, default digits)
+ORC-0191	2<2	deg	dec	automática	0		DOC-023	doc-audit DOC-023 (deg, dec, default digits)
+ORC-0192	2<1	deg	dec	automática	0		DOC-024	doc-audit DOC-024 (deg, dec, default digits)
+ORC-0193	4>3	deg	dec	automática	1		DOC-025	doc-audit DOC-025 (deg, dec, default digits)
+ORC-0194	4>4	deg	dec	automática	0		DOC-026	doc-audit DOC-026 (deg, dec, default digits)
+ORC-0195	4==4	deg	dec	automática	1		DOC-027	doc-audit DOC-027 (deg, dec, default digits)
+ORC-0196	4==3	deg	dec	automática	0		DOC-028	doc-audit DOC-028 (deg, dec, default digits)
+ORC-0197	4<>3	deg	dec	automática	1		DOC-029	doc-audit DOC-029 (deg, dec, default digits)
+ORC-0198	4<>4	deg	dec	automática	0		DOC-030	doc-audit DOC-030 (deg, dec, default digits)
+ORC-0199	3<=4	deg	dec	automática	1		DOC-031	doc-audit DOC-031 (deg, dec, default digits)
+ORC-0200	3<=3	deg	dec	automática	1		DOC-032	doc-audit DOC-032 (deg, dec, default digits)
+ORC-0201	3<=2	deg	dec	automática	0		DOC-033	doc-audit DOC-033 (deg, dec, default digits)
+ORC-0202	5>=4	deg	dec	automática	1		DOC-034	doc-audit DOC-034 (deg, dec, default digits)
+ORC-0203	5>=5	deg	dec	automática	1		DOC-035	doc-audit DOC-035 (deg, dec, default digits)
+ORC-0204	5>=6	deg	dec	automática	0		DOC-036	doc-audit DOC-036 (deg, dec, default digits)
+ORC-0205	Exp(1)	deg	dec	automática	2.71828182845905		DOC-037	doc-audit DOC-037 (deg, dec, default digits)
+ORC-0206	Exp(2)	deg	dec	automática	7.38905609893065		DOC-038	doc-audit DOC-038 (deg, dec, default digits)
+ORC-0207	Combinations(10;3)	deg	dec	automática	120		DOC-039	doc-audit DOC-039 (deg, dec, default digits)
+ORC-0208	Combinations(8;2)	deg	dec	automática	28		DOC-040	doc-audit DOC-040 (deg, dec, default digits)
+ORC-0209	CombinationsA(10;3)	deg	dec	automática	220		DOC-041	doc-audit DOC-041 (deg, dec, default digits)
+ORC-0210	Abs(-1)	deg	dec	automática	1		DOC-042	doc-audit DOC-042 (deg, dec, default digits)
+ORC-0211	Abs(1)	deg	dec	automática	1		DOC-043	doc-audit DOC-043 (deg, dec, default digits)
+ORC-0212	Abs(0)	deg	dec	automática	0		DOC-044	doc-audit DOC-044 (deg, dec, default digits)
+ORC-0213	Permutations(5)	deg	dec	automática	120		DOC-045	doc-audit DOC-045 (deg, dec, default digits)
+ORC-0214	PermutationsA(18;5;3;4)	deg	dec	automática	370`507`737`600		DOC-046	doc-audit DOC-046 (deg, dec, default digits)
+ORC-0215	PermutationsA(11;2;2;2)	deg	dec	automática	4`989`600		DOC-047	doc-audit DOC-047 (deg, dec, default digits)
+ORC-0216	Root(9;2)	deg	dec	automática	3		DOC-048	doc-audit DOC-048 (deg, dec, default digits)
+ORC-0217	Root(9)	deg	dec	automática	3		DOC-049	doc-audit DOC-049 (deg, dec, default digits)
+ORC-0218	Root(-8;3)	deg	dec	automática	-2		DOC-050	doc-audit DOC-050 (deg, dec, default digits)
+ORC-0219	Root(-8;-3)	deg	dec	automática	-0.5		DOC-051	doc-audit DOC-051 (deg, dec, default digits)
+ORC-0220	Root(8;-3)	deg	dec	automática	0.5		DOC-052	doc-audit DOC-052 (deg, dec, default digits)
+ORC-0221	Mod(11;4)	deg	dec	automática	3		DOC-053	doc-audit DOC-053 (deg, dec, default digits)
+ORC-0222	Mod(6;2)	deg	dec	automática	0		DOC-054	doc-audit DOC-054 (deg, dec, default digits)
+ORC-0223	AverageA(2;2;2)	deg	dec	automática	2		DOC-055	doc-audit DOC-055 (deg, dec, default digits)
+ORC-0224	AverageA(1;2;3)	deg	dec	automática	2		DOC-056	doc-audit DOC-056 (deg, dec, default digits)
+ORC-0225	AverageA(2)	deg	dec	automática			DOC-057	doc-audit DOC-057 (deg, dec, default digits)
+ORC-0226	Variations(4;2)	deg	dec	automática	12		DOC-058	doc-audit DOC-058 (deg, dec, default digits)
+ORC-0227	Variations(9;4)	deg	dec	automática	3`024		DOC-059	doc-audit DOC-059 (deg, dec, default digits)
+ORC-0228	VariationsA(4;2)	deg	dec	automática	16		DOC-060	doc-audit DOC-060 (deg, dec, default digits)
+ORC-0229	VariationsA(6;2)	deg	dec	automática	36		DOC-061	doc-audit DOC-061 (deg, dec, default digits)
+ORC-0230	Ln(1)	deg	dec	automática	0		DOC-062	doc-audit DOC-062 (deg, dec, default digits)
+ORC-0231	Ln(2)	deg	dec	automática	0.693147180559945		DOC-063	doc-audit DOC-063 (deg, dec, default digits)
+ORC-0232	Log10(10)	deg	dec	automática	1		DOC-064	doc-audit DOC-064 (deg, dec, default digits)
+ORC-0233	Log10(1)	deg	dec	automática	0		DOC-065	doc-audit DOC-065 (deg, dec, default digits)
+ORC-0234	Log10(0.5)	deg	dec	automática	-0.301029995663981		DOC-066	doc-audit DOC-066 (deg, dec, default digits)
+ORC-0235	Log2(1)	deg	dec	automática	0		DOC-067	doc-audit DOC-067 (deg, dec, default digits)
+ORC-0236	Log2(2)	deg	dec	automática	1		DOC-068	doc-audit DOC-068 (deg, dec, default digits)
+ORC-0237	Log2(3)	deg	dec	automática	1.58496250072116		DOC-069	doc-audit DOC-069 (deg, dec, default digits)
+ORC-0238	LogN(2;2)	deg	dec	automática	1		DOC-070	doc-audit DOC-070 (deg, dec, default digits)
+ORC-0239	LogN(4;3)	deg	dec	automática	1.26185950714291		DOC-071	doc-audit DOC-071 (deg, dec, default digits)
+ORC-0240	CosH(2)	deg	dec	automática	3.76219569108363		DOC-072	doc-audit DOC-072 (deg, dec, default digits)
+ORC-0241	SinH(2)	deg	dec	automática	3.62686040784702		DOC-073	doc-audit DOC-073 (deg, dec, default digits)
+ORC-0242	TanH(2)	deg	dec	automática	0.964027580075817		DOC-074	doc-audit DOC-074 (deg, dec, default digits)
+ORC-0243	Cos(45)	deg	dec	automática	0.70710678		DOC-075	doc-audit DOC-075 (deg, dec, default digits)
+ORC-0244	Cos(270)	deg	dec	automática	0		DOC-078	doc-audit DOC-078 (deg, dec, default digits)
+ORC-0245	Sin(45)	deg	dec	automática	0.70710678		DOC-080	doc-audit DOC-080 (deg, dec, default digits)
+ORC-0246	Sin(180)	deg	dec	automática	0		DOC-084	doc-audit DOC-084 (deg, dec, default digits)
+ORC-0247	Tan(45)	deg	dec	automática	1		DOC-085	doc-audit DOC-085 (deg, dec, default digits)
+ORC-0248	ACos(1)	deg	dec	automática	0		DOC-087	doc-audit DOC-087 (deg, dec, default digits)
+ORC-0249	ASin(1)	deg	dec	automática	90		DOC-088	doc-audit DOC-088 (deg, dec, default digits)
+ORC-0250	ATan(1)	deg	dec	automática	45		DOC-089	doc-audit DOC-089 (deg, dec, default digits)
+ORC-0251	Sign(-5)	deg	dec	automática	-1		DOC-090	doc-audit DOC-090 (deg, dec, default digits)
+ORC-0252	Sign(3)	deg	dec	automática	1		DOC-091	doc-audit DOC-091 (deg, dec, default digits)
+ORC-0253	Sign(0)	deg	dec	automática	0		DOC-092	doc-audit DOC-092 (deg, dec, default digits)
+ORC-0254	If(1==1;10;20)	deg	dec	automática	10		DOC-093	doc-audit DOC-093 (deg, dec, default digits)
+ORC-0255	If(1>2;10;20)	deg	dec	automática	20		DOC-094	doc-audit DOC-094 (deg, dec, default digits)
+ORC-0256	If(1==2;10;20)	deg	dec	automática	20		DOC-095	doc-audit DOC-095 (deg, dec, default digits)
+ORC-0257	If(3>2;10;20)	deg	dec	automática	10		DOC-096	doc-audit DOC-096 (deg, dec, default digits)
+ORC-0258	If(4+2>3;Sin(Pi);Cos(Pi))	deg	dec	automática	0.05480367		DOC-097	doc-audit DOC-097 (deg, dec, default digits)
+ORC-0259	And(1;1)	deg	dec	automática	1		DOC-098	doc-audit DOC-098 (deg, dec, default digits)
+ORC-0260	And(1;0)	deg	dec	automática	0		DOC-099	doc-audit DOC-099 (deg, dec, default digits)
+ORC-0261	And(2>1;3>2)	deg	dec	automática	1		DOC-100	doc-audit DOC-100 (deg, dec, default digits)
+ORC-0262	And(2>=1;3<2)	deg	dec	automática	0		DOC-101	doc-audit DOC-101 (deg, dec, default digits)
+ORC-0263	Or(1;0;0;0;0)	deg	dec	automática	1		DOC-102	doc-audit DOC-102 (deg, dec, default digits)
+ORC-0264	Or(0;0;0;0;0;0)	deg	dec	automática	0		DOC-103	doc-audit DOC-103 (deg, dec, default digits)
+ORC-0265	Or(2>1;1>2)	deg	dec	automática	1		DOC-104	doc-audit DOC-104 (deg, dec, default digits)
+ORC-0266	Or(2<=1;3<2)	deg	dec	automática	0		DOC-105	doc-audit DOC-105 (deg, dec, default digits)
+ORC-0267	Not(1)	deg	dec	automática	0		DOC-106	doc-audit DOC-106 (deg, dec, default digits)
+ORC-0268	Not(0)	deg	dec	automática	1		DOC-107	doc-audit DOC-107 (deg, dec, default digits)
+ORC-0269	Not(2>1)	deg	dec	automática	0		DOC-108	doc-audit DOC-108 (deg, dec, default digits)
+ORC-0270	Not(2<=1)	deg	dec	automática	1		DOC-109	doc-audit DOC-109 (deg, dec, default digits)
+ORC-0271	Int(2.7)	deg	dec	automática	2		DOC-110	doc-audit DOC-110 (deg, dec, default digits)
+ORC-0272	Int(-2.7)	deg	dec	automática	-2		DOC-111	doc-audit DOC-111 (deg, dec, default digits)
+ORC-0273	Int(3.5)	deg	dec	automática	3		DOC-112	doc-audit DOC-112 (deg, dec, default digits)
+ORC-0274	Int(-3.5)	deg	dec	automática	-3		DOC-113	doc-audit DOC-113 (deg, dec, default digits)
+ORC-0275	Div(8;4)	deg	dec	automática	2		DOC-114	doc-audit DOC-114 (deg, dec, default digits)
+ORC-0276	Div(5;2.5)	deg	dec	automática	2		DOC-115	doc-audit DOC-115 (deg, dec, default digits)
+ORC-0277	Div(5;2.6)	deg	dec	automática	1		DOC-116	doc-audit DOC-116 (deg, dec, default digits)
+ORC-0278	Div(5;2)	deg	dec	automática	2		DOC-117	doc-audit DOC-117 (deg, dec, default digits)
+ORC-0279	Div(-9;4)	deg	dec	automática	-2		DOC-118	doc-audit DOC-118 (deg, dec, default digits)
+ORC-0280	BitLeft(7;1)	deg	dec	automática	14		DOC-119	doc-audit DOC-119 (deg, dec, default digits)
+ORC-0281	BitRight(8;1)	deg	dec	automática	4		DOC-120	doc-audit DOC-120 (deg, dec, default digits)
+ORC-0282	BitAnd(234;134)	deg	dec	automática	130		DOC-121	doc-audit DOC-121 (deg, dec, default digits)
+ORC-0283	BitAnd(21;13)	deg	dec	automática	5		DOC-122	doc-audit DOC-122 (deg, dec, default digits)
+ORC-0284	BitOr(234;134)	deg	dec	automática	238		DOC-123	doc-audit DOC-123 (deg, dec, default digits)
+ORC-0285	BitXor(234;134)	deg	dec	automática	108		DOC-124	doc-audit DOC-124 (deg, dec, default digits)
+ORC-0286	BitNot(234)	deg	dec	automática	-235		DOC-125	doc-audit DOC-125 (deg, dec, default digits)
+ORC-0287	Bin(1)	deg	dec	automática	1		DOC-126	doc-audit DOC-126 (deg, dec, default digits)
+ORC-0288	Bin(01)	deg	dec	automática	1		DOC-127	doc-audit DOC-127 (deg, dec, default digits)
+ORC-0289	Bin(1111)	deg	dec	automática	15		DOC-128	doc-audit DOC-128 (deg, dec, default digits)
+ORC-0290	Oct(1)	deg	dec	automática	1		DOC-129	doc-audit DOC-129 (deg, dec, default digits)
+ORC-0291	Oct(7)	deg	dec	automática	7		DOC-130	doc-audit DOC-130 (deg, dec, default digits)
+ORC-0292	Oct(10)	deg	dec	automática	8		DOC-131	doc-audit DOC-131 (deg, dec, default digits)
+ORC-0293	Hex(1)	deg	dec	automática	1		DOC-132	doc-audit DOC-132 (deg, dec, default digits)
+ORC-0294	Hex(F)	deg	dec	automática	15		DOC-133	doc-audit DOC-133 (deg, dec, default digits)
+ORC-0295	Hex(10)	deg	dec	automática	16		DOC-134	doc-audit DOC-134 (deg, dec, default digits)
+ORC-0296	Hex(FF)	deg	dec	automática	255		DOC-135	doc-audit DOC-135 (deg, dec, default digits)
+ORC-0297	LinesAngle(-2;0;2;-2;-2;-1;2;2)	deg	dec	automática	63.434948822922		DOC-136	doc-audit DOC-136 (deg, dec, default digits)
+ORC-0298	LinesAngle(-1;2;4;4;1;4;8;2)	deg	dec	automática	37.7468053872747		DOC-139	doc-audit DOC-139 (deg, dec, default digits)
+ORC-0299	Pi	deg	dec	automática	3.14159265358979		DOC-140	doc-audit DOC-140 (deg, dec, default digits)
+ORC-0300	Euler	deg	dec	automática	2.71828182845905		DOC-141	doc-audit DOC-141 (deg, dec, default digits)
+ORC-0301	LightSpeed	deg	dec	automática	299`792`458		DOC-142	doc-audit DOC-142 (deg, dec, default digits)
+ORC-0302	gAccel	deg	dec	automática	9.80665		DOC-143	doc-audit DOC-143 (deg, dec, default digits)
+ORC-0303	ConstPlanck	deg	dec	automática	6.626075540404E-34		DOC-144	doc-audit DOC-144 (deg, dec, default digits)
+ORC-0304	ElectronMassKg	deg	dec	automática	9.10938188727273E-31		DOC-145	doc-audit DOC-145 (deg, dec, default digits)
+ORC-0305	NeutronMassKg	deg	dec	automática	1.67492716131313E-27		DOC-146	doc-audit DOC-146 (deg, dec, default digits)
+ORC-0306	ProtonMassKg	deg	dec	automática	1.67262158131313E-27		DOC-147	doc-audit DOC-147 (deg, dec, default digits)
+ORC-0307	Cos(45)	rad	dec	automática	0.52532199		DOC-076	doc-audit DOC-076 (rad, dec, default digits)
+ORC-0308	Cos(270)	rad	dec	automática	0.98438195		DOC-079	doc-audit DOC-079 (rad, dec, default digits)
+ORC-0309	Sin(45)	rad	dec	automática	0.85090352		DOC-081	doc-audit DOC-081 (rad, dec, default digits)
+ORC-0310	Sin(Pi)	rad	dec	automática	0		DOC-083	doc-audit DOC-083 (rad, dec, default digits)
+ORC-0311	Tan(Pi/4)	rad	dec	automática	1		DOC-086	doc-audit DOC-086 (rad, dec, default digits)
+ORC-0312	LinesAngle(-2;0;2;-2;-2;-1;2;2)	rad	dec	automática	1.10714871779409		DOC-137	doc-audit DOC-137 (rad, dec, default digits)
+ORC-0313	Cos(45)	grad	dec	automática	0.76040597		DOC-077	doc-audit DOC-077 (grad, dec, default digits)
+ORC-0314	Sin(45)	grad	dec	automática	0.64944805		DOC-082	doc-audit DOC-082 (grad, dec, default digits)
+ORC-0315	LinesAngle(-2;0;2;-2;-2;-1;2;2)	grad	dec	automática	70.4832764699133		DOC-138	doc-audit DOC-138 (grad, dec, default digits)
+ORC-0316	AverageA(2)	deg	dec	automática				error detail: documented single arg
+ORC-0317	Sin(0)	deg	dec	automática	0			trig values, deg mode, default digits
+ORC-0318	Sin(30)	deg	dec	automática	0.5			trig values, deg mode, default digits
+ORC-0319	Sin(60)	deg	dec	automática	0.8660254			trig values, deg mode, default digits
+ORC-0320	Sin(90)	deg	dec	automática	1			trig values, deg mode, default digits
+ORC-0321	Sin(270)	deg	dec	automática	-1			trig values, deg mode, default digits
+ORC-0322	Sin(360)	deg	dec	automática	0			trig values, deg mode, default digits
+ORC-0323	Sin(450)	deg	dec	automática	1			trig values, deg mode, default digits
+ORC-0324	Sin(-45)	deg	dec	automática	-0.70710678			trig values, deg mode, default digits
+ORC-0325	Cos(0)	deg	dec	automática	1			trig values, deg mode, default digits
+ORC-0326	Cos(60)	deg	dec	automática	0.5			trig values, deg mode, default digits
+ORC-0327	Cos(90)	deg	dec	automática	0			trig values, deg mode, default digits
+ORC-0328	Cos(180)	deg	dec	automática	-1			trig values, deg mode, default digits
+ORC-0329	Tan(0)	deg	dec	automática	0			trig values, deg mode, default digits
+ORC-0330	Tan(30)	deg	dec	automática	0.57735027			trig values, deg mode, default digits
+ORC-0331	Tan(60)	deg	dec	automática	1.73205081			trig values, deg mode, default digits
+ORC-0332	Tan(90)	deg	dec	automática				trig values, deg mode, default digits
+ORC-0333	Tan(180)	deg	dec	automática	0			trig values, deg mode, default digits
+ORC-0334	Tan(270)	deg	dec	automática				trig values, deg mode, default digits
+ORC-0335	Sin(45)*100000000	deg	dec	automática	70`710`678			trig values, deg mode, default digits
+ORC-0336	Sin(45)*1E8-70710678	deg	dec	automática	0			trig values, deg mode, default digits
+ORC-0337	Sin(1e-8)	deg	dec	automática	0			trig values, deg mode, default digits
+ORC-0338	ASin(0.5)	deg	dec	automática	30			trig values, deg mode, default digits
+ORC-0339	ASin(0)	deg	dec	automática	0			trig values, deg mode, default digits
+ORC-0340	ASin(-1)	deg	dec	automática	-90			trig values, deg mode, default digits
+ORC-0341	ACos(0.5)	deg	dec	automática	60			trig values, deg mode, default digits
+ORC-0342	ACos(-1)	deg	dec	automática	180			trig values, deg mode, default digits
+ORC-0343	ATan(0)	deg	dec	automática	0			trig values, deg mode, default digits
+ORC-0344	ATan(-1)	deg	dec	automática	-45			trig values, deg mode, default digits
+ORC-0345	Tan(Pi/2)	deg	dec	automática	0.02742244			trig values, deg mode, default digits
+ORC-0346	ASin(1.0000001)	deg	dec	automática				domains: powers, logs, inverse trig; deg default
+ORC-0347	ASin(-1.0000001)	deg	dec	automática				domains: powers, logs, inverse trig; deg default
+ORC-0348	ACos(1.0000001)	deg	dec	automática				domains: powers, logs, inverse trig; deg default
+ORC-0349	ACos(-1.0000001)	deg	dec	automática				domains: powers, logs, inverse trig; deg default
+ORC-0350	Ln(0)	deg	dec	automática				domains: powers, logs, inverse trig; deg default
+ORC-0351	Ln(-1)	deg	dec	automática				domains: powers, logs, inverse trig; deg default
+ORC-0352	Log10(0)	deg	dec	automática				domains: powers, logs, inverse trig; deg default
+ORC-0353	Log10(-1)	deg	dec	automática				domains: powers, logs, inverse trig; deg default
+ORC-0354	Log2(0)	deg	dec	automática				domains: powers, logs, inverse trig; deg default
+ORC-0355	Log2(-1)	deg	dec	automática				domains: powers, logs, inverse trig; deg default
+ORC-0356	LogN(0;2)	deg	dec	automática				domains: powers, logs, inverse trig; deg default
+ORC-0357	LogN(8;1)	deg	dec	automática				domains: powers, logs, inverse trig; deg default
+ORC-0358	LogN(8;0)	deg	dec	automática				domains: powers, logs, inverse trig; deg default
+ORC-0359	LogN(8;0.5)	deg	dec	automática				domains: powers, logs, inverse trig; deg default
+ORC-0360	LogN(8;-2)	deg	dec	automática				domains: powers, logs, inverse trig; deg default
+ORC-0361	LogN(8;10)	deg	dec	automática	0.903089986991944			domains: powers, logs, inverse trig; deg default
+ORC-0362	LogN(1;2)	deg	dec	automática	0			domains: powers, logs, inverse trig; deg default
+ORC-0363	Exp(0)	deg	dec	automática	1			domains: powers, logs, inverse trig; deg default
+ORC-0364	Exp(100)	deg	dec	automática	2.68811714181614E43			domains: powers, logs, inverse trig; deg default
+ORC-0365	Exp(11356)	deg	dec	automática	7.04914579998567E4931			domains: powers, logs, inverse trig; deg default
+ORC-0366	Exp(11357)	deg	dec	automática		Floating point overflow.		domains: powers, logs, inverse trig; deg default
+ORC-0367	0^0	deg	dec	automática	1			domains: powers, logs, inverse trig; deg default
+ORC-0368	0^1	deg	dec	automática	0			domains: powers, logs, inverse trig; deg default
+ORC-0369	0^-1	deg	dec	automática				domains: powers, logs, inverse trig; deg default
+ORC-0370	0^0.5	deg	dec	automática	0			domains: powers, logs, inverse trig; deg default
+ORC-0371	(-2)^3	deg	dec	automática	-8			domains: powers, logs, inverse trig; deg default
+ORC-0372	(-2)^2.1	deg	dec	automática				domains: powers, logs, inverse trig; deg default
+ORC-0373	(-2)^2.5	deg	dec	automática				domains: powers, logs, inverse trig; deg default
+ORC-0374	(-8)^(1/3)	deg	dec	automática				domains: powers, logs, inverse trig; deg default
+ORC-0375	(-8)^(2/3)	deg	dec	automática				domains: powers, logs, inverse trig; deg default
+ORC-0376	(-1)^0.5	deg	dec	automática				domains: powers, logs, inverse trig; deg default
+ORC-0377	(-8)^2	deg	dec	automática	64			domains: powers, logs, inverse trig; deg default
+ORC-0378	(-8)^3	deg	dec	automática	-512			domains: powers, logs, inverse trig; deg default
+ORC-0379	Root(0)	deg	dec	automática	0			roots, factorial, Int/Mod/Div/Sign/Abs; deg dec
+ORC-0380	Root(0;2)	deg	dec	automática	0			roots, factorial, Int/Mod/Div/Sign/Abs; deg dec
+ORC-0381	Root(0;3)	deg	dec	automática	0			roots, factorial, Int/Mod/Div/Sign/Abs; deg dec
+ORC-0382	Root(0;-2)	deg	dec	automática				roots, factorial, Int/Mod/Div/Sign/Abs; deg dec
+ORC-0383	Root(9;0)	deg	dec	automática	1			roots, factorial, Int/Mod/Div/Sign/Abs; deg dec
+ORC-0384	Root(9;1)	deg	dec	automática				roots, factorial, Int/Mod/Div/Sign/Abs; deg dec
+ORC-0385	Root(9;-1)	deg	dec	automática				roots, factorial, Int/Mod/Div/Sign/Abs; deg dec
+ORC-0386	Root(9;-2)	deg	dec	automática	0.333333333333333			roots, factorial, Int/Mod/Div/Sign/Abs; deg dec
+ORC-0387	Root(9;-3)	deg	dec	automática	0.480749856769136			roots, factorial, Int/Mod/Div/Sign/Abs; deg dec
+ORC-0388	Root(-8;2)	deg	dec	automática				roots, factorial, Int/Mod/Div/Sign/Abs; deg dec
+ORC-0389	Root(-8;-2)	deg	dec	automática				roots, factorial, Int/Mod/Div/Sign/Abs; deg dec
+ORC-0390	Root(-8;4)	deg	dec	automática				roots, factorial, Int/Mod/Div/Sign/Abs; deg dec
+ORC-0391	Root(-8;-3)	deg	dec	automática	-0.5			roots, factorial, Int/Mod/Div/Sign/Abs; deg dec
+ORC-0392	Root(16;0.5)	deg	dec	automática	256			roots, factorial, Int/Mod/Div/Sign/Abs; deg dec
+ORC-0393	Root(-8;3.0001)	deg	dec	automática				roots, factorial, Int/Mod/Div/Sign/Abs; deg dec
+ORC-0394	Root(-8;3.0)	deg	dec	automática	-2			roots, factorial, Int/Mod/Div/Sign/Abs; deg dec
+ORC-0395	4.9!	deg	dec	automática	24			roots, factorial, Int/Mod/Div/Sign/Abs; deg dec
+ORC-0396	4.99!	deg	dec	automática	24			roots, factorial, Int/Mod/Div/Sign/Abs; deg dec
+ORC-0397	0.5!	deg	dec	automática	1			roots, factorial, Int/Mod/Div/Sign/Abs; deg dec
+ORC-0398	0.999!	deg	dec	automática	1			roots, factorial, Int/Mod/Div/Sign/Abs; deg dec
+ORC-0399	5.5!	deg	dec	automática	120			roots, factorial, Int/Mod/Div/Sign/Abs; deg dec
+ORC-0400	170!	deg	dec	automática	7.257415615308E306			roots, factorial, Int/Mod/Div/Sign/Abs; deg dec
+ORC-0401	171!	deg	dec	automática	1.24101807021767E309			roots, factorial, Int/Mod/Div/Sign/Abs; deg dec
+ORC-0402	175!	deg	dec	automática	1.12444949108574E318			roots, factorial, Int/Mod/Div/Sign/Abs; deg dec
+ORC-0403	1000!	deg	dec	automática	4.02387260077094E2567			roots, factorial, Int/Mod/Div/Sign/Abs; deg dec
+ORC-0404	(-1)!	deg	dec	automática				roots, factorial, Int/Mod/Div/Sign/Abs; deg dec
+ORC-0405	Int(-0.5)	deg	dec	automática	0			roots, factorial, Int/Mod/Div/Sign/Abs; deg dec
+ORC-0406	Int(1e30)	deg	dec	automática	1E30			roots, factorial, Int/Mod/Div/Sign/Abs; deg dec
+ORC-0407	Mod(-11;4)	deg	dec	automática	-3			roots, factorial, Int/Mod/Div/Sign/Abs; deg dec
+ORC-0408	Mod(11;-4)	deg	dec	automática	3			roots, factorial, Int/Mod/Div/Sign/Abs; deg dec
+ORC-0409	Mod(-11;-4)	deg	dec	automática	-3			roots, factorial, Int/Mod/Div/Sign/Abs; deg dec
+ORC-0410	Mod(5.5;2)	deg	dec	automática	1.5			roots, factorial, Int/Mod/Div/Sign/Abs; deg dec
+ORC-0411	Mod(11;0)	deg	dec	automática				roots, factorial, Int/Mod/Div/Sign/Abs; deg dec
+ORC-0412	Mod(0;4)	deg	dec	automática	0			roots, factorial, Int/Mod/Div/Sign/Abs; deg dec
+ORC-0413	Div(-5;2)	deg	dec	automática	-2			roots, factorial, Int/Mod/Div/Sign/Abs; deg dec
+ORC-0414	Div(5;-2)	deg	dec	automática	-2			roots, factorial, Int/Mod/Div/Sign/Abs; deg dec
+ORC-0415	Div(-5;-2)	deg	dec	automática	2			roots, factorial, Int/Mod/Div/Sign/Abs; deg dec
+ORC-0416	Div(5;0)	deg	dec	automática				roots, factorial, Int/Mod/Div/Sign/Abs; deg dec
+ORC-0417	Div(1;0.3)	deg	dec	automática	3			roots, factorial, Int/Mod/Div/Sign/Abs; deg dec
+ORC-0418	Div(5.5;2.5)	deg	dec	automática	2			roots, factorial, Int/Mod/Div/Sign/Abs; deg dec
+ORC-0419	Sign(-0)	deg	dec	automática	0			roots, factorial, Int/Mod/Div/Sign/Abs; deg dec
+ORC-0420	Abs(-0)	deg	dec	automática	0			roots, factorial, Int/Mod/Div/Sign/Abs; deg dec
+ORC-0421	If(1;10;20)	deg	dec	automática	10			logic/short-circuit/AverageA/LinesAngle; deg
+ORC-0422	If(0;10;20)	deg	dec	automática	20			logic/short-circuit/AverageA/LinesAngle; deg
+ORC-0423	If(2;10;20)	deg	dec	automática				logic/short-circuit/AverageA/LinesAngle; deg
+ORC-0424	If(-1;10;20)	deg	dec	automática				logic/short-circuit/AverageA/LinesAngle; deg
+ORC-0425	If(0.0;10;20)	deg	dec	automática	20			logic/short-circuit/AverageA/LinesAngle; deg
+ORC-0426	If(1.0;10;20)	deg	dec	automática	10			logic/short-circuit/AverageA/LinesAngle; deg
+ORC-0427	If(0;1/0;5)	deg	dec	automática				logic/short-circuit/AverageA/LinesAngle; deg
+ORC-0428	If(1;5;1/0)	deg	dec	automática				logic/short-circuit/AverageA/LinesAngle; deg
+ORC-0429	And(0;1/0)	deg	dec	automática				logic/short-circuit/AverageA/LinesAngle; deg
+ORC-0430	Or(1;1/0)	deg	dec	automática				logic/short-circuit/AverageA/LinesAngle; deg
+ORC-0431	And(1)	deg	dec	automática				logic/short-circuit/AverageA/LinesAngle; deg
+ORC-0432	Or(1)	deg	dec	automática				logic/short-circuit/AverageA/LinesAngle; deg
+ORC-0433	And(1;1;1)	deg	dec	automática	1			logic/short-circuit/AverageA/LinesAngle; deg
+ORC-0434	Or(0;0;1;0)	deg	dec	automática	1			logic/short-circuit/AverageA/LinesAngle; deg
+ORC-0435	And(2;1)	deg	dec	automática				logic/short-circuit/AverageA/LinesAngle; deg
+ORC-0436	And(1;0.5)	deg	dec	automática				logic/short-circuit/AverageA/LinesAngle; deg
+ORC-0437	Not(2)	deg	dec	automática				logic/short-circuit/AverageA/LinesAngle; deg
+ORC-0438	Not(0.0)	deg	dec	automática	1			logic/short-circuit/AverageA/LinesAngle; deg
+ORC-0439	Not(1.0)	deg	dec	automática	0			logic/short-circuit/AverageA/LinesAngle; deg
+ORC-0440	AverageA()	deg	dec	automática				logic/short-circuit/AverageA/LinesAngle; deg
+ORC-0441	AverageA(2;4)	deg	dec	automática	3			logic/short-circuit/AverageA/LinesAngle; deg
+ORC-0442	AverageA(1;2;3;4)	deg	dec	automática	2.5			logic/short-circuit/AverageA/LinesAngle; deg
+ORC-0443	AverageA(2;-2)	deg	dec	automática	0			logic/short-circuit/AverageA/LinesAngle; deg
+ORC-0444	LinesAngle(0;0;0;0;1;0;1;1)	deg	dec	automática	0			logic/short-circuit/AverageA/LinesAngle; deg
+ORC-0445	LinesAngle(0;0;1;0;0;1;1;1)	deg	dec	automática	0			logic/short-circuit/AverageA/LinesAngle; deg
+ORC-0446	LinesAngle(0;0;1;1;2;2;3;3)	deg	dec	automática	0			logic/short-circuit/AverageA/LinesAngle; deg
+ORC-0447	LinesAngle(0;0;1;0;1;0;1;1)	deg	dec	automática	90			logic/short-circuit/AverageA/LinesAngle; deg
+ORC-0448	LinesAngle(0;0;1;0;2;0;3;0)	deg	dec	automática	0			logic/short-circuit/AverageA/LinesAngle; deg
+ORC-0449	Combinations(5;5)	deg	dec	automática	1			combinatorics boundaries; deg dec
+ORC-0450	Combinations(4;5)	deg	dec	automática				combinatorics boundaries; deg dec
+ORC-0451	Combinations(0;0)	deg	dec	automática	1			combinatorics boundaries; deg dec
+ORC-0452	Combinations(5;0)	deg	dec	automática	1			combinatorics boundaries; deg dec
+ORC-0453	Combinations(5.9;2.9)	deg	dec	automática	10			combinatorics boundaries; deg dec
+ORC-0454	Combinations(5.1;2.1)	deg	dec	automática	10			combinatorics boundaries; deg dec
+ORC-0455	Combinations(-1;2)	deg	dec	automática				combinatorics boundaries; deg dec
+ORC-0456	Combinations(10;3)	deg	dec	automática	120			combinatorics boundaries; deg dec
+ORC-0457	Combinations(1000;2)	deg	dec	automática	499`500			combinatorics boundaries; deg dec
+ORC-0458	CombinationsA(5;5)	deg	dec	automática	126			combinatorics boundaries; deg dec
+ORC-0459	CombinationsA(0;0)	deg	dec	automática	0			combinatorics boundaries; deg dec
+ORC-0460	CombinationsA(5;0)	deg	dec	automática	1			combinatorics boundaries; deg dec
+ORC-0461	CombinationsA(5.9;2.9)	deg	dec	automática	15			combinatorics boundaries; deg dec
+ORC-0462	CombinationsA(0;1)	deg	dec	automática				combinatorics boundaries; deg dec
+ORC-0463	CombinationsA(-1;2)	deg	dec	automática				combinatorics boundaries; deg dec
+ORC-0464	Permutations(0)	deg	dec	automática				combinatorics boundaries; deg dec
+ORC-0465	Permutations(1)	deg	dec	automática	1			combinatorics boundaries; deg dec
+ORC-0466	Permutations(5.9)	deg	dec	automática	120			combinatorics boundaries; deg dec
+ORC-0467	Permutations(-1)	deg	dec	automática				combinatorics boundaries; deg dec
+ORC-0468	Permutations(1000)	deg	dec	automática	4.02387260077094E2567			combinatorics boundaries; deg dec
+ORC-0469	PermutationsA(5;2;2)	deg	dec	automática	30			combinatorics boundaries; deg dec
+ORC-0470	PermutationsA(5;6)	deg	dec	automática				combinatorics boundaries; deg dec
+ORC-0471	PermutationsA(5;2;2;2)	deg	dec	automática				combinatorics boundaries; deg dec
+ORC-0472	PermutationsA(5)	deg	dec	automática	120			combinatorics boundaries; deg dec
+ORC-0473	PermutationsA(0)	deg	dec	automática	1			combinatorics boundaries; deg dec
+ORC-0474	PermutationsA(5;0)	deg	dec	automática	120			combinatorics boundaries; deg dec
+ORC-0475	PermutationsA(5.9;2.9)	deg	dec	automática	60			combinatorics boundaries; deg dec
+ORC-0476	Variations(4;4)	deg	dec	automática	24			combinatorics boundaries; deg dec
+ORC-0477	Variations(4;5)	deg	dec	automática				combinatorics boundaries; deg dec
+ORC-0478	Variations(4;0)	deg	dec	automática	1			combinatorics boundaries; deg dec
+ORC-0479	Variations(4.9;2.9)	deg	dec	automática	12			combinatorics boundaries; deg dec
+ORC-0480	Variations(0;0)	deg	dec	automática	1			combinatorics boundaries; deg dec
+ORC-0481	Variations(7;3)	deg	dec	automática	210			combinatorics boundaries; deg dec
+ORC-0482	VariationsA(4;2)	deg	dec	automática	16			combinatorics boundaries; deg dec
+ORC-0483	VariationsA(0;0)	deg	dec	automática	1			combinatorics boundaries; deg dec
+ORC-0484	VariationsA(4;0)	deg	dec	automática	1			combinatorics boundaries; deg dec
+ORC-0485	VariationsA(4;5)	deg	dec	automática	1`024			combinatorics boundaries; deg dec
+ORC-0486	VariationsA(4.9;2.9)	deg	dec	automática	16			combinatorics boundaries; deg dec
+ORC-0487	VariationsA(0;1)	deg	dec	automática	0			combinatorics boundaries; deg dec
+ORC-0488	BitNot(0)	deg	dec	automática	-1			bit operations: widths, integers, ranges; deg dec
+ORC-0489	BitNot(-1)	deg	dec	automática	0			bit operations: widths, integers, ranges; deg dec
+ORC-0490	BitNot(234.5)	deg	dec	automática				bit operations: widths, integers, ranges; deg dec
+ORC-0491	BitAnd(5.5;3)	deg	dec	automática				bit operations: widths, integers, ranges; deg dec
+ORC-0492	BitAnd(-1;255)	deg	dec	automática	255			bit operations: widths, integers, ranges; deg dec
+ORC-0493	BitAnd(-5;3)	deg	dec	automática	3			bit operations: widths, integers, ranges; deg dec
+ORC-0494	BitOr(-8;3)	deg	dec	automática	-5			bit operations: widths, integers, ranges; deg dec
+ORC-0495	BitXor(-1;0)	deg	dec	automática	-1			bit operations: widths, integers, ranges; deg dec
+ORC-0496	BitLeft(1;0)	deg	dec	automática	1			bit operations: widths, integers, ranges; deg dec
+ORC-0497	BitLeft(1;1)	deg	dec	automática	2			bit operations: widths, integers, ranges; deg dec
+ORC-0498	BitLeft(1;31)	deg	dec	automática	2`147`483`648			bit operations: widths, integers, ranges; deg dec
+ORC-0499	BitLeft(1;32)	deg	dec	automática	4`294`967`296			bit operations: widths, integers, ranges; deg dec
+ORC-0500	BitLeft(1;62)	deg	dec	automática	4.61168601842739E18			bit operations: widths, integers, ranges; deg dec
+ORC-0501	BitLeft(1;63)	deg	dec	automática				bit operations: widths, integers, ranges; deg dec
+ORC-0502	BitLeft(1;64)	deg	dec	automática				bit operations: widths, integers, ranges; deg dec
+ORC-0503	BitLeft(1;65)	deg	dec	automática				bit operations: widths, integers, ranges; deg dec
+ORC-0504	BitLeft(1;-1)	deg	dec	automática				bit operations: widths, integers, ranges; deg dec
+ORC-0505	BitLeft(-1;1)	deg	dec	automática	-2			bit operations: widths, integers, ranges; deg dec
+ORC-0506	BitLeft(1.5;1)	deg	dec	automática				bit operations: widths, integers, ranges; deg dec
+ORC-0507	BitLeft(1;1.5)	deg	dec	automática				bit operations: widths, integers, ranges; deg dec
+ORC-0508	BitRight(8;1)	deg	dec	automática	4			bit operations: widths, integers, ranges; deg dec
+ORC-0509	BitRight(1;1)	deg	dec	automática	0			bit operations: widths, integers, ranges; deg dec
+ORC-0510	BitRight(-8;1)	deg	dec	automática	-4			bit operations: widths, integers, ranges; deg dec
+ORC-0511	BitRight(-1;1)	deg	dec	automática	0			bit operations: widths, integers, ranges; deg dec
+ORC-0512	BitRight(1;64)	deg	dec	automática				bit operations: widths, integers, ranges; deg dec
+ORC-0513	BitRight(1;65)	deg	dec	automática				bit operations: widths, integers, ranges; deg dec
+ORC-0514	BitRight(8;-1)	deg	dec	automática				bit operations: widths, integers, ranges; deg dec
+ORC-0515	BitRight(8.5;1)	deg	dec	automática				bit operations: widths, integers, ranges; deg dec
+ORC-0516	BitRight(8;1.5)	deg	dec	automática				bit operations: widths, integers, ranges; deg dec
+ORC-0517	BitAnd(2147483647;1)	deg	dec	automática	1			bit operations: widths, integers, ranges; deg dec
+ORC-0518	BitLeft(1;30)	deg	dec	automática	1`073`741`824			bit operations: widths, integers, ranges; deg dec
+ORC-0519	BitLeft(1073741824;1)	deg	dec	automática	2`147`483`648			bit operations: widths, integers, ranges; deg dec
+ORC-0520	BitNot(2147483647)	deg	dec	automática	-2`147`483`648			bit operations: widths, integers, ranges; deg dec
+ORC-0521	Bin(0)	deg	dec	automática	0			base conversion lexical forms; deg dec
+ORC-0522	Bin(00)	deg	dec	automática	0			base conversion lexical forms; deg dec
+ORC-0523	Bin(101)	deg	dec	automática	5			base conversion lexical forms; deg dec
+ORC-0524	Bin(11111111)	deg	dec	automática	255			base conversion lexical forms; deg dec
+ORC-0525	Bin(2)	deg	dec	automática				base conversion lexical forms; deg dec
+ORC-0526	Bin(102)	deg	dec	automática				base conversion lexical forms; deg dec
+ORC-0527	Bin(-1)	deg	dec	automática				base conversion lexical forms; deg dec
+ORC-0528	Bin(+1)	deg	dec	automática				base conversion lexical forms; deg dec
+ORC-0529	Bin(1.1)	deg	dec	automática				base conversion lexical forms; deg dec
+ORC-0530	Bin(0b101)	deg	dec	automática				base conversion lexical forms; deg dec
+ORC-0531	Bin(1e2)	deg	dec	automática				base conversion lexical forms; deg dec
+ORC-0532	Oct(8)	deg	dec	automática				base conversion lexical forms; deg dec
+ORC-0533	Oct(78)	deg	dec	automática				base conversion lexical forms; deg dec
+ORC-0534	Oct(-10)	deg	dec	automática				base conversion lexical forms; deg dec
+ORC-0535	Oct(777)	deg	dec	automática	511			base conversion lexical forms; deg dec
+ORC-0536	Hex(A)	deg	dec	automática	10			base conversion lexical forms; deg dec
+ORC-0537	Hex(a)	deg	dec	automática	10			base conversion lexical forms; deg dec
+ORC-0538	Hex(f)	deg	dec	automática	15			base conversion lexical forms; deg dec
+ORC-0539	Hex(af)	deg	dec	automática	175			base conversion lexical forms; deg dec
+ORC-0540	Hex(0F)	deg	dec	automática	15			base conversion lexical forms; deg dec
+ORC-0541	Hex(FF1A)	deg	dec	automática	65`306			base conversion lexical forms; deg dec
+ORC-0542	Hex(-F)	deg	dec	automática				base conversion lexical forms; deg dec
+ORC-0543	Hex(1G)	deg	dec	automática				base conversion lexical forms; deg dec
+ORC-0544	Hex(0x10)	deg	dec	automática				base conversion lexical forms; deg dec
+ORC-0545	Hex(FF)	deg	dec	automática	255			base conversion lexical forms; deg dec
+ORC-0546	Bin(11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111)	deg	dec	automática	3.40282366920938E38			base conversion length; bin128
+ORC-0547	Bin(111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111)	deg	dec	automática				base conversion length; bin129
+ORC-0548	Hex(FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF)	deg	dec	automática	1.34078079299426E154			base conversion length; hex128
+ORC-0549	Hex(FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF)	deg	dec	automática				base conversion length; hex129
+ORC-0550	15	deg	hex	automática	hex: 0F			output base hex; default deg digits
+ORC-0551	0	deg	hex	automática	hex: 00			output base hex; default deg digits
+ORC-0552	16	deg	hex	automática	hex: 10			output base hex; default deg digits
+ORC-0553	255	deg	hex	automática	hex: FF			output base hex; default deg digits
+ORC-0554	256	deg	hex	automática	hex: 01`00			output base hex; default deg digits
+ORC-0555	4095	deg	hex	automática	hex: 0F`FF			output base hex; default deg digits
+ORC-0556	65535	deg	hex	automática	hex: FF`FF			output base hex; default deg digits
+ORC-0557	-1	deg	hex	automática	hex: -01			output base hex; default deg digits
+ORC-0558	-15	deg	hex	automática	hex: -0F			output base hex; default deg digits
+ORC-0559	-255	deg	hex	automática	hex: -FF			output base hex; default deg digits
+ORC-0560	1.5	deg	hex	automática				output base hex; default deg digits
+ORC-0561	0.5	deg	hex	automática				output base hex; default deg digits
+ORC-0562	1e3	deg	hex	automática	hex: 03`E8			output base hex; default deg digits
+ORC-0563	2^64	deg	hex	automática				output base hex; default deg digits
+ORC-0564	2^64-1	deg	hex	automática				output base hex; default deg digits
+ORC-0565	2^100	deg	hex	automática				output base hex; default deg digits
+ORC-0566	2^127	deg	hex	automática				output base hex; default deg digits
+ORC-0567	-2^63	deg	hex	automática				output base hex; default deg digits
+ORC-0568	1/3	deg	hex	automática				output base hex; default deg digits
+ORC-0569	1e-5	deg	hex	automática				output base hex; default deg digits
+ORC-0570	Pi	deg	hex	automática				output base hex; default deg digits
+ORC-0571	Root(2)	deg	hex	automática				output base hex; default deg digits
+ORC-0572	257	deg	hex	automática	hex: 01`01			hex output grouping and signed range
+ORC-0573	4660	deg	hex	automática	hex: 12`34			hex output grouping and signed range
+ORC-0574	4661	deg	hex	automática	hex: 12`35			hex output grouping and signed range
+ORC-0575	74565	deg	hex	automática	hex: 01`23`45			hex output grouping and signed range
+ORC-0576	1193046	deg	hex	automática	hex: 12`34`56			hex output grouping and signed range
+ORC-0577	305419896	deg	hex	automática	hex: 12`34`56`78			hex output grouping and signed range
+ORC-0578	2^31-1	deg	hex	automática	hex: 7F`FF`FF`FF			hex output grouping and signed range
+ORC-0579	2^31	deg	hex	automática	hex: 80`00`00`00			hex output grouping and signed range
+ORC-0580	2^32-1	deg	hex	automática	hex: FF`FF`FF`FF			hex output grouping and signed range
+ORC-0581	2^32	deg	hex	automática	hex: 01`00`00`00`00			hex output grouping and signed range
+ORC-0582	-2^31	deg	hex	automática	hex: -80`00`00`00			hex output grouping and signed range
+ORC-0583	-2^31-1	deg	hex	automática	hex: -80`00`00`01			hex output grouping and signed range
+ORC-0584	-2^32	deg	hex	automática	hex: 01`00`00`00`00			hex output grouping and signed range
+ORC-0585	2^62-1	deg	hex	automática				hex output grouping and signed range
+ORC-0586	2^62	deg	hex	automática				hex output grouping and signed range
+ORC-0587	-2^62	deg	hex	automática				hex output grouping and signed range
+ORC-0588	2^63-1	deg	hex	automática				hex output grouping and signed range
+ORC-0589	-(2^63)	deg	hex	automática				hex output grouping and signed range
+ORC-0590	-9223372036854775808	deg	hex	automática				hex output grouping and signed range
+ORC-0591	2^33	deg	hex	automática	hex: 02`00`00`00`00			hex output range powers of two
+ORC-0592	2^36	deg	hex	automática	hex: 10`00`00`00`00			hex output range powers of two
+ORC-0593	2^40	deg	hex	automática	hex: 01`00`00`00`00`00			hex output range powers of two
+ORC-0594	2^44	deg	hex	automática	hex: 10`00`00`00`00`00			hex output range powers of two
+ORC-0595	2^48	deg	hex	automática	hex: 01`00`00`00`00`00`00			hex output range powers of two
+ORC-0596	2^50	deg	hex	automática				hex output range powers of two
+ORC-0597	2^52	deg	hex	automática				hex output range powers of two
+ORC-0598	2^54	deg	hex	automática				hex output range powers of two
+ORC-0599	2^56	deg	hex	automática				hex output range powers of two
+ORC-0600	2^60	deg	hex	automática				hex output range powers of two
+ORC-0601	-(2^32)	deg	hex	automática	hex: -01`00`00`00`00			hex output range powers of two
+ORC-0602	-(2^40)	deg	hex	automática	hex: -01`00`00`00`00`00			hex output range powers of two
+ORC-0603	-(2^48)	deg	hex	automática	hex: -01`00`00`00`00`00`00			hex output range powers of two
+ORC-0604	(2^48)-1	deg	hex	automática	hex: FF`FF`FF`FF`FF`FF			hex output range powers of two
+ORC-0605	2^52-1	deg	hex	automática				hex output range powers of two
+ORC-0606	2^53	deg	hex	automática				hex output range powers of two
+ORC-0607	2^53+1	deg	hex	automática				hex output range powers of two
+ORC-0608	15	deg	dec	automática	15			return to decimal output
+ORC-0609	0	deg	bin	automática	bin: 0000			output base bin; default deg digits
+ORC-0610	1	deg	bin	automática	bin: 0001			output base bin; default deg digits
+ORC-0611	2	deg	bin	automática	bin: 0010			output base bin; default deg digits
+ORC-0612	3	deg	bin	automática	bin: 0011			output base bin; default deg digits
+ORC-0613	5	deg	bin	automática	bin: 0101			output base bin; default deg digits
+ORC-0614	255	deg	bin	automática	bin: 1111`1111			output base bin; default deg digits
+ORC-0615	256	deg	bin	automática	bin: 0001`0000`0000			output base bin; default deg digits
+ORC-0616	-1	deg	bin	automática	bin: -0001			output base bin; default deg digits
+ORC-0617	-5	deg	bin	automática	bin: -0101			output base bin; default deg digits
+ORC-0618	1.5	deg	bin	automática				output base bin; default deg digits
+ORC-0619	1e3	deg	bin	automática	bin: 0011`1110`1000			output base bin; default deg digits
+ORC-0620	2^31	deg	bin	automática	bin: 1000`0000`0000`0000`0000`0000`0000`0000			output base bin; default deg digits
+ORC-0621	2^32	deg	bin	automática	bin: 0001`0000`0000`0000`0000`0000`0000`0000`0000			output base bin; default deg digits
+ORC-0622	2^49	deg	bin	automática	bin: 0010`0000`0000`0000`0000`0000`0000`0000`0000`0000`0000`0000`0000			output base bin; default deg digits
+ORC-0623	999999999999999	deg	bin	automática	bin: 0011`1000`1101`0111`1110`1010`0100`1100`0110`0111`1111`1111`1111			output base bin; default deg digits
+ORC-0624	1E15	deg	bin	automática				output base bin; default deg digits
+ORC-0625	-999999999999999	deg	bin	automática	bin: -0011`1000`1101`0111`1110`1010`0100`1100`0110`0111`1111`1111`1111			output base bin; default deg digits
+ORC-0626	-1E15	deg	bin	automática				output base bin; default deg digits
+ORC-0627	15	deg	oct	automática	oct: 17			output base oct check
+ORC-0628	0	deg	oct	automática	oct: 0			output base oct; default deg digits
+ORC-0629	1	deg	oct	automática	oct: 1			output base oct; default deg digits
+ORC-0630	7	deg	oct	automática	oct: 7			output base oct; default deg digits
+ORC-0631	8	deg	oct	automática	oct: 10			output base oct; default deg digits
+ORC-0632	63	deg	oct	automática	oct: 77			output base oct; default deg digits
+ORC-0633	64	deg	oct	automática	oct: 100			output base oct; default deg digits
+ORC-0634	255	deg	oct	automática	oct: 377			output base oct; default deg digits
+ORC-0635	256	deg	oct	automática	oct: 400			output base oct; default deg digits
+ORC-0636	-1	deg	oct	automática	oct: -1			output base oct; default deg digits
+ORC-0637	-8	deg	oct	automática	oct: -10			output base oct; default deg digits
+ORC-0638	1.5	deg	oct	automática				output base oct; default deg digits
+ORC-0639	1e3	deg	oct	automática	oct: 1750			output base oct; default deg digits
+ORC-0640	999999999999999	deg	oct	automática	oct: 34327724461477777			output base oct; default deg digits
+ORC-0641	1E15	deg	oct	automática				output base oct; default deg digits
+ORC-0642	2^49	deg	oct	automática	oct: 20000000000000000			output base oct; default deg digits
+ORC-0643	OracleAddOne(41)	deg	dec	automática	42			user function OracleAddOne after saving in isolated profile
+ORC-0644	oracleaddone(41)	deg	dec	automática	42			user function OracleAddOne after saving in isolated profile
+ORC-0645	ORACLEADDONE(0)	deg	dec	automática	1			user function OracleAddOne after saving in isolated profile
+ORC-0646	OracleAddOne()	deg	dec	automática				user function OracleAddOne after saving in isolated profile
+ORC-0647	OracleAddOne(1;2)	deg	dec	automática				user function OracleAddOne after saving in isolated profile
+ORC-0648	OracleAddOne(1/0)	deg	dec	automática				user function OracleAddOne after saving in isolated profile
+ORC-0649	OracleAddOne(x)	deg	dec	automática				user function OracleAddOne after saving in isolated profile
+ORC-0650	<insertar botón Insert>	deg	dec	automática				variable Insert appends at cursor in existing expression
+ORC-0651	oracle_x	deg	dec	automática	2.5			user variable oracle_x=2.5; case and expression use
+ORC-0652	oracle_x+1	deg	dec	automática	3.5			user variable oracle_x=2.5; case and expression use
+ORC-0653	ORACLE_X	deg	dec	automática	2.5			user variable oracle_x=2.5; case and expression use
+ORC-0654	Oracle_X	deg	dec	automática	2.5			user variable oracle_x=2.5; case and expression use
+ORC-0655	oracle_x*oracle_x	deg	dec	automática	6.25			user variable oracle_x=2.5; case and expression use
+ORC-0656	oracle_x(2)	deg	dec	automática				user variable oracle_x=2.5; case and expression use
+ORC-0657	oracle_x2	deg	dec	automática				user variable oracle_x=2.5; case and expression use
+ORC-0658	OracleAddOne(oracle_x)	deg	dec	automática	3.5			user variable oracle_x=2.5; case and expression use
